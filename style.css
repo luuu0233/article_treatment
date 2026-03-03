@@ -191,6 +191,44 @@
     width: 100%;
 }
 
+.blockCon9324 .Article_Container .slick-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 20px 0 0;
+    list-style: none;
+}
+
+.blockCon9324 .slick-dots li {
+    width: 10px !important;
+    height: 10px !important;
+    border-radius: 50%;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: .36s;
+    opacity: 0.3;
+}
+
+.blockCon9324 .slick-dots li.slick-active {
+    opacity: 1;
+}
+
+.blockCon9324 .slick-dots li button {
+    width: 100% !important;
+    height: 100% !important;
+    padding: 0;
+    border: none;
+    background: transparent;
+    font-size: 0;
+    line-height: 0;
+}
+
+.blockCon9324 .slick-dots li button:before{
+    display: none;
+}
+
+
 .blockCon9324 .wra .ArticlePicList_Item {
     display: none;
 }
@@ -206,16 +244,16 @@
 }
 
 @media screen and (max-width: 1200px) {
-    .location_QX-11229324_pack:not(.container) {
+    .location_blockCon9324_pack:not(.container) {
         width: 100%;
         margin: auto;
     }
 
-    .location_QX-11229324_pack.container {
+    .location_blockCon9324_pack.container {
         max-width: 100%;
     }
 
-    .location_QX-11229324_pack.container .blockCon9324 {
+    .location_blockCon9324_pack.container .blockCon9324 {
         width: calc(100% - 20px);
         margin: 0 10px;
         padding: 0;
@@ -265,7 +303,7 @@
     }
 
     /* 移动端显示按钮组 */
-    .QX-11229324 .top {
+    .blockCon9324 .top {
         flex-wrap: wrap;
         gap: 12px;
     }
@@ -277,12 +315,12 @@
         -webkit-overflow-scrolling: touch;
         margin-right: 0;
     }
-    .QX-11229324 .buttonWra {
+    .blockCon9324 .buttonWra {
         flex-wrap: wrap;
         justify-content: flex-start;
         padding-bottom: 4px;
     }
-    .QX-11229324 .buttonTile {
+    .blockCon9324 .buttonTile {
         margin: 4px 4px 4px 0;
     }
 
