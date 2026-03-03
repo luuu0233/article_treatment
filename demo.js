@@ -1,9 +1,10 @@
 (function (window, $, undefined) {
     var _block_namespaces_ = window._block_namespaces_ || (window._block_namespaces_ = {});
-    var name = "blockCon9324";
-    var blockCon9324 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
-    $.extend(blockCon9324, {
-        "init": init
+    var name = 'blockCon18614';
+    var blockCon18614 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
+
+    $.extend(blockCon18614, {
+        init: init
     });
 
     async function init(nodeObj) {
@@ -11,55 +12,36 @@
             return;
         }
 
-        if (leadComponentSite.slickSourceImport) {
-            await leadComponentSite.slickSourceImport.leadInit({})
-        }
-
         var $selector = $('div[data-settingid=' + nodeObj.settingId + ']');
-        $selector.find('style[styleDefault-block]').remove();
 
-        var width = $(window).width();
-        if (width > 700) {
-            createSlick();
-        } else {
-            removeSlick();
+        if (window.leadComponentSite && leadComponentSite.slickSourceImport) {
+            await leadComponentSite.slickSourceImport.leadInit({});
         }
 
-        var length = $selector.find(".slick-dots").find("li").length;
-        if (length == 1) {
-            $selector.find(".slick-dots").hide();
-        } else {
-            $selector.find(".slick-dots").show();
-        }
+        var slick18614 = {
+            dots: true,
+            infinite: true,
+            arrows: false,
+            slidesToShow: 1,
+            slidesToScroll: 1
+        };
 
-        $(window).resize(function () {
-            width = $(window).width();
-            if (width > 700) {
-                createSlick();
-            } else {
-                removeSlick();
+        var slider = $selector.find('.articalWrap18614');
+
+        function resize() {
+            if ($(window).width() <= 600) {
+                slider.not('.slick-initialized').leadSlick(slick18614);
+            } else if (slider.hasClass('slick-initialized')) {
+                slider.leadSlick('unslick');
             }
+        }
+
+        resize();
+
+        $(window).on('resize', function () {
+            setTimeout(function () {
+                resize();
+            }, 300);
         });
-
-        var $slider;
-
-        function createSlick() {
-            if (!$slider) {
-                $slider = $selector.find('.wra').leadSlick({
-                    infinite: false,
-                    slidesToShow: 3,
-                    slidesToScroll: 1,
-                    arrows: false,
-                    dots: true
-                });
-            }
-        }
-
-        function removeSlick() {
-            if ($slider) {
-                $slider.leadSlick('unslick');
-            }
-            $slider = null;
-        }
     }
 })(window, jQuery);
