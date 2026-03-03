@@ -1,11 +1,52 @@
-[@api url='/common/editor/render/v1/module/setting/setOrGetBlockGlobalSet' method='post'  defaultGlobalSetJson='{"--color-matching-0":"rgb(255,106,0)","--color-matching-1":"rgb(0, 77, 158)"}' settingId='${settingId!}'] 
-<style id='color-matching-${settingId!}' data-color-matching='${data.cssJson}'>
-    ${data.css!}
-</style>
-<input type='hidden' value='${code!}'/>[/@api]
+[#assign color0 = 'rgb(255,106,0)']
+[#assign color1 = 'rgb(0, 77, 158)']
 
-<div class="${componentBlock.containerOpenState!'container'} container_18614" data-container-openstate="true">
-    <div id="location_${settingId!}" class="location__18614">
+[#if componentBlock.blockStyleClass??]
+    [#if componentBlock.blockStyleClass.colorVal0?? ]
+        [#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [/#if]
+    [#if componentBlock.blockStyleClass.colorVal1?? ]
+        [#assign color1 = componentBlock.blockStyleClass.colorVal1 /]
+    [/#if]
+[/#if]
+
+[@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon18614 .tile:hover .detail {
+    color:${color0!}
+}
+
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon18614 .button:hover {
+    color:${color0!}
+}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon18614 .tile:hover .title{
+    color:${color1!}
+}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon18614 .tile:hover .detail {
+    border-color:${color0!}
+}
+
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon18614#blockCon18614 .slick-dots li.slick-active button:before {
+    color:${color1!}
+}
+
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon18614 .paging li.active {
+    color:${color1!}
+}
+
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon18614 .paging li:hover {
+    color:${color1!}
+}
+[/@web_style]
+
+
+[@web_backend]
+    <i data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"></i>
+    <i data-blocksetting-color="{'color':'colorVal-1-${color1!}'}"></i>
+[/@web_backend]
+
+
+<div class="location_blockCon18614_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
+    <div id="location_${settingId!}">
         <div class="block18614 blockCon18614" id="blockCon18614">
             <div class="backstage-blocksEditor-wrap blockTitle2" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=73d4d222-864b-42df-9a83-12c558f4375f>
                 <div class="blockTitle">COMPANY NEWS</div>
