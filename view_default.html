@@ -77,10 +77,12 @@
                                                                 <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html}</a>
                                                             [/@phoenix_url]
                                                         </h3>
-                                                        <div class="time">
-                                                            <i class="fa fa-calendar"
-                                                               [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]></i>${article.publishTime?string('dd')}-${article.publishTime?string('MMMM')}-${article.publishTime?string('yyyy')}
-                                                        </div>
+                                                        [#if publishTimeFlag == '1']
+                                                            <div class="time">
+                                                                <i class="fa fa-calendar"
+                                                                   [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]></i>${article.publishTime?string('dd')}-${article.publishTime?string('MMMM')}-${article.publishTime?string('yyyy')}
+                                                            </div>
+                                                        [/#if]
                                                     </div>
                                                     <div class="bottom">
                                                         <p class="content articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}</p>
@@ -124,10 +126,12 @@
                                                                     <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html}</a>
                                                                 [/@phoenix_url]
                                                             </h3>
-                                                            <div class="time">
-                                                                <i class="fa fa-calendar"
-                                                                   [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]></i>${article.publishTime?string('dd')}-${article.publishTime?string('MMMM')}-${article.publishTime?string('yyyy')}
-                                                            </div>
+                                                            [#if publishTimeFlag == '1']
+                                                                <div class="time">
+                                                                    <i class="fa fa-calendar"
+                                                                       [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]></i>${article.publishTime?string('dd')}-${article.publishTime?string('MMMM')}-${article.publishTime?string('yyyy')}
+                                                                </div>
+                                                            [/#if]
                                                         </div>
                                                         <div class="bottom">
                                                             <p class="content articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}</p>
