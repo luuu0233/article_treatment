@@ -1,0 +1,131 @@
+[#include "style_default.html"]
+
+[#assign color0 = 'rgba(4,160,123,1)']
+
+[#if componentBlock.blockStyleClass??]
+    [#if componentBlock.blockStyleClass.colorVal0??]
+        [#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [/#if]
+[/#if]
+
+[@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .buttonActive a { border-color: ${(color0?replace("-1", ""))!}; }
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .buttonActive { background-color: ${(color0?replace("-1", ""))!}; }
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .buttonTile:hover { background-color: ${(color0?replace("-1", ""))!}; }
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .buttonTile:hover a { border-color: ${(color0?replace("-1", ""))!}; }
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .tile:hover .h5Style { color: ${(color0?replace("-1", ""))!}; }
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .tile:hover .time { color: ${(color0?replace("-1", ""))!}; }
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .arrow { color: ${(color0?replace("-1", ""))!}; }
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .after { background-color: ${(color0?replace("-1", ""))!}; }
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .slick-dots li { background-color: ${(color0?replace("-1", ""))!}; }
+[/@web_style]
+
+[@web_language lanCodes='3|45|42|32|29']
+<style>
+    .blockCon9324 .blockTitle,
+    .blockCon9324 .h5Style,
+    .blockCon9324 .pStyle,
+    .blockCon9324 .btnGroup-link {
+        direction: rtl;
+        text-align: right;
+    }
+</style>
+[/@web_language]
+
+<div class="location_QX-11229324_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
+    <div id="location_${settingId!}">
+        <div class="QX-11229324 blockCon9324" id="blockCon9324">
+            <div class="top">
+                <div class="backstage-blocksEditor-wrap blockTitle" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid="949f76af-3a55-415c-ad28-b764ffae9d35">NEWS</div>
+                <div class="btnGroup-container">
+                    <div class="backstage-blocksEditor-wrap site-btnGroup" data-wrap-type="1" data-relate-appId="ePUAfKpfdKcz" data-storage="1" data-blocksEditor-type="phoenix_blocks_buttonGroup" data-auto_uuid="2382c314-335e-4d01-8df5-b728b18216e8">
+                        <ul class="btnGroup-list btnGroup-style-default buttonWra">
+                            [@table_select selectIds="${quickNav_ids!''}" navData="${trans_navData!''}" serviceName="phoenixNavigateService"]
+                                [#if table_data??]
+                                    [#list table_data as quickNav]
+                                        [#if quickNav_index==0]
+                                            <li class="btnGroup-item btnGroup-item-${quickNav_index} first buttonTile buttonActive" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                                                <a class="btnGroup-link" title="${quickNav.navName!?html}" target="${(quickNav.isOpenNew == 'true')?string('_blank','')}" href="${quickNav.url!''}" [@web_backend]data-blocksetting-color="{'border-color':'colorVal-0-${color0!}'}"[/@web_backend]>${quickNav.navName!?html}</a>
+                                            </li>
+                                        [#elseif quickNav_index==(table_data?size-1)]
+                                            <li class="btnGroup-item btnGroup-item-${quickNav_index} last buttonTile">
+                                                <a class="btnGroup-link" title="${quickNav.navName!?html}" target="${(quickNav.isOpenNew == 'true')?string('_blank','')}" href="${quickNav.url!''}">${quickNav.navName!?html}</a>
+                                            </li>
+                                        [#elseif quickNav_index>0 && quickNav_index<(table_data?size-1)]
+                                            <li class="btnGroup-item btnGroup-item-${quickNav_index} buttonTile">
+                                                <a class="btnGroup-link" title="${quickNav.navName!?html}" target="${(quickNav.isOpenNew == 'true')?string('_blank','')}" href="${quickNav.url!''}">${quickNav.navName!?html}</a>
+                                            </li>
+                                        [/#if]
+                                    [/#list]
+                                [#else]
+                                    [@phoenix_directive_i18n code="component_quick_nav_please_select_url" txt="请选择要添加的链接"/]
+                                [/#if]
+                            [/@table_select]
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="Article_Container">
+                <div class="backstage-blocksEditor-wrap wrapper" data-isPage="1"  data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=2cac5df5-2881-4a4b-a5de-a45700fcb102>
+                    <div class="wra">
+                        [@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" selectArticleIds="${article_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
+                            [#if table_data??]
+                                [#list table_data as article]
+                                    <div class="ArticlePicList_Item tile">
+                                        <div class="imgBox">
+                                            [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
+                                                <a href="${url}" title="${article.articleTitle!?html}">
+                                                    <picture>
+                                                        <source media="(min-width: 450px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
+                                                        <source media="(max-width: 449px)" srcset="[@pic_url src='${article.photoUrlNormal!}' width='300' height='300'][/@pic_url]" />
+                                                        <img class="headlines-content-img ArticlePicList_ItemImg" src="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.photoAlt!?html}">
+                                                    </picture>
+                                                </a>
+                                            [/@phoenix_url]
+                                        </div>
+                                        <div class="ArticlePicList_ItemContent textBox">
+                                            <div class="ArticlePicList_ItemContentInner">
+                                                <div class="ArticlePicList_ItemContentInnerBox">
+                                                    <h3 class="ArticlePicList_ItemContentInnerH5 h5Style">
+                                                        [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
+                                                            <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html}</a>
+                                                        [/@phoenix_url]
+                                                    </h3>
+                                                    <div class="timeTwo">${article.publishTime?string('yyyy')}-${article.publishTime?string('MM')}-${article.publishTime?string('dd')}</div>
+                                                    <p class="articleList-summary ArticlePicList_ItemContentInnerP pStyle">${article.articleSummary!''}</p>
+                                                    [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
+                                                        <a class="ArticlePicList_ItemContentInnerA button" href="${url}"><span>READ MORE</span></a>
+                                                    [/@phoenix_url]
+                                                    <div class="ArticlePicList_ItemContentInnerTrans"></div>
+                                                    [#if !publishTimeFlag?? || publishTimeFlag == '1']
+                                                        <div class="time">
+                                                            ${article.publishTime?string('yyyy')}-${article.publishTime?string('MM')}-${article.publishTime?string('dd')}
+                                                            <div class="arrow" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]><i class="font-icon block-icon block-icongengduo"></i></div>
+                                                            <div class="after" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]></div>
+                                                        </div>
+                                                    [/#if]
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                [/#list]
+                            [#else]
+                                [@web_backend]
+                                    [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
+                                [/@web_backend]
+                            [/#if]
+                        [/@table_select]
+                    </div>
+                    [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+                        $(function () {
+                            window._block_namespaces_['blockCon9324'].init({
+                                'settingId': '${settingId!}',
+                                'nodeId': '${nodeId!}'
+                            });
+                        });
+                    [/@web_javascript]
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

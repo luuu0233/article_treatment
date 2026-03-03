@@ -53,6 +53,7 @@
                                    displayMode="${displayMode!'0'}"
                                    listScroll="0"
                                    selectCateIds="${articleCate_ids!''}"
+                                   selectArticleIds="${article_ids!''}"
                                    cateId="${infoGroupId!''}"
                                    paginationFlag="${paginationFlag!'0'}"
                                    pageSize="${pageSize!'20'}"
@@ -77,7 +78,7 @@
                                                                 <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html}</a>
                                                             [/@phoenix_url]
                                                         </h3>
-                                                        [#if publishTimeFlag == '1']
+                                                        [#if !publishTimeFlag?? || publishTimeFlag == '1']
                                                             <div class="time">
                                                                 <i class="fa fa-calendar"
                                                                    [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]></i>${article.publishTime?string('dd')}-${article.publishTime?string('MMMM')}-${article.publishTime?string('yyyy')}
@@ -126,7 +127,7 @@
                                                                     <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html}</a>
                                                                 [/@phoenix_url]
                                                             </h3>
-                                                            [#if publishTimeFlag == '1']
+                                                            [#if !publishTimeFlag?? || publishTimeFlag == '1']
                                                                 <div class="time">
                                                                     <i class="fa fa-calendar"
                                                                        [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]></i>${article.publishTime?string('dd')}-${article.publishTime?string('MMMM')}-${article.publishTime?string('yyyy')}
