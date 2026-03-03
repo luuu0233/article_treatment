@@ -137,6 +137,7 @@
 .QX-11229324 .time {
     /* position: absolute; */
     /* bottom: 0; */
+    position: relative;
     width: 100%;
     display: block;
     height: 70px;
@@ -148,9 +149,10 @@
     margin-top: 30px;
 }
 
+/* 绿色横线与 time 的 border-top 重合 */
 .QX-11229324 .after {
     position: absolute;
-    top: -1px;
+    top: 0;
     left: 0;
     height: 1px;
     background: #04a07b;
@@ -159,10 +161,12 @@
     opacity: 0;
 }
 
+/* 箭头在绿色横线下方、time 区域内 */
 .QX-11229324 .arrow {
     position: absolute;
-    top: 0;
+    top: 50%;
     right: 20px;
+    transform: translateY(-50%);
     font-size: 16px;
     opacity: 0;
     transition: 0.36s ease;
