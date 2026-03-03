@@ -263,8 +263,26 @@
         flex-wrap: wrap;
     }
 
+    /* 移动端显示按钮组 */
+    .QX-11229324 .top {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
     .blockCon9324 .btnGroup-container {
-        display: none;
+        /* display: none; */
+         width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        margin-right: 0;
+    }
+    .QX-11229324 .buttonWra {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        padding-bottom: 4px;
+    }
+    .QX-11229324 .buttonTile {
+        margin: 4px 4px 4px 0;
     }
 
     .blockCon9324 .tile {
@@ -273,7 +291,9 @@
     }
 
     .blockCon9324 .imgBox {
-        display: none;
+        /* display: none; */
+        display: block;
+        height: 180px;
     }
 
     .blockCon9324 .textBox {
