@@ -231,8 +231,24 @@
     .QX-11229324 .wra {
         flex-wrap: wrap;
     }
+    /* 移动端显示按钮组 */
+    .QX-11229324 .top {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
     .QX-11229324 .btnGroup-container {
-        display: none;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        margin-right: 0;
+    }
+    .QX-11229324 .buttonWra {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        padding-bottom: 4px;
+    }
+    .QX-11229324 .buttonTile {
+        margin: 4px 4px 4px 0;
     }
 
     .QX-11229324 .tile {
@@ -240,8 +256,10 @@
         margin: 0 10px;
     }
 
+    /* 移动端显示文章图片 */
     .QX-11229324 .imgBox {
-        display: none;
+        display: block;
+        height: 180px;
     }
 
     .QX-11229324 .textBox {
