@@ -1,11 +1,33 @@
 [#include "style_default.html"]
-[@api url='/phoenix2/composite/render/v1/module/setting/setOrGetBlockGlobalSet' method='post'
-defaultGlobalSetJson='{"--color-matching-0":"#f6a702"}' settingId='${settingId!}']
-<style id='color-matching-${settingId!}' data-color-matching='${data.cssJson}'>
-    ${data.css!}
-</style>
-<input type='hidden' value='${code!}'/>
-[/@api]
+
+
+[#assign color0 = '#f6a702']
+[#if componentBlock.blockStyleClass??]
+    [#if componentBlock.blockStyleClass.colorVal0?? ]
+        [#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [/#if]
+[/#if]
+[@web_frontend]
+
+[@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+#siteblocks-setting-wrap-${componentBlock.settingId!} .ArticlePicList_Item:hover .ArticlePicList_ItemContentInnerH5 {
+    color:${color0!}
+}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .paging li.active {
+    color:${color0!}
+}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .paging li:hover {
+    color:${color0!}
+}
+[/@web_style]
+
+[/@web_frontend]
+
+[@web_backend]
+    <i data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"></i>
+[/@web_backend]
+
+
 
 <div class="location_QX-27882_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
     <div id="location_${settingId!}">
