@@ -1,8 +1,8 @@
 (function (window, $, undefined) {
     var _block_namespaces_ = window._block_namespaces_ || (window._block_namespaces_ = {});
-    var name = "blockCon9324";
-    var blockCon9324 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
-    $.extend(blockCon9324, {
+    var name = "blockCon12164";
+    var blockCon12164 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
+    $.extend(blockCon12164, {
         "init": init
     });
 
@@ -11,55 +11,44 @@
             return;
         }
 
-        if (leadComponentSite.slickSourceImport) {
-            await leadComponentSite.slickSourceImport.leadInit({})
-        }
-
         var $selector = $('div[data-settingid=' + nodeObj.settingId + ']');
-        $selector.find('style[styleDefault-block]').remove();
 
-        var width = $(window).width();
-        if (width > 700) {
-            createSlick();
-        } else {
-            removeSlick();
+        $selector.find('style[styleDefault-block]').remove(); //初始化移除默认样式
+
+        if (leadComponentSite.slickSourceImport) {
+            await leadComponentSite.slickSourceImport.leadInit({});
         }
 
-        var length = $selector.find(".slick-dots").find("li").length;
-        if (length == 1) {
-            $selector.find(".slick-dots").hide();
-        } else {
-            $selector.find(".slick-dots").show();
-        }
+        var src = $selector.find(".first .title a").attr("href");
+        $selector.find(".first").find(".but").attr("href", src);
 
-        $(window).resize(function () {
-            width = $(window).width();
-            if (width > 700) {
-                createSlick();
-            } else {
-                removeSlick();
-            }
+        var lis = $selector.find(".wrapper .tile").length;
+
+        $selector.find(".wrapper").leadSlick({
+            infinite: true,
+            slidesToShow: 2,
+            slidesToScroll: 1,
+            arrows: false,
+            autoplay: true,
+            autoplaySpeed: 3000,
+            pauseOnHover: false,
+            responsive: [
+                {
+                    breakpoint: 989,
+                    settings: {
+                        slidesToShow: 2,
+                        dots: lis > 2
+                    }
+                },
+                {
+                    breakpoint: 760,
+                    settings: {
+                        slidesToShow: 1,
+                        dots: lis > 1
+                    }
+                }
+            ]
         });
-
-        var $slider;
-
-        function createSlick() {
-            if (!$slider) {
-                $slider = $selector.find('.wra').leadSlick({
-                    infinite: false,
-                    slidesToShow: 3,
-                    slidesToScroll: 1,
-                    arrows: false,
-                    dots: true
-                });
-            }
-        }
-
-        function removeSlick() {
-            if ($slider) {
-                $slider.leadSlick('unslick');
-            }
-            $slider = null;
-        }
     }
 })(window, jQuery);
+
