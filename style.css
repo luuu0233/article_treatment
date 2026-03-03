@@ -204,9 +204,9 @@
     direction: rtl;
 }
 
-.arabic-exclusive .blockCon9314 .time {
+/* .arabic-exclusive .blockCon9314 .time {
     left: calc(40% + 30px);
-}
+} */
 
 @media screen and (max-width: 1200px) {
     .location_QX-27882_pack:not(.container) {
