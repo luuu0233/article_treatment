@@ -21,7 +21,8 @@
     padding: 10px 0;
     line-height: 1.5;
     overflow: hidden;
-    word-break: break-all;
+    word-break: break-word;
+    overflow-wrap: break-word;
 }
 
 .blockCon17464 .text1 h2 {
