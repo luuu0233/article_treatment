@@ -118,6 +118,10 @@
     width: 50%;
 }
 
+.blockCon12164 .wrapper.slick-initialized.slick-slider {
+    padding-bottom: 0;
+}
+
 .blockCon12164 .tile {
     width: calc(50% - 30px);
     padding: 0 15px;
