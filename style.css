@@ -299,13 +299,11 @@
 }
 
 @media screen and (max-width: 450px) {
-    .location_blockCon17464_pack:not(.container) {
-        overflow: hidden;
-    }
-
-    .blockCon17464 .slick .text3 {
-        width: calc(100% + 20px);
-        margin: 0 -10px;
+    .blockCon17464 .slick .slick-slide,
+    .blockCon17464 .slick .ArticlePicList_Item {
+        width: 100% !important;
+        max-width: 100%;
+        box-sizing: border-box;
     }
 
     .blockCon17464 .text1 {
