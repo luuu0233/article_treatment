@@ -61,114 +61,99 @@
 
 <div class="location_blockCon17464_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
     <div id="location_${settingId!}">
-        <div class="app17464 blockCon17464" id="blockCon17464">
+        <div class="app17464 blockCon17464 [#if !(paginationFlag?? && paginationFlag=='1')]no-pagination-mode[/#if]" id="blockCon17464">
+            <!-- 表头部分 -->
+            <div class="backstage-blocksEditor-wrap text1" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=20137106-3f2b-42b1-87ae-fb2f9d498828>
+                <h2>Recent Posts</h2>
+                Recent News From Bill Whittaker
+            </div>
 
-    <!-- 表头部分 -->
-    <div class="backstage-blocksEditor-wrap text1" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=20137106-3f2b-42b1-87ae-fb2f9d498828>
-        <h2>Recent Posts</h2>
-        Recent News From Bill Whittaker
-    </div>
+            <!-- 文章管理部分 -->
+            <div class="Article_Container text2 [#if paginationFlag?? && paginationFlag=='1']with-pagination[#else]no-pagination[/#if]">
+                <div class="backstage-blocksEditor-wrap articalWrap text3" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=9c04da99-908f-4952-83f9-6d34238a7a33>
+                    [@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectArticleIds="${article_ids!''}" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
+                    [#if table_data??]
+                        [#list table_data as article]
+                        <div class="ArticlePicList_Item">
+                            [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                            <div class="imgBox" onclick=" window.location.href='${url!}' ">
+                                <img src="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.articleTitle!?html}" />
+                                <!-- 小箭头部分 -->
+                                <a href="${url}" class="read-more" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                                    <i class="fa fa-arrow-circle-right"></i>
+                                </a>
+                            </div>
+                            [/@phoenix_url]
 
-    <!-- 文章管理部分 -->
-    <div class="Article_Container text2">
-        <div class="backstage-blocksEditor-wrap articalWrap text3" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=9c04da99-908f-4952-83f9-6d34238a7a33>
-            [@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectArticleIds="${article_ids!''}" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
-            [#if table_data??]
-                [#list table_data as article]
-                <div class="ArticlePicList_Item">
-                    <!-- [@web_backend]
-                        日期部分
-                        <div class="time1">
+                            <!-- 图片底下隐藏部分 -->
                             [#if !(publishTimeFlag?? && publishTimeFlag == '0')]
-                            <div class="time" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]>
-                                <i class="font-icon fa fa-calendar"></i>
-                                <span>${article.publishTime?string('MMMM dd, yyyy')}</span>
+                            <div class="date-post" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                                <ul class="post-tags">
+                                    <li><a><i class="fa fa-clock-o"></i><span>${article.publishTime?string('MMMM dd, yyyy')}</span></a></li>
+                                </ul>
                             </div>
                             [/#if]
-                        </div>
-                    [/@web_backend]           -->
-                    <!-- 图片部分 -->
-                    [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                    <div class="imgBox" onclick=" window.location.href='${url!}' ">
-                        <img src="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.articleTitle!?html}" />
-                        <!-- 小箭头部分 -->
-                        <a href="${url}" class="read-more" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
-                            <i class="fa fa-arrow-circle-right"></i>
-                        </a>
-                    </div>
-                    [/@phoenix_url]
 
-                    <!-- 图片底下隐藏部分 -->
-                    [#if !(publishTimeFlag?? && publishTimeFlag == '0')]
-                    <div class="date-post" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
-                        <ul class="post-tags">
-                            <li><a><i class="fa fa-clock-o"></i><span>${article.publishTime?string('MMMM dd, yyyy')}</span></a></li>
-                        </ul>
-                    </div>
-                    [/#if]
+                            <div class="ArticlePicList_ItemContent">
+                                <div class="ArticlePicList_ItemContentInner">
+                                    <div class="ArticlePicList_ItemContentInnerBox">
+                                        <h3 class="ArticlePicList_ItemContentInnerH3 ">
+                                            [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                                            <!-- 标题 -->
+                                            <a class="text4" href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html} </a>
+                                            [/@phoenix_url]
+                                        </h3>
 
-                    <div class="ArticlePicList_ItemContent">
-                        <div class="ArticlePicList_ItemContentInner">
-                            <div class="ArticlePicList_ItemContentInnerBox">
-                                <h3 class="ArticlePicList_ItemContentInnerH3 ">
-                                    [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                    <!-- 标题 -->
-                                    <a class="text4" href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html} </a>
-                                    [/@phoenix_url]
-                                </h3>
+                                        <!-- 水平分割线 -->
+                                        <div class="text5"></div>
 
-                                <!-- 水平分割线 -->
-                                <div class="text5"></div>
-
-                                <!-- 内容 -->
-                                <p class="articleList-summary ArticlePicList_ItemContentInnerP text6">${article.articleSummary!''}</p>
-                                [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                <a class="ArticlePicList_ItemContentInnerA" href="${url}"><span></span></a>
-                                [/@phoenix_url]
-                                <div class="ArticlePicList_ItemContentInnerTrans"></div>
+                                        <!-- 内容 -->
+                                        <p class="articleList-summary ArticlePicList_ItemContentInnerP text6">${article.articleSummary!''}</p>
+                                        [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                                        <a class="ArticlePicList_ItemContentInnerA" href="${url}"><span></span></a>
+                                        [/@phoenix_url]
+                                        <div class="ArticlePicList_ItemContentInnerTrans"></div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
-                    </div>
+                        [/#list]
+                        [#if paginationFlag?? && paginationFlag == '1']
+                        <div class="pagination">
+                            [@pagination pageClass="paging" noFollowFlag="${noFollowFlag!'0'}" currentPage="${(pageNum!1)?number}" totalRecord="${totalRecord!'0'}" pageSize="${pageSize!'20'}" settingId="${settingId!''}" pageAjax="0" jumpFlag="0" ajaxFunctionName="temp${settingId!}" ajaxParam=""/]
+                        </div>
+                        [@web_javascript collect="true" pm_script="${settingId!}"]
+                            function temp${settingId!}(settingId,pageNum, ajaxParam){
+                                if (pageNum == undefined) {
+                                    pageNum = '1';
+                                }
+                                var ajaxUrl = '/phoenix/admin/component/dynamic/node/${settingId!"1"}/${nodeId!"2"}/${appId!"3"}';
+                                var ajaxOption = {
+                                    url: ajaxUrl,
+                                    type: 'post',
+                                    cache: false,
+                                    data: {
+                                        appIsDev: '${appIsDev!"0"}',
+                                        pageNum: pageNum
+                                    },
+                                    dataType: 'html'
+                                };
+                                $.ajax(ajaxOption).done(function (response, textStatus, jqXHR) {
+                                    $('#siteblocks-setting-wrap-${settingId!} .articalWrap').html(response);
+                                }).always(function (response, textStatus, jqXHR) {
+                                });
+                            }
+                        [/@web_javascript]
+                        [/#if]
+                    [#else]
+                    [@web_backend]
+                    [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
+                    [/@web_backend]
+                    [/#if]
+                    [/@table_select]
                 </div>
-                [/#list]
-                [#if paginationFlag?? && paginationFlag == '1']
-                <div class="pagination">
-                    [@pagination pageClass="paging" noFollowFlag="${noFollowFlag!'0'}" currentPage="${(pageNum!1)?number}" totalRecord="${totalRecord!'0'}" pageSize="${pageSize!'20'}" settingId="${settingId!''}" pageAjax="0" jumpFlag="0" ajaxFunctionName="temp${settingId!}" ajaxParam=""/]
-                </div>
-                [@web_javascript collect="true" pm_script="${settingId!}"]
-function temp${settingId!}(settingId,pageNum, ajaxParam){
-    if (pageNum == undefined) {
-        pageNum = '1';
-    }
-    var ajaxUrl = '/phoenix/admin/component/dynamic/node/${settingId!"1"}/${nodeId!"2"}/${appId!"3"}';
-    var ajaxOption = {
-        url: ajaxUrl,
-        type: 'post',
-        cache: false,
-        data: {
-            appIsDev: '${appIsDev!"0"}',
-            pageNum: pageNum
-        },
-        dataType: 'html'
-    };
-    $.ajax(ajaxOption).done(function (response, textStatus, jqXHR) {
-        $('#siteblocks-setting-wrap-${settingId!} .articalWrap').html(response);
-    }).always(function (response, textStatus, jqXHR) {
-    });
-}
-                [/@web_javascript]
-                [/#if]
-            [#else]
-            [@web_backend]
-            [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
-            [/@web_backend]
-            [/#if]
-            [/@table_select]
-        </div>
-        <div class="slick"></div>
-    </div>
-</div>
-
+                <div class="slick"></div>
+            </div>
         </div>
     </div>
 </div>
