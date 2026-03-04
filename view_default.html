@@ -52,13 +52,13 @@
 
             <div class="Article_Container">
                 <div class="backstage-blocksEditor-wrap"
+                     data-isPage="1" 
                      data-wrap-type="1"
                      data-relate-appId="PDpUKAfUKZcV"
                      data-storage="1"
                      data-blocksEditor-type="phoenix_blocks_article"
                      data-auto_uuid="f5eb756d-11a0-4df2-a7e8-f947cc6b653e">
-                    <div class="left"
-                         [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                    <div class="left">
                     </div>
 
                     <div class="prev">
@@ -118,9 +118,11 @@
                                                         ${article.articleSummary!''}
                                                     </p>
 
-                                                    <div class="time">
-                                                        ${article.publishTime?string('yyyy')}-${article.publishTime?string('MM')}-${article.publishTime?string('dd')}
-                                                    </div>
+                                                    [#if !publishTimeFlag?? || publishTimeFlag == '1']
+                                                        <div class="time">
+                                                            ${article.publishTime?string('yyyy')}-${article.publishTime?string('MM')}-${article.publishTime?string('dd')}
+                                                        </div>
+                                                    [/#if]
 
                                                     <div class="butn"
                                                          [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]>
