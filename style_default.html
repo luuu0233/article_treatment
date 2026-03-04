@@ -118,16 +118,31 @@
     
     .blockCon12164 .wrapper {
         width: 50%;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        overflow: hidden;
+        max-height: 420px;
     }
     
     .blockCon12164 .wrapper.slick-initialized.slick-slider {
+        overflow: visible;
+        max-height: none;
         padding-bottom: 0;
+    }
+    
+    @media screen and (min-width: 769px) {
+        .blockCon12164 .wrapper > .tile:only-child {
+            margin-left: auto;
+            margin-right: auto;
+        }
     }
     
     .blockCon12164 .tile {
         width: calc(50% - 30px);
         padding: 0 15px;
         outline: none;
+        height: 100%;
     }
     
     .blockCon12164 .tile:hover .textBox {
@@ -285,6 +300,7 @@
         .blockCon12164 .tile {
             width: calc(50% - 20px);
             padding: 0 10px;
+            height: 100%;
         }
     }
     
@@ -305,6 +321,15 @@
             width: 100%;
             margin-top: 50px;
         }
+    
+        .blockCon12164 .wrapper > .tile {
+            display: none;
+        }
+    
+        .blockCon12164 .wrapper > .tile:nth-of-type(1),
+        .blockCon12164 .wrapper > .tile:nth-of-type(2) {
+            display: block;
+        }
     }
     
     @media screen and (max-width:760px) {
@@ -312,10 +337,15 @@
             min-height: 300px;
         }
     
+        .blockCon12164 .wrapper {
+            max-height: none;
+        }
+    
         .blockCon12164 .wrapper > .tile {
             width: calc(100% - 20px);
             padding: 0 10px;
             display: none;
+            height: 100%;
         }
     
         .blockCon12164 .wrapper > .tile:nth-of-type(1) {
