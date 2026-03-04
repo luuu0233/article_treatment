@@ -313,7 +313,7 @@
     cursor: hand;
 }
 
-.blockCon10354 .slick-vertical .slick-slide:first-child {
+#blockCon10354 .slick-vertical .slick-slide:first-child {
     display: none;
 }
 
@@ -360,7 +360,7 @@
     float: right;
 }
 
-.blockCon10354 .slick-slide img {
+#blockCon10354 .slick-slide img {
     display: none;
 }
 
@@ -380,7 +380,7 @@
     visibility: hidden;
 }
 
-.blockCon10354 .slick-vertical .slick-slide {
+#blockCon10354 .slick-vertical .slick-slide {
     display: block;
     height: 130px;
 }
