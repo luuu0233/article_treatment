@@ -21,6 +21,7 @@
   width: calc(100% + 20px);
   margin: 0 -10px;
   display: flex;
+  flex-direction: column;
 }
 
 .location_blockCon11194_pack:not(.container) {
@@ -132,7 +133,7 @@
   width: 100%;
 }
 
-.blockCon11194 .prev,
+/* .blockCon11194 .prev,
 .blockCon11194 .next {
   width: 25%;
   height: 100%;
@@ -148,7 +149,7 @@
 
 .blockCon11194 .next {
   right: 10px;
-}
+} */
 
 .blockCon11194 .imgBox a {
   outline: none;
