@@ -341,6 +341,9 @@
       margin-left: 50px;
       margin-top: 10px;
       padding-right: 70px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
   }
 
   .blockCon3746 .date {
