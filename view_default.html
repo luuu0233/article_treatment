@@ -1,80 +1,99 @@
 [#assign color0 = 'rgba(7, 62, 118, 0.8)']
 [#assign color1 = '#FF9900 ']
 [#if componentBlock.blockStyleClass??]
-[#if componentBlock.blockStyleClass.colorVal0?? ]
-[#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [#if componentBlock.blockStyleClass.colorVal0??]
+        [#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [/#if]
+    [#if componentBlock.blockStyleClass.colorVal1??]
+        [#assign color1 = componentBlock.blockStyleClass.colorVal1 /]
+    [/#if]
 [/#if]
-[#if componentBlock.blockStyleClass.colorVal1?? ]
-[#assign color1 = componentBlock.blockStyleClass.colorVal1 /]
-[/#if]
-[/#if]
+
 [@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-#siteblocks-setting-wrap-${componentBlock.settingId!} .QX-95940316 .ArticlePicList_Item:not(:first-child):hover{ background-color:${color0!}}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .QX-95940316 .ArticlePicList_Item:not(:first-child):after{ border-color: transparent ${color1!} ${color1!} transparent}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9594 .ArticlePicList_Item:not(:first-child):hover{ background-color:${(color0?replace("-1", ""))!}}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9594 .ArticlePicList_Item:not(:first-child):after{ border-color: transparent ${(color1?replace("-1", ""))!} ${(color1?replace("-1", ""))!} transparent}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .siteblocks-container{
+    background: #f5f5f7;
+}
 [/@web_style]
+
+[@web_language lanCodes='3|45|42|32|29']
+<style>
+    .blockCon9594 .bt .title,
+    .blockCon9594 .bt .subt {
+        direction: rtl;
+        text-align: center;
+    }
+    .blockCon9594 .bt .title .backstage-blocksEditor-wrap,
+    .blockCon9594 .bt .subt .backstage-blocksEditor-wrap {
+        text-align: center;
+    }
+    .blockCon9594 .time,
+    .blockCon9594 .ArticlePicList_ItemContentInnerH5 {
+        direction: rtl;
+        text-align: right;
+    }
+</style>
+[/@web_language]
+
 [@web_backend]<i data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"></i> [/@web_backend]
 [@web_backend]<i data-blocksetting-color="{'border-color':'colorVal-1-${color1!}'}"></i> [/@web_backend]
 
-[@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-#siteblocks-setting-wrap-${componentBlock.settingId!} .siteblocks-container{
-background: #f5f5f7;
-}
-[/@web_style]
-<div class="${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
-	<div id="location_${settingId!}" class="margin_unset">
-		<div class="QX-95940316">
-    <div class="bt">
-        <div class="backstage-blocksEditor-wrap title" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=db82cc1c-0c8b-4e92-8d5a-72e808e07023>NEWS</div>
-        <div class="backstage-blocksEditor-wrap subt" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=bc1f3073-05d2-4788-8762-bcd6ab09cede>This area can be customized to add text, the length of the text is customized, does not affect the operation of the entire site.</div>
-    </div>
-    <div class="wz">
-        <div class="Article_Container">
-            <div class="backstage-blocksEditor-wrap clearfix" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=1646f542-f4ab-4cc8-aed5-cf824fd77eb1>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" selectArticleIds="${article_ids!''}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
-                [#if table_data??]
-                [#list table_data as article ]
-                <div class="ArticlePicList_Item">
-                    <div class="imgBox">
-                        [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                        <a class="mc" href="${url}"></a>
-                        [/@phoenix_url]
-                        <picture>
-                            <source media="(min-width: 450px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
-                            <source media="(max-width: 449px)" srcset="[@pic_url src='${article.photoUrlNormal!}' width='300' height='300'][/@pic_url]" />
-                            <img class="headlines-content-img ArticlePicList_ItemImg" src="[@pic_url src='${article.photoUrlNormal!}' width='300' height='300'][/@pic_url]" alt="${article.photoAlt!?html}">
-                        </picture>
-                    </div>
-                    <div class="ArticlePicList_ItemContent">
-                        <div class="ArticlePicList_ItemContentInner">
-                            <div class="ArticlePicList_ItemContentInnerBox">
-                                <div class="time">
-                                    [#if article.cateName??]
-                                    <span>[${article.cateName!''}]</span>
-                                    [/#if]
-                                    <span style="[#if publishTimeFlag=='0'] display:none;[/#if]">${article.publishTime?string('MMM')} ${article.publishTime?string('dd')},${article.publishTime?string('yyyy')}</span>
-                                </div>
-                                <h5 class="ArticlePicList_ItemContentInnerH5">
-                                    [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                    <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html} </a> [/@phoenix_url] </h5>
-                                <p class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}</p>
+<div class="location_blockCon9594_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
+    <div id="location_${settingId!}" class="margin_unset">
+        <div class="QX-95940316 blockCon9594" id="blockCon9594">
+            <div class="bt">
+                <div class="backstage-blocksEditor-wrap title" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=db82cc1c-0c8b-4e92-8d5a-72e808e07023>NEWS</div>
+                <div class="backstage-blocksEditor-wrap subt" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=bc1f3073-05d2-4788-8762-bcd6ab09cede>This area can be customized to add text, the length of the text is customized, does not affect the operation of the entire site.</div>
+            </div>
+            <div class="wz">
+                <div class="Article_Container">
+                    <div class="backstage-blocksEditor-wrap clearfix" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=1646f542-f4ab-4cc8-aed5-cf824fd77eb1>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" selectArticleIds="${article_ids!''}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
+                        [#if table_data??]
+                        [#list table_data as article ]
+                        <div class="ArticlePicList_Item">
+                            <div class="imgBox">
                                 [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                <a class="ArticlePicList_ItemContentInnerA" href="${url}"><span>READ MORE</span></a>
+                                <a class="mc" href="${url}"></a>
                                 [/@phoenix_url]
+                                <picture>
+                                    <source media="(min-width: 450px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
+                                    <source media="(max-width: 449px)" srcset="[@pic_url src='${article.photoUrlNormal!}' width='300' height='300'][/@pic_url]" />
+                                    <img class="headlines-content-img ArticlePicList_ItemImg" src="[@pic_url src='${article.photoUrlNormal!}' width='300' height='300'][/@pic_url]" alt="${article.photoAlt!?html}">
+                                </picture>
                             </div>
+                            <div class="ArticlePicList_ItemContent">
+                                <div class="ArticlePicList_ItemContentInner">
+                                    <div class="ArticlePicList_ItemContentInnerBox">
+                                        <div class="time">
+                                            [#if article.cateName??]
+                                            <span>[${article.cateName!''}]</span>
+                                            [/#if]
+                                            <span style="[#if publishTimeFlag=='0'] display:none;[/#if]">${article.publishTime?string('MMM')} ${article.publishTime?string('dd')},${article.publishTime?string('yyyy')}</span>
+                                        </div>
+                                        <h5 class="ArticlePicList_ItemContentInnerH5">
+                                            [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                                            <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html} </a> [/@phoenix_url] </h5>
+                                        <p class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}</p>
+                                        [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                                        <a class="ArticlePicList_ItemContentInnerA" href="${url}"><span>READ MORE</span></a>
+                                        [/@phoenix_url]
+                                    </div>
+                                </div>
+                            </div>
+
                         </div>
-                    </div>
-
+                        [/#list]
+                        [#else]
+                        [@web_backend]
+                        [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入"内容"》"文章管理"》"添加文章"，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
+                        [/@web_backend]
+                        [/#if]
+                        [/@table_select]</div>
                 </div>
-                [/#list]
-                [#else]
-                [@web_backend]
-                [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
-                [/@web_backend]
-                [/#if]
-                [/@table_select]</div>
+
+
+            </div>
         </div>
-
-
     </div>
-</div>
-	</div>
 </div>
