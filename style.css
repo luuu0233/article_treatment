@@ -363,7 +363,7 @@
       font-size: 14px;
       margin: 25px 50px 0 50px;
       padding-right: 70px;
-      color: #666;
+      /* color: #666; */
   }
 
   .blockCon3746 .backstage-blocksEditor-wrap {
@@ -440,7 +440,7 @@
       padding: 0 10px;
       margin-top: 6px;
       margin: 0 0 25px 0;
-      color: #666;
+      /* color: #666; */
   }
 
   .blockCon3746 .bpic {
