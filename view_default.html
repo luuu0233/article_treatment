@@ -78,13 +78,12 @@
                     [/#if]
                     [/@table_select]
                 </div>
+                [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+                $(function () {
+                    window._block_namespaces_['blockCon5444'].init({'settingId': '${settingId!}', 'nodeId': '${nodeId!}'});
+                });
+                [/@web_javascript]
             </div>
         </div>
     </div>
 </div>
-
-[@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-$(function () {
-    window._block_namespaces_['blockCon5444'].init({'settingId': '${settingId!}', 'nodeId': '${nodeId!}'});
-});
-[/@web_javascript]
