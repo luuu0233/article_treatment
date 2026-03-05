@@ -27,7 +27,7 @@
 }
 
 .blockCon12164 .first {
-    position: relation;
+    position: relative;
 }
 
 .blockCon12164 .first .zhezhao {
@@ -64,10 +64,9 @@
 .blockCon12164 .first .name {
     margin-left: 30px;
     margin-right: 30px;
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: calc(100% - 60px);
+    flex-shrink: 0;
+    padding-top: 20px;
+    padding-bottom: 10px;
 }
 
 .blockCon12164 .first .title {
@@ -101,9 +100,18 @@
 .blockCon12164 .first .top {
     border: none;
     display: flex;
-    flex-direction: column-reverse;
+    flex-direction: column;
     height: calc(100% - 20px);
     position: relative;
+}
+
+.blockCon12164 .first .top .time {
+    order: 1;
+    flex-shrink: 0;
+}
+
+.blockCon12164 .first .top .title {
+    order: 2;
 }
 
 .blockCon12164 .first .button {
