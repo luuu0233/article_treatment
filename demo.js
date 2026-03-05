@@ -101,6 +101,7 @@
             var newsLength = $selector.find(".blockCon3746 .ArticlePicList_Item").length;
             var n = 1;
             $selector.find(".blockCon3746 .overfowH")[0].addEventListener('mousewheel', function (e) {
+                var scrollWidth = $selector.find(".blockCon3746 .overfowH").width() || $selector.find(".blockCon3746 .actives").width();
                 if (doScroll && e.wheelDelta < 0 && newsLength - sum > 3 && $(window).width() > 1200) {
                     if ((newsLength - n) >= 3) {
                         n++;
@@ -108,7 +109,7 @@
                         doScroll = false;
                         sum++;
                         long = -sum * 190;
-                        $selector.find(".blockCon3746 .ArticlePicList_Item").children(".budge").eq(sum - 1).animate({ left: 700 + 'px' }, 100);
+                        $selector.find(".blockCon3746 .ArticlePicList_Item").children(".budge").eq(sum - 1).animate({ left: scrollWidth + 'px' }, 100);
                         $selector.find(".blockCon3746 .actives").animate({ marginTop: long + 'px' });
                         $selector.find(".blockCon3746 .ArticlePicList_Item").children(".budge").eq(sum + 2).animate({ left: 0 + 'px' }, function () { doScroll = true; });
                     }
@@ -120,7 +121,7 @@
                         doScroll = false;
                         sum--;
                         long = -sum * 190;
-                        $selector.find(".blockCon3746 .ArticlePicList_Item").children(".budge").eq(sum + 3).animate({ left: 700 + 'px' }, 100);
+                        $selector.find(".blockCon3746 .ArticlePicList_Item").children(".budge").eq(sum + 3).animate({ left: scrollWidth + 'px' }, 100);
                         $selector.find(".blockCon3746 .actives").animate({ marginTop: long + 'px' });
                         $selector.find(".blockCon3746 .ArticlePicList_Item").children(".budge").eq(sum).animate({ left: 0 + 'px' }, function () { doScroll = true; });
                     }
