@@ -18,7 +18,7 @@
         var winWidth = $(window).width();
         var oneWidth = winWidth * 0.5;
         if (winWidth > 1200) {
-            $selector.find(".wrapper").width(winWidth);
+            $selector.find(".wrapper").css("width", "100%");
             $selector.find(".tile").width(oneWidth);
         } else if (winWidth > 600) {
             $selector.find(".wrapper").css("width", "");
@@ -32,7 +32,7 @@
                 winWidth = $(window).width();
                 oneWidth = winWidth * 0.5;
                 if (winWidth > 1200) {
-                    $selector.find(".wrapper").width(winWidth);
+                    $selector.find(".wrapper").css("width", "100%");
                     $selector.find(".tile").width(oneWidth);
                 } else if (winWidth > 600) {
                     $selector.find(".wrapper").css("width", "");
