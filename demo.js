@@ -27,7 +27,7 @@
                 infinite: true,
                 slidesToShow: 3,
                 slidesToScroll: 1,
-                dots: false,
+                dots: lis > 3,
                 arrows: false,
                 responsive: [
                     {
