@@ -146,7 +146,7 @@
       height: 24px;
       font-size: 18px;
       margin-left: 50px;
-      margin-top: 25px;
+      margin-top: 10px;
       text-overflow: ellipsis;
       overflow: hidden;
       white-space: nowrap;
@@ -154,7 +154,7 @@
 
   .blockCon3746 .outbox .leftText .centerTopical .ArticlePicList_ItemContent .ArticlePicList_ItemContentInnerH5 :not(.edit-normal) {
       font-size: inherit;
-      color: inherit;
+      /* color: inherit; */
       line-height: inherit;
   }
 
@@ -181,7 +181,7 @@
 .blockCon3746 .outbox .leftText .centerTopical .ArticlePicList_ItemContent .articleList-summary {
   font-size: 14px;
   margin: 15px 50px 0 50px;
-  color: #666;
+  /* color: #666; */
 }
 
 .blockCon3746 .outbox .rightPic .txts {
@@ -339,7 +339,7 @@
       height: 24px;
       font-size: 20px;
       margin-left: 50px;
-      margin-top: 25px;
+      margin-top: 10px;
       padding-right: 70px;
   }
 
