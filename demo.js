@@ -54,7 +54,7 @@
             arrows: true,
             prevArrow: $selector.find(".prev"),
             nextArrow: $selector.find(".next"),
-            dots: true,
+            dots: lis > 1,
             autoplay: true,
             autoplaySpeed: 3000,
             pauseOnHover: false,
