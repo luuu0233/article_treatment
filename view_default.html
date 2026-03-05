@@ -58,7 +58,7 @@ background:#f8f8f8 !important;
                          <div class="e_line"></div>
                     <div class="centerTopical">
                     <div class="Article_Container">
-                        <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=3347ea41-7b53-44e4-bc62-5bf8a731bb56>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]    [#if table_data??]        [#list table_data as article ]
+                        <div class="backstage-blocksEditor-wrap" data-isPage="1" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=3347ea41-7b53-44e4-bc62-5bf8a731bb56>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]    [#if table_data??]        [#list table_data as article ]
                             <div class="ArticlePicList_Item [#if article_index ==0 ]actives[/#if]  [#if article_index <3 ]ph[/#if]">
                                 <div class="conglobate"  [@web_backend]data-blocksetting-color="{'border-color':'colorVal-0-${color0!}'}"[/@web_backend]></div>
                                 <div class="budge [#if article_index >2 ]atleft[/#if]">
@@ -107,7 +107,7 @@ background:#f8f8f8 !important;
                            </div>
                             [/#list]    [#else]        [@web_backend]            [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="
                             <p>
-                                请进入"内容"》"文章管理"》"添加文章"，进行文章数据的添加，添加好的文章会自动展示出来。
+                                请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。
                             </p>
                             "/]        [/@web_backend]    [/#if] [/@table_select]</div>
                     </div>
