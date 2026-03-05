@@ -128,6 +128,7 @@
 
 .blockCon9594 .ArticlePicList_Item:nth-child(1) .ArticlePicList_ItemContentInnerH5 {
   width: 70%;
+  max-height: 100px;
 }
 
 .blockCon9594 .ArticlePicList_Item:nth-child(1) .ArticlePicList_ItemContentInnerP {
@@ -202,6 +203,7 @@
 .blockCon9594 .ArticlePicList_Item:not(:first-child) .ArticlePicList_ItemContentInnerH5 {
   overflow: hidden;
   width: calc(100% - 80px);
+  max-height: 50px;
   color: #9b9999;
   margin: 0 40px;
   display: -webkit-box;
