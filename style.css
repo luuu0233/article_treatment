@@ -417,6 +417,10 @@
       width: unset;
   }
 
+  .blockCon3746 .outbox .leftText .centerTopical .ArticlePicList_ItemContent{
+      width: 100%;
+  }
+
   .blockCon3746 .outbox .leftText .centerTopical .ArticlePicList_ItemContent .ArticlePicList_ItemContentInnerH5 {
       height: auto;
       padding: 0 10px;
