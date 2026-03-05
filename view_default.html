@@ -34,7 +34,7 @@
 <div class="location_blockCon5444_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
     <div id="location_${settingId!}" data-settingid="${settingId!}">
         <div class="Article_Container zyw_article_container prod5444 blockCon5444" id="blockCon5444">
-            <div class="backstage-blocksEditor-wrap tw" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=ea9810d2-fa72-49cb-9d41-8dd9e06f39bb>
+            <div class="backstage-blocksEditor-wrap tw" data-isPage="1" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=ea9810d2-fa72-49cb-9d41-8dd9e06f39bb>
                 <div class="prod5444_list">
                     [@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
                     [#if table_data??]
@@ -63,9 +63,11 @@
                                     <p class="articleList-summary ArticlePicList_ItemContentInnerP twitem-docs">
                                         ${article.articleSummary!''}
                                     </p>
+                                    [#if !publishTimeFlag?? || publishTimeFlag == '1']
                                     <div class="ArticlePicList_ItemContentInnerTrans twitem-docs">
                                         ${article.publishTime?string('yyyy')}-${article.publishTime?string('MM')}-${article.publishTime?string('dd')}
                                     </div>
+                                    [/#if]
                                 </div>
                             </div>
                         </div>
