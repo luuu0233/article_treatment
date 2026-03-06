@@ -1,148 +1,146 @@
-[@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-#siteblocks-setting-wrap-${componentBlock.settingId!} .siteblocks-container{
-background-color: #f7f8f9;
-}
+[@web_depand_component_sourceMap terminal="${terminal!'0'}" settingId="${settingId!''}"  uuid="${componentBlock.componentAlias!}${settingId!}" componentAlias="${componentBlock.componentAlias!''}"  /]
+[#assign color0 = '#F14A66']
+ [#if componentBlock.blockStyleClass??]
+    [#if componentBlock.blockStyleClass.colorVal0?? ]
+        [#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [/#if]
+ [/#if]
+ [@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .scrollNews-container0908 .scrollNews-wrap0908 .scrollNews-head0908 .scrollNews-dot0908 div,
+	#siteblocks-setting-wrap-${componentBlock.settingId!} .scrollNews-content0908 .scrollNews-list0908 .scrollNews-item0908 .scrollNews-item-box0908 .scrollNews-item-content0908 .scrollNews-item-btn0908 .scrollNews-item-rd0908,
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .scrollNews-datebox0908,
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .scrollNews-arrow0908 .scrollNews-arrows
+	{
+		background-color:${color0!};
+	}
+	#siteblocks-setting-wrap-${componentBlock.settingId!} .scrollNews-item-content0908 .scrollNews-item-title0908 a:hover{
+		color:${color0!};
+	}
 [/@web_style]
 
-[#assign color0 = '#aa6ecf']
-[#if componentBlock.blockStyleClass??]
-[#if componentBlock.blockStyleClass.colorVal0?? ]
-[#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
-[/#if]
-[/#if]
-
-[@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon10584 .icon{ color:${(color0?replace("-1", ""))!}}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon10584 .h5Style:hover{ color:${(color0?replace("-1", ""))!}}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon10584 .prev{ background-color:${(color0?replace("-1", ""))!}}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon10584 .next{ background-color:${(color0?replace("-1", ""))!}}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon10584 .slick-dots li{ background-color:${(color0?replace("-1", ""))!}}
-[/@web_style]
-
-[@web_backend]<i data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"></i> [/@web_backend]
-
-[@web_backend]
-[@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon10584 .imgWra .imgBox .backstage-blocksEditor-wrapLayer{
-    height:20%;
-}
-
-#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon10584 .imgWra .imgBox .backstage-widgetsettings-component-block{
-    top:8%;
-}
-[/@web_style]
-[/@web_backend]
-
-[@web_language lanCodes='3|45|42|32|29']
-<style>
-    .blockCon10584 .ArticlePicList_ItemContentInner .icon {
-        direction: rtl;
-        text-align: right;
-    }
-    .blockCon10584 .textWra{
-        direction: rtl;
-        text-align: right;
-    }
-    .blockCon10584 .timeBox{
-        justify-content: end;
-    }
-</style>
-[/@web_language]
-
-<style>
-    #blockCon10584 .slide-wra {
-        display: flex;
-        opacity: 0;
-    }
-
-    #blockCon10584 .slide-wra.slick-initialized {
-        display: block;
-        opacity: 1;
-        transition: all 0.5s;
-    }
-
-    #blockCon10584 .Article_Container .prev,
-    #blockCon10584 .Article_Container .next {
-        opacity: 0;
-    }
-
-    #blockCon10584 .Article_Container .prev.slick-arrow,
-    #blockCon10584 .Article_Container .next.slick-arrow {
-        opacity: 1;
-        transition: all 0.5s;
-    }
-</style>
-
-<div class="block10584">
-    <div class="location_blockCon10584_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
-        <div id="location_${settingId!}">
-            <div class="block-10584 blockCon10584" id="blockCon10584" data-settingid="${settingId!}">
-                <ul class="wrapper">
-                    <li class="tile">
-                        <div class="imgWra">
-                            <div class="backstage-blocksEditor-wrap imgBox" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_image" data-auto_uuid=8eb16d0b-ca5b-4537-ad09-d582beb71aca><div class="backstage-componet">
-                                    <div class="backstage-componet-bd"> <a class="blocks-image" href="javascript:void(0)"><img src="//a2.leadongcdn.cn/cloud/ojBpoKijRmiSnrlokklnj/3.jpg" alt="3" title=""></a> </div>
-                                </div></div>
+<div class="scrollNews-container0908">
+                <!--设置居中响应式-->
+                <div class="scrollNews-wrap0908">
+                    <!--文章上方区域-->
+                    <div class="scrollNews-head0908">
+                        <!--模块头部标题-->
+                        <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=7b67f9e2-2cb6-4e27-a8e5-bd105470149a><h2>Latest News</h2></div>
+                        <!--模块小点点-->
+                        <div class="scrollNews-dot0908">
+                            <div [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]></div>
                         </div>
-                        <div class="textBox">
-                            <div class="backstage-blocksEditor-wrap text" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=52bab6c1-085d-4400-9e43-4817f87d48a6><div style="font-size: 36px;line-height: 1.27778;font-weight: 700;margin-bottom:20px;">The Service Attitude Of The Logistics Company Is Very Good</div>There's no difference. It's really worth more.</div>
-                        </div>
-                    </li>
-                    <li class="tile">
-                        <div class="Article_Container" data-page-size="${pageSize!'20'}">
-                            <div class="prev"[@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]><i class="font-icon block-icon block-iconzuo"></i></div>
-                            <div class="next"[@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]><i class="font-icon block-icon block-icongengduo"></i></div>
-                            <div class="backstage-blocksEditor-wrap article-wra" data-isPage="1" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=cdb02bb0-8171-4512-acef-8c4c20a50137><div class="slide-wra">
-                                [@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="${listScroll!'0'}" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"][#if table_data??][#list table_data as article ]
-                                <div class="ArticlePicList_Item article-tile">
-                                    <div class="article-img">
-                                         [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                        <a href="${url}" title="${article.articleTitle!?html}" >[/@phoenix_url]
-                                        <picture>
-                                            <source media="(min-width: 450px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
-                                            <source media="(max-width: 449px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
-                                            <img class="headlines-content-img ArticlePicList_ItemImg" src="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.photoAlt!?html}">
-                                        </picture>
-                                          [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] </a>[/@phoenix_url]
+                        <!--模块简介-->
+                        <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=10105037-10a9-4f2d-82c0-20b51211e424><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry has been the industry's standard
+                            dummy text ever since the been when an unknown printer.</p></div>
+                    </div>
+                    <!--文章轮播区域-->
+                    <div class="scrollNews-content0908">
+                                                <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=ebf042c3-1382-47e9-8aaa-d7834ec8aa83>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}" publishTimeFlag="${publishTimeFlag!'1'}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
+                                                     [#if table_data??]
+                                                    <ul class="scrollNews-list0908 clearfix">
+                                        [#list table_data as article ]
+                            <li class="scrollNews-item0908">
+                                <div class="scrollNews-item-box0908">
+                                    <!--文章缩略图-->
+                                    <div class="scrollNews-item-thumb0908">
+                                        <img class="lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.photoAlt!?html}">
                                     </div>
-                                    <div class="ArticlePicList_ItemContent article-text">
-                                        <div class="ArticlePicList_ItemContentInner">
-                                            <div class="ArticlePicList_ItemContentInnerBox">
-                                                <div class="icon"[@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]>
-                                                [@phoenix_url urlType="infos" commonId="${article.cateId!''}" prefixUrl="${article.cateName!''}"]
-                                                <a  class="article-cate" href="${url}" title="${article.cateName!?html}">${article.cateName!?html}</a>
-                                                [/@phoenix_url]
-                                                </div>
-                                                <div class="textWra">
-                                                <h3 class="ArticlePicList_ItemContentInnerH5 h5Style"> [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                                    <a href="${url}" title="${article.articleTitle!?html}" >${article.articleTitle!?html} </a> [/@phoenix_url]
-                                                </h3>
-                                                <p class="articleList-summary ArticlePicList_ItemContentInnerP pStyle">${article.articleSummary!''}</p>
-                                                </div>
-                                                [#if !publishTimeFlag?? || publishTimeFlag == '1']
-                                                <div class="timeBox">
-                                                    <span><i class="font-icon block-icon block-iconshizhong"></i></span>
-                                                    <span class="time">${article.publishTime?string('MMMM')} ${article.publishTime?string('dd')},${article.publishTime?string('yyyy')}</span>
-                                                </div>
-                                                [/#if]
+                                    <!-- 文章内容区 -->
+                                    <div class="scrollNews-item-content0908">
+                                        <h3 class="scrollNews-item-title0908" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                                        [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                                            <a href="${url!''}" title="${article.articleTitle!?html}">${article.articleTitle!?html}</a>
+                                            [/@phoenix_url]
+                                        </h3>
+                                        <div class="scrollNews-item-meta0908" style="display:none">
+                                            <div class="scrollNews-item-author0908">
+                                                <i class="fa fa-user"></i>
+                                                <span>${article.articleAuthor!?html}</span>
+                                            </div>
+
+                                            <div class="scrollNews-item-comment0908">
+                                                <i class="fa fa-comments"></i>
+                                                <span>${article.commentNum!?html}</span>
                                             </div>
                                         </div>
+                                        <p class="scrollNews-item-text0908">
+                                                ${article.articleSummary!''}
+                                        </p>
+                                        <div class="scrollNews-item-btn0908">
+                                        		<div class="scrollNews-item-rd0908" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                                                [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                                                	<a href="${url!''}" title="read more" >[@s.m "phoenix_read_more" /]</a>
+        										[/@phoenix_url]
+                                                </div>
+                                        </div>
                                     </div>
-
-                                </div> [/#list][#else]
-
-                                  [@web_backend] [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/] [/@web_backend] [/#if] [/@table_select]
+                                    [#if publishTimeFlag?? && publishTimeFlag == '1']
+                                    <div class="scrollNews-datebox0908" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                                        <strong>${article.publishTime?string("dd")} ${article.publishTime?string("MM")}</strong>
+                                        <span>${article.publishTime?string("yyyy")}</span>
+                                    </div>
+                                    [/#if]
                                 </div>
-[@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-        $(function(){
-        window._block_namespaces_['blockCon10584'].init({'settingId':'${settingId!}','nodeId':'${nodeId!}','pageSize':'${pageSize!'20'}'});
-        });
-[/@web_javascript]</div>
+                            </li>
+                            [/#list]
+                        </ul>
+                              [#else]
+                                [@web_backend]
+                                    [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
+                                [/@web_backend]
+                                 [/#if]
+                                  
+                                  [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"] 
+                                  	$(function(){ 
+                                   			scrollNewsInit({'settingId':'${settingId!}','nodeId':'${nodeId!}'});
+                                  			function scrollNewsInit(nodeObj){
+                                  					var selector=$('div[data-settingid=' + nodeObj.settingId + '] div[data-auto_uuid=' + nodeObj.nodeId + ']');
+                                  					selector.find(".scrollNews-list0908").slick({
+                                                        autoplay: true,
+                                                        autoplaySpeed: 2500,
+                                                        slidesToShow: 3,
+                                                        slidesToScroll: 1,
+                                                        arrows: false,
+                                                        responsive: [{
+                                                            breakpoint: 1200,
+                                                            settings: {
+                                                                slidesToShow: 3,
+                                                                slidesToScroll: 1,
+                                                                infinite: true,
+                                                            }
+                                                        }, {
+                                                            breakpoint: 989,
+                                                            settings: {
+                                                                slidesToShow: 2,
+                                                                slidesToScroll: 1
+                                                            }
+                                                        }, {
+                                                            breakpoint: 480,
+                                                            settings: {
+                                                                slidesToShow: 1,
+                                                                slidesToScroll: 1
+                                                            }
 
+                                                        }]
+                                                    });
+                                                    $(document).on('click','.scrollNews-prev0908', function () {
+                                                        selector.find(".scrollNews-list0908").slick('slickPrev');
+                                                    });
+                                                     $(document).on('click','.scrollNews-next0908', function () {
+                                                        selector.find(".scrollNews-list0908").slick('slickNext');
+                                                    })
+                                  			}
+                                 })
+                                 [/@web_javascript]
+                                 [/@table_select]</div>
+                        <div class="scrollNews-arrow0908">
+                            <div class="scrollNews-arrows scrollNews-prev0908" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                                <i class="fa fa-chevron-left"></i>
+                            </div>
+                            <div class="scrollNews-arrows scrollNews-next0908" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                                <i class="fa fa-chevron-right"></i>
+                            </div>
                         </div>
-                    </li>
-                </ul>
+                    </div>
+                </div>
             </div>
-        </div>
-    </div>
-</div>
