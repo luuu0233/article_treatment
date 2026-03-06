@@ -1,146 +1,154 @@
 [@web_depand_component_sourceMap terminal="${terminal!'0'}" settingId="${settingId!''}"  uuid="${componentBlock.componentAlias!}${settingId!}" componentAlias="${componentBlock.componentAlias!''}"  /]
+
 [#assign color0 = '#F14A66']
- [#if componentBlock.blockStyleClass??]
+[#if componentBlock.blockStyleClass??]
     [#if componentBlock.blockStyleClass.colorVal0?? ]
         [#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
     [/#if]
- [/#if]
- [@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-    #siteblocks-setting-wrap-${componentBlock.settingId!} .scrollNews-container0908 .scrollNews-wrap0908 .scrollNews-head0908 .scrollNews-dot0908 div,
-	#siteblocks-setting-wrap-${componentBlock.settingId!} .scrollNews-content0908 .scrollNews-list0908 .scrollNews-item0908 .scrollNews-item-box0908 .scrollNews-item-content0908 .scrollNews-item-btn0908 .scrollNews-item-rd0908,
-    #siteblocks-setting-wrap-${componentBlock.settingId!} .scrollNews-datebox0908,
-    #siteblocks-setting-wrap-${componentBlock.settingId!} .scrollNews-arrow0908 .scrollNews-arrows
-	{
-		background-color:${color0!};
-	}
-	#siteblocks-setting-wrap-${componentBlock.settingId!} .scrollNews-item-content0908 .scrollNews-item-title0908 a:hover{
-		color:${color0!};
-	}
+[/#if]
+
+[@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon2071 .scrollNews-wrap0908 .scrollNews-head0908 .scrollNews-dot0908 div,
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon2071 .scrollNews-content0908 .scrollNews-list0908 .scrollNews-item0908 .scrollNews-item-box0908 .scrollNews-item-content0908 .scrollNews-item-btn0908 .scrollNews-item-rd0908,
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon2071 .scrollNews-datebox0908,
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon2071 .scrollNews-arrow0908 .scrollNews-arrows { background-color: ${(color0?replace("-1", ""))!}; }
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon2071 .scrollNews-item-content0908 .scrollNews-item-title0908 a:hover { color: ${(color0?replace("-1", ""))!}; }
 [/@web_style]
 
-<div class="scrollNews-container0908">
-                <!--设置居中响应式-->
-                <div class="scrollNews-wrap0908">
-                    <!--文章上方区域-->
-                    <div class="scrollNews-head0908">
-                        <!--模块头部标题-->
-                        <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=7b67f9e2-2cb6-4e27-a8e5-bd105470149a><h2>Latest News</h2></div>
-                        <!--模块小点点-->
-                        <div class="scrollNews-dot0908">
-                            <div [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]></div>
-                        </div>
-                        <!--模块简介-->
-                        <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=10105037-10a9-4f2d-82c0-20b51211e424><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry has been the industry's standard
-                            dummy text ever since the been when an unknown printer.</p></div>
+[@web_language lanCodes='3|45|42|32|29']
+<style>
+    .blockCon2071 .scrollNews-head0908,
+    .blockCon2071 .scrollNews-head0908 .backstage-blocksEditor-wrap[data-blocksEditor-type="phoenix_blocks_text"],
+    .blockCon2071 .scrollNews-head0908 h2,
+    .blockCon2071 .scrollNews-head0908 p {
+        direction: rtl;
+        text-align: center;
+    }
+    .blockCon2071 .scrollNews-item-content0908 .scrollNews-item-title0908,
+    .blockCon2071 .scrollNews-item-content0908 .scrollNews-item-text0908,
+    .blockCon2071 .scrollNews-item-btn0908 {
+        direction: rtl;
+        text-align: right;
+    }
+</style>
+[/@web_language]
+
+<style>
+    #blockCon2071 .scrollNews-list0908 {
+        display: flex;
+        opacity: 0;
+    }
+    #blockCon2071 .scrollNews-list0908.slick-initialized {
+        display: block;
+        opacity: 1;
+        transition: all 0.5s;
+    }
+    #blockCon2071 .scrollNews-arrow0908 {
+        opacity: 0;
+    }
+    #blockCon2071 .scrollNews-content0908:has(.scrollNews-list0908.slick-initialized) .scrollNews-arrow0908 {
+        opacity: 1;
+        transition: all 0.5s;
+    }
+</style>
+
+<div class="location_blockCon2071_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
+    <div id="location_${settingId!}">
+        <div class="scrollNews-container0908 blockCon2071" id="blockCon2071">
+            <!--设置居中响应式-->
+            <div class="scrollNews-wrap0908">
+                <!--文章上方区域-->
+                <div class="scrollNews-head0908">
+                    <!--模块头部标题-->
+                    <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=7b67f9e2-2cb6-4e27-a8e5-bd105470149a>
+                        <h2>Latest News</h2>
                     </div>
-                    <!--文章轮播区域-->
-                    <div class="scrollNews-content0908">
-                                                <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=ebf042c3-1382-47e9-8aaa-d7834ec8aa83>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}" publishTimeFlag="${publishTimeFlag!'1'}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
-                                                     [#if table_data??]
-                                                    <ul class="scrollNews-list0908 clearfix">
-                                        [#list table_data as article ]
-                            <li class="scrollNews-item0908">
-                                <div class="scrollNews-item-box0908">
-                                    <!--文章缩略图-->
-                                    <div class="scrollNews-item-thumb0908">
-                                        <img class="lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.photoAlt!?html}">
-                                    </div>
-                                    <!-- 文章内容区 -->
-                                    <div class="scrollNews-item-content0908">
-                                        <h3 class="scrollNews-item-title0908" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]>
-                                        [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                            <a href="${url!''}" title="${article.articleTitle!?html}">${article.articleTitle!?html}</a>
-                                            [/@phoenix_url]
-                                        </h3>
-                                        <div class="scrollNews-item-meta0908" style="display:none">
-                                            <div class="scrollNews-item-author0908">
-                                                <i class="fa fa-user"></i>
-                                                <span>${article.articleAuthor!?html}</span>
-                                            </div>
-
-                                            <div class="scrollNews-item-comment0908">
-                                                <i class="fa fa-comments"></i>
-                                                <span>${article.commentNum!?html}</span>
-                                            </div>
+                    <!--模块小点点-->
+                    <div class="scrollNews-dot0908">
+                        <div [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]></div>
+                    </div>
+                    <!--模块简介-->
+                    <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=10105037-10a9-4f2d-82c0-20b51211e424>
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry has been the industry's standard
+                            dummy text ever since the been when an unknown printer.</p>
+                    </div>
+                </div>
+                <!--文章轮播区域-->
+                <div class="scrollNews-content0908">
+                    <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=ebf042c3-1382-47e9-8aaa-d7834ec8aa83>
+                        [@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}" publishTimeFlag="${publishTimeFlag!'1'}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
+                        [#if table_data??]
+                            <ul class="scrollNews-list0908 clearfix">
+                                [#list table_data as article ]
+                                <li class="scrollNews-item0908">
+                                    <div class="scrollNews-item-box0908">
+                                        <!--文章缩略图-->
+                                        <div class="scrollNews-item-thumb0908">
+                                            <img class="lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.photoAlt!?html}">
                                         </div>
-                                        <p class="scrollNews-item-text0908">
-                                                ${article.articleSummary!''}
-                                        </p>
-                                        <div class="scrollNews-item-btn0908">
-                                        		<div class="scrollNews-item-rd0908" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                                        <!-- 文章内容区 -->
+                                        <div class="scrollNews-item-content0908">
+                                            <h3 class="scrollNews-item-title0908" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]>
                                                 [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                                	<a href="${url!''}" title="read more" >[@s.m "phoenix_read_more" /]</a>
-        										[/@phoenix_url]
+                                                <a href="${url!''}" title="${article.articleTitle!?html}">${article.articleTitle!?html}</a>
+                                                [/@phoenix_url]
+                                            </h3>
+                                            <div class="scrollNews-item-meta0908" style="display:none">
+                                                <div class="scrollNews-item-author0908">
+                                                    <i class="fa fa-user"></i>
+                                                    <span>${article.articleAuthor!?html}</span>
                                                 </div>
+                                                <div class="scrollNews-item-comment0908">
+                                                    <i class="fa fa-comments"></i>
+                                                    <span>${article.commentNum!?html}</span>
+                                                </div>
+                                            </div>
+                                            <p class="scrollNews-item-text0908">
+                                                ${article.articleSummary!''}
+                                            </p>
+                                            <div class="scrollNews-item-btn0908">
+                                                <div class="scrollNews-item-rd0908" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                                                    [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                                                    <a href="${url!''}" title="read more" >[@s.m "NipAfUKKMfwL_scrollNews_readMore" /]</a>
+                                                    [/@phoenix_url]
+                                                </div>
+                                            </div>
                                         </div>
+                                        [#if publishTimeFlag?? && publishTimeFlag == '1']
+                                        <div class="scrollNews-datebox0908" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                                            <strong>${article.publishTime?string("dd")} ${article.publishTime?string("MM")}</strong>
+                                            <span>${article.publishTime?string("yyyy")}</span>
+                                        </div>
+                                        [/#if]
                                     </div>
-                                    [#if publishTimeFlag?? && publishTimeFlag == '1']
-                                    <div class="scrollNews-datebox0908" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
-                                        <strong>${article.publishTime?string("dd")} ${article.publishTime?string("MM")}</strong>
-                                        <span>${article.publishTime?string("yyyy")}</span>
-                                    </div>
-                                    [/#if]
-                                </div>
-                            </li>
-                            [/#list]
-                        </ul>
-                              [#else]
-                                [@web_backend]
-                                    [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
-                                [/@web_backend]
-                                 [/#if]
-                                  
-                                  [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"] 
-                                  	$(function(){ 
-                                   			scrollNewsInit({'settingId':'${settingId!}','nodeId':'${nodeId!}'});
-                                  			function scrollNewsInit(nodeObj){
-                                  					var selector=$('div[data-settingid=' + nodeObj.settingId + '] div[data-auto_uuid=' + nodeObj.nodeId + ']');
-                                  					selector.find(".scrollNews-list0908").slick({
-                                                        autoplay: true,
-                                                        autoplaySpeed: 2500,
-                                                        slidesToShow: 3,
-                                                        slidesToScroll: 1,
-                                                        arrows: false,
-                                                        responsive: [{
-                                                            breakpoint: 1200,
-                                                            settings: {
-                                                                slidesToShow: 3,
-                                                                slidesToScroll: 1,
-                                                                infinite: true,
-                                                            }
-                                                        }, {
-                                                            breakpoint: 989,
-                                                            settings: {
-                                                                slidesToShow: 2,
-                                                                slidesToScroll: 1
-                                                            }
-                                                        }, {
-                                                            breakpoint: 480,
-                                                            settings: {
-                                                                slidesToShow: 1,
-                                                                slidesToScroll: 1
-                                                            }
-
-                                                        }]
-                                                    });
-                                                    $(document).on('click','.scrollNews-prev0908', function () {
-                                                        selector.find(".scrollNews-list0908").slick('slickPrev');
-                                                    });
-                                                     $(document).on('click','.scrollNews-next0908', function () {
-                                                        selector.find(".scrollNews-list0908").slick('slickNext');
-                                                    })
-                                  			}
-                                 })
-                                 [/@web_javascript]
-                                 [/@table_select]</div>
-                        <div class="scrollNews-arrow0908">
-                            <div class="scrollNews-arrows scrollNews-prev0908" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
-                                <i class="fa fa-chevron-left"></i>
-                            </div>
-                            <div class="scrollNews-arrows scrollNews-next0908" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
-                                <i class="fa fa-chevron-right"></i>
-                            </div>
+                                </li>
+                                [/#list]
+                            </ul>
+                        [#else]
+                            [@web_backend]
+                                [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
+                            [/@web_backend]
+                        [/#if]
+                        [/@table_select]
+                        [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+                            $(function () {
+                                window._block_namespaces_['blockCon2071'].init({
+                                    'settingId': '${settingId!}',
+                                    'nodeId': '${nodeId!}'
+                                });
+                            });
+                        [/@web_javascript]
+                    </div>
+                    <div class="scrollNews-arrow0908">
+                        <div class="scrollNews-arrows scrollNews-prev0908" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                            <i class="fa fa-chevron-left"></i>
+                        </div>
+                        <div class="scrollNews-arrows scrollNews-next0908" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]>
+                            <i class="fa fa-chevron-right"></i>
                         </div>
                     </div>
                 </div>
             </div>
+        </div>
+    </div>
+</div>
