@@ -355,7 +355,7 @@ div.blockCon23024 .time {
     }
 
     .blockCon23024 .pageSize{
-        display: block;
+        display: none;
     }
 
     .blockCon23024 .ArtItem:first-child {
