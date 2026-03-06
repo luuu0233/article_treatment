@@ -130,7 +130,7 @@
     letter-spacing: .05em;
     display: -webkit-box;
     -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
+    -webkit-line-clamp: 1;
     overflow: hidden;
 
 
@@ -151,13 +151,15 @@
 
     font-size: 14px;
     font-weight: 400;
-    line-height: 1.71429;
+    /* line-height: 1.71429; */
+    line-height: 1.5;
     color: #9b9b9b;
     display: -webkit-box;
     -webkit-box-orient: vertical;
-    -webkit-line-clamp: 6;
+    -webkit-line-clamp: 5;
     overflow: hidden;
     /* height: 121px; */
+    max-height: 144px;
     transition-delay: .31s;
 }
 
