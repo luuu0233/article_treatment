@@ -1,4 +1,4 @@
-.QX-23024 {
+.blockCon23024 {
     /* max-width: 1200px; */
     margin: 0 auto;
     padding: 20px 0;
@@ -6,20 +6,22 @@
     word-break: break-word;
 }
 
-div.QX-23024 .title {
+div.blockCon23024 .title {
     color: #000;
     font-size: 36px;
     margin: 0 10px 30px;
 }
-.QX-23024 .pageSize2{
+
+.blockCon23024 .pageSize2{
     display: none;
-}   
-.QX-23024 .clearfix {
+}
+
+.blockCon23024 .clearfix {
     clear: both;
     zoom: 1;
 }
 
-.QX-23024 .clearfix:after {
+.blockCon23024 .clearfix:after {
     content: "\0020";
     display: block;
     height: 0;
@@ -28,7 +30,7 @@ div.QX-23024 .title {
     overflow: hidden;
 }
 
-.QX-23024 .ArtItem {
+.blockCon23024 .ArtItem {
     position: relative;
     outline: none;
     background: #f9f9f9;
@@ -38,77 +40,77 @@ div.QX-23024 .title {
     display: flex;
 }
 
-.QX-23024 .ArtItem:first-child {
+.blockCon23024 .ArtItem:first-child {
     height: 650px;
     flex-wrap: wrap;
 
 }
 
-.QX-23024 .ArtItem:first-child .imgBox {
+.blockCon23024 .ArtItem:first-child .imgBox {
     width: 100%;
     height: 435px;
 }
 
-.QX-23024 .ArtItem:first-child .Artcont {
+.blockCon23024 .ArtItem:first-child .Artcont {
     height: calc(100% - 435px);
     width: 100%;
 }
 
-.QX-23024 .Art {
+.blockCon23024 .Art {
     display: flex;
     position: relative;
 }
 
-.QX-23024 .Article_Container {
+.blockCon23024 .Article_Container {
     position: relative;
 }
 
 
 
-.QX-23024 .left {
+.blockCon23024 .left {
     width: 540px;
     margin: 5px 30px 5px 10px;
     height: 650px;
 }
 
-.QX-23024 .ArtList {
+.blockCon23024 .ArtList {
     position: relative;
     width: 100%;
 }
 
-.QX-23024 .imgBox a {
+.blockCon23024 .imgBox a {
     outline: none;
     display: block;
     height: 100%;
 }
 
-.QX-23024 .imgBox img {
+.blockCon23024 .imgBox img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     transition: all 0.5s;
 }
 
-.QX-23024 .imgBox {
+.blockCon23024 .imgBox {
     width: 280px;
     height: 210px;
     position: relative;
-    
+
     overflow: hidden;
 }
 
-.QX-23024 .Artcont {
+.blockCon23024 .Artcont {
     width: calc(100% - 280px);
     position: relative;
 }
 
-.QX-23024 .ArtInner {
+.blockCon23024 .ArtInner {
     padding: 20px 25px;
     position: relative;
     height: calc(100% - 40px);
 }
 
-div.QX-23024 .ArtH3 {
+div.blockCon23024 .ArtH3 {
     white-space: nowrap;
     width: 100%;
     text-overflow: ellipsis;
@@ -118,36 +120,36 @@ div.QX-23024 .ArtH3 {
     font-size: 18px;
 }
 
-.QX-23024 .ArtH3 a {
+.blockCon23024 .ArtH3 a {
     color: inherit;
 }
 
-div.QX-23024 .ArtText {
+div.blockCon23024 .ArtText {
     font-size: 14px;
     margin-top: 10px;
     line-height: 1.7;
     display: -webkit-box;
     -webkit-box-orient: vertical;
-    -webkit-line-clamp: 4;
+    -webkit-line-clamp: 3;
     overflow: hidden;
 }
 
-.QX-23024 .ArticlePicList_ItemContentInnerA {
+.blockCon23024 .ArticlePicList_ItemContentInnerA {
     display: none;
 }
 
-div.QX-23024 .time {
+div.blockCon23024 .time {
     position: absolute;
     left: 25px;
-    bottom: 20px;
+    bottom: 10px;
     color: #000;
 }
 
-.QX-23024 .smalltime {
+.blockCon23024 .smalltime {
     display: none;
 }
 
-.QX-23024 .pagination {
+.blockCon23024 .pagination {
     margin: 30px auto 0;
     text-align: center;
     display: block;
@@ -155,12 +157,12 @@ div.QX-23024 .time {
     float: left;
 }
 
-.QX-23024 .paging {
+.blockCon23024 .paging {
     display: flex;
     justify-content: center;
 }
 
-.QX-23024 .paging li {
+.blockCon23024 .paging li {
     width: 25px;
     height: 25px;
     margin: 0 5px;
@@ -172,21 +174,25 @@ div.QX-23024 .time {
     transition: all .3s;
 }
 
-.QX-23024 .paging li.active {
+.blockCon23024 .paging li.active {
     color: #fff;
     background: #376dce;
 }
-.QX-23024 .paging li.active * {
+
+.blockCon23024 .paging li.active * {
     color: #fff;
 }
-.QX-23024 .paging li:hover {
+
+.blockCon23024 .paging li:hover {
     background-color: #376dce;
     color: #fff;
 }
-.QX-23024 .paging li:hover * {
+
+.blockCon23024 .paging li:hover * {
     color: #fff;
 }
-.QX-23024 .paging li a {
+
+.blockCon23024 .paging li a {
     font-size:14px !important;
     color: inherit !important;
     width: 27px !important;
@@ -197,56 +203,75 @@ div.QX-23024 .time {
      text-align: cneter !important;
 }
 
-.QX-23024 .pagination li>a#previousPage {
+.blockCon23024 .pagination li>a#previousPage {
     margin-right: 0;
     background-position: left center;
     padding-top: 1px;
     display: unset;
 }
 
-.QX-23024 .pagination li>a#nextPage {
+.blockCon23024 .pagination li>a#nextPage {
     margin-left: 0;
     background-position: right center;
     padding-top: 1px;
     display: unset;
 }
-.QX-23024 .ArtItem:hover img{
+
+.blockCon23024 .ArtItem:hover img{
     transform: scale(1.1);
     transition: all 0.5s;
 }
+
+.blockCon23024 .backstage-blocksEditor-wrap .backstage-blocksEditor-wrap-text .backstage-widgetsettings-tools-zindex {
+    top: 50%;
+}
+
 @media screen and (max-width:1200px) {
-    .QX-23024 {
+    .location_blockCon23024_pack:not(.container) {
+        width: 100%;
+        margin: auto;
+    }
+
+    .location_blockCon23024_pack.container .blockCon23024 {
+        width: calc(100% - 20px);
+        margin: 0 10px;
+        padding: 0;
+    }
+
+    .blockCon23024 {
         padding: 20px 10px;
     }
-    .QX-23024 .title {
+
+    .blockCon23024 .title {
         margin: 0 10px 20px;
     }
-    .QX-23024 .left {
+
+    .blockCon23024 .left {
         width: 440px;
         margin: 5px 20px 5px 10px;
         height: 570px;
     }
 
-    .QX-23024 .ArtItem:first-child {
+    .blockCon23024 .ArtItem:first-child {
         height: 560px;
     }
 
-    .QX-23024 .ArtItem:first-child .imgBox {
+    .blockCon23024 .ArtItem:first-child .imgBox {
         width: 100%;
         height: 0;
         padding-bottom: 75%;
         position: relative;
     }
 
-    .QX-23024 .ArtItem:first-child .ArtText {
+    .blockCon23024 .ArtItem:first-child .ArtText {
         margin-bottom: 20px;
     }
 
-    .QX-23024 .ArtItem:first-child .Artcont {
+    .blockCon23024 .ArtItem:first-child .Artcont {
         height: auto;
     }
 
-    .QX-23024 .ArtItem:first-child .imgBox img {
+    .blockCon23024 .ArtItem:first-child .imgBox img {
         width: 100%;
         height: 100%;
         object-fit: cover;
@@ -255,97 +280,97 @@ div.QX-23024 .time {
         top: 0;
     }
 
-    .QX-23024 .left .imgBox {
+    .blockCon23024 .left .imgBox {
         height: 330px;
     }
 
 
-    .QX-23024 .imgBox {
+    .blockCon23024 .imgBox {
         width: 240px;
         height: 180px;
     }
 
 
 
-    .QX-23024 .Artcont {
+    .blockCon23024 .Artcont {
         width: calc(100% - 240px);
     }
 
 
 
-    .QX-23024 .ArtInner {
+    .blockCon23024 .ArtInner {
         padding: 15px;
         position: relative;
         height: calc(100% - 30px);
     }
 
-    .QX-23024 .left .ArtText {
+    .blockCon23024 .left .ArtText {
         -webkit-line-clamp: 5;
     }
 
-    .QX-23024 .ArtText {
+    .blockCon23024 .ArtText {
         -webkit-line-clamp: 3;
     }
 
-    div.QX-23024 .time {
+    div.blockCon23024 .time {
         left: 20px;
     }
 }
 
 @media screen and (max-width:1200px) {
-    .QX-23024 .imgBox {
+    .blockCon23024 .imgBox {
         width: 200px;
         height: 150px;
     }
 
-    .QX-23024 .ArtItem:first-child {
+    .blockCon23024 .ArtItem:first-child {
         height: 470px;
     }
 
-    .QX-23024 .Artcont {
+    .blockCon23024 .Artcont {
         width: calc(100% - 200px);
     }
 
-    .QX-23024 .ArtH3 {
+    .blockCon23024 .ArtH3 {
         font-size: 18px;
     }
 
-    .QX-23024 .ArtText {
+    .blockCon23024 .ArtText {
         line-height: 1.4;
     }
 
-    div.QX-23024 .time {
+    div.blockCon23024 .time {
         left: 15px;
         bottom: 15px;
     }
 }
 
 @media screen and (max-width:1024px) {
-    .QX-23024 {
+    .blockCon23024 {
         padding: 20px 10px;
     }
 
-    .QX-23024 .pageSize2{
+    .blockCon23024 .pageSize2{
         display: block;
     }
 
-    .QX-23024 .pageSize{
-        display: none;
+    .blockCon23024 .pageSize{
+        display: block;
     }
 
-    .QX-23024 .ArtItem:first-child {
+    .blockCon23024 .ArtItem:first-child {
         height: auto;
     }
 
-    .QX-23024 .ArtItem:nth-child(1) {
+    .blockCon23024 .ArtItem:nth-child(1) {
         margin: 0 10px;
     }
 
-    .QX-23024 .ArtItem:nth-child(2) {
+    .blockCon23024 .ArtItem:nth-child(2) {
         margin: 0 10px;
     }
 
-    .QX-23024 .ArtItem {
+    .blockCon23024 .ArtItem {
         width: calc(50% - 20px);
         margin: 20px 10px 0px;
         flex-wrap: wrap;
@@ -353,20 +378,20 @@ div.QX-23024 .time {
         float: unset;
     }
 
-    .QX-23024 .ArtInner {
+    .blockCon23024 .ArtInner {
         padding: 20px 20px 0;
         position: relative;
         height: auto;
     }
 
-    div.QX-23024 .time {
+    div.blockCon23024 .time {
         left: 0;
         position: relative;
         bottom: 0;
         margin: 0 20px 20px;
     }
 
-    .QX-23024 .ArtList {
+    .blockCon23024 .ArtList {
         width: 100%;
         height: auto;
         margin: 0;
@@ -376,35 +401,35 @@ div.QX-23024 .time {
 
 
 
-    .QX-23024 .imgBox {
+    .blockCon23024 .imgBox {
         width: 100%;
         height: 0;
         padding-bottom: 75%;
     }
 
-    .QX-23024 .imgBox img {
+    .blockCon23024 .imgBox img {
         position: absolute;
         left: 0;
         top: 0;
     }
 
-    .QX-23024 .Artcont {
+    .blockCon23024 .Artcont {
         width: 100%;
     }
 
-    .QX-23024 .smalltime {
+    .blockCon23024 .smalltime {
         display: block;
     }
 
-    .QX-23024 .bigtime {
+    .blockCon23024 .bigtime {
         display: none;
     }
 
-    .QX-23024 .ArtH3 {
+    .blockCon23024 .ArtH3 {
         font-size: 18px;
     }
 
-    .QX-23024 .ArtText {
+    .blockCon23024 .ArtText {
         line-height: 1.7;
         margin-bottom: 20px;
     }
@@ -412,11 +437,11 @@ div.QX-23024 .time {
 }
 
 @media screen and (max-width:510px) {
-    .QX-23024 .ArtItem {
+    .blockCon23024 .ArtItem {
         width: calc(100% - 20px);
     }
 
-    .QX-23024 .ArtItem:nth-child(2) {
+    .blockCon23024 .ArtItem:nth-child(2) {
         margin: 20px 10px 0;
     }
 }

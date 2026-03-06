@@ -6,44 +6,41 @@
 [/#if]
 [/#if]
 [@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-#siteblocks-setting-wrap-${componentBlock.settingId!} .QX-23024 .ArtItem:hover .ArtH3{ color:${color0!}}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .QX-23024 .paging li{ border-color:${color0!}}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .QX-23024 .paging li.active{ background-color:${color0!}}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .QX-23024 .paging li:hover{ background-color:${color0!}}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon23024 .ArtItem:hover .ArtH3{ color:${(color0?replace("-1", ""))!}}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon23024 .paging li{ border-color:${(color0?replace("-1", ""))!}}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon23024 .paging li.active{ background-color:${(color0?replace("-1", ""))!}}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon23024 .paging li:hover{ background-color:${(color0?replace("-1", ""))!}}
 [/@web_style]
-[@web_backend]<i data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"></i> [/@web_backend]
-[@web_backend]
-    <style>
-       .QX-23024 .pageSize2{
-           display: block;
-        }
-       .QX-23024 .pageSize2 .ArtList{
-           display: none;
-        }
-    </style>
-[/@web_backend]
 [@web_language lanCodes='3|45|42|32|29']
 <style>
-    .QX-23024 .ArtInner{
+    .blockCon23024 .ArtInner{
         direction: rtl;
         text-align: right;
     }
-    .QX-23024 .smalltime{
+    .blockCon23024 .smalltime{
         text-align:right;
     }
     @media screen and (min-width: 768px){
-         div .QX-23024 .time{
+         div .blockCon23024 .time{
             left:unset;
             right: 25px;
         }
     }
-   
+
 </style>
 [/@web_language]
+[@web_backend]<i data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"></i> [/@web_backend]
+[@web_backend]
+    <style>
+       .blockCon23024 .pageSize2{
+           display: none;
+        }
+    </style>
+[/@web_backend]
 
-<div class="${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
+<div class="location_blockCon23024_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
 	<div id="location_${settingId!}">
-		<div class="QX-23024">
+		<div class="QX-23024 blockCon23024" id="blockCon23024">
     <div class="backstage-blocksEditor-wrap title" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=e5370a1e-5cbb-41af-8d51-05585d8cebb7>Latest News</div>
     <div class="Article_Container">
         <!-- 移动端 -->
@@ -52,23 +49,23 @@
            <div class="ArtList clearfix">
             [#if table_data??]
             [#list table_data as article ]
-           
+
             <div class="ArtItem">
                  <div class="imgBox">
-                     [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] <a href="${url}">[/@phoenix_url] 
+                     [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] <a href="${url}">[/@phoenix_url]
                     <picture>
                         <source media="(min-width: 769px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
                         <source media="(max-width: 768px)" srcset="[@pic_url src='${article.photoUrlNormal!}' width='400' height='300'][/@pic_url]" />
                         <img class="headlines-content-img ArticlePicList_ItemImg lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.photoAlt!?html}" title="${article.articleTitle!?html}">
                     </picture>
-                    [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] </a> [/@phoenix_url] 
+                    [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] </a> [/@phoenix_url]
                 </div>
                 <div class="Artcont">
                         <div class="ArtInner">
                             <h3 class="ArtH3">
                             [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html} </a> 
-                            [/@phoenix_url] 
+                                <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html} </a>
+                            [/@phoenix_url]
                             </h3>
                             <p class="articleList-summary ArtText">${article.articleSummary!''}</p>
                             [#if !(publishTimeFlag?? && publishTimeFlag == '0')]
@@ -93,8 +90,8 @@
                                 [/#if]
                             </time>
                             [/#if]
-                            
-                        </div>                 
+
+                        </div>
                 </div>
                 [#if !(publishTimeFlag?? && publishTimeFlag == '0')]
                 <div class="time smalltime">
@@ -122,7 +119,7 @@
             [/#list]
         [#if paginationFlag?? && paginationFlag == '1']
             <div class="pagination" >
-                [@pagination pageClass="paging" noFollowFlag="${noFollowFlag!'0'}" currentPage="${(pageNum!1)?number}"  totalRecord="${totalRecord!'0'}" pageSize="${pageSize!'8'}" settingId="${settingId!''}" pageAjax="0" jumpFlag="0" ajaxFunctionName="temp1${settingId!}" ajaxParam="?articleCate_ids=${articleCate_ids!''}&article_ids=${article_ids!''}&infoGroupId=${infoGroupId!''}" /] 
+                [@pagination pageClass="paging" noFollowFlag="${noFollowFlag!'0'}" currentPage="${(pageNum!1)?number}"  totalRecord="${totalRecord!'0'}" pageSize="${pageSize!'8'}" settingId="${settingId!''}" pageAjax="0" jumpFlag="0" ajaxFunctionName="temp1${settingId!}" ajaxParam="?articleCate_ids=${articleCate_ids!''}&article_ids=${article_ids!''}&infoGroupId=${infoGroupId!''}" /]
             </div>
         [/#if]
         [@web_javascript collect="true" pm_script="${settingId!}"]
@@ -146,17 +143,17 @@
                             $('#siteblocks-setting-wrap-${settingId!}  .pageSize2').html(response);
                         }).always(function (response, textStatus, jqXHR) {
                     });
-                }   
+                }
 
         [/@web_javascript]
             [#else]
             [@web_backend]
-            [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
+            [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入"内容"》"文章管理"》"添加文章"，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
             [/@web_backend]
             [/#if]
-           
+
             </div>
-           
+
              [/@table_select]</div>
         <!-- pc端 -->
         [@web_backend]<span>pc端效果设置项</span> [/@web_backend]
@@ -164,23 +161,23 @@
            <div class="ArtList clearfix">
             [#if table_data??]
             [#list table_data as article ]
-           
+
             <div class="ArtItem">
                  <div class="imgBox">
-                     [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] <a href="${url}">[/@phoenix_url] 
+                     [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] <a href="${url}">[/@phoenix_url]
                     <picture>
                         <source media="(min-width: 769px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
                         <source media="(max-width: 768px)" srcset="[@pic_url src='${article.photoUrlNormal!}' width='400' height='300'][/@pic_url]" />
                         <img class="headlines-content-img ArticlePicList_ItemImg lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.photoAlt!?html}" title="${article.articleTitle!?html}">
                     </picture>
-                    [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] </a> [/@phoenix_url] 
+                    [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] </a> [/@phoenix_url]
                 </div>
                 <div class="Artcont">
                         <div class="ArtInner">
                             <h3 class="ArtH3">
                             [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html} </a> 
-                            [/@phoenix_url] 
+                                <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html} </a>
+                            [/@phoenix_url]
                             </h3>
                             <p class="articleList-summary ArtText">${article.articleSummary!''}</p>
                             [#if !(publishTimeFlag?? && publishTimeFlag == '0')]
@@ -205,8 +202,8 @@
                                 [/#if]
                             </time>
                             [/#if]
-                            
-                        </div>                 
+
+                        </div>
                 </div>
                [#if !(publishTimeFlag?? && publishTimeFlag == '0')]
                 <div class="time smalltime">
@@ -234,7 +231,7 @@
             [/#list]
         [#if paginationFlag?? && paginationFlag == '1']
             <div class="pagination" >
-                [@pagination pageClass="paging" noFollowFlag="${noFollowFlag!'0'}" currentPage="${(pageNum!1)?number}"  totalRecord="${totalRecord!'0'}" pageSize="${pageSize!'20'}" settingId="${settingId!''}" pageAjax="0" jumpFlag="0" ajaxFunctionName="temp${settingId!}" ajaxParam="?articleCate_ids=${articleCate_ids!''}&article_ids=${article_ids!''}&infoGroupId=${infoGroupId!''}" /] 
+                [@pagination pageClass="paging" noFollowFlag="${noFollowFlag!'0'}" currentPage="${(pageNum!1)?number}"  totalRecord="${totalRecord!'0'}" pageSize="${pageSize!'20'}" settingId="${settingId!''}" pageAjax="0" jumpFlag="0" ajaxFunctionName="temp${settingId!}" ajaxParam="?articleCate_ids=${articleCate_ids!''}&article_ids=${article_ids!''}&infoGroupId=${infoGroupId!''}" /]
             </div>
         [/#if]
         [@web_javascript collect="true" pm_script="${settingId!}"]
@@ -258,7 +255,7 @@
                             $('#siteblocks-setting-wrap-${settingId!}  .pageSize').html(response);
                         }).always(function (response, textStatus, jqXHR) {
                     });
-                }   
+                }
 
 
         [/@web_javascript]
@@ -267,9 +264,9 @@
             [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
             [/@web_backend]
             [/#if]
-           
+
             </div>
-           
+
              [/@table_select]</div>
     </div>
 </div>
@@ -277,6 +274,6 @@
 </div>
     [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
     $(function(){
-    window._block_namespaces_['QX-23024'].init({'settingId':'${settingId!}','nodeId':'${nodeId!}'});
+    window._block_namespaces_['blockCon23024'].init({'settingId':'${settingId!}','nodeId':'${nodeId!}'});
     });
     [/@web_javascript]
