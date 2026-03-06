@@ -10,28 +10,19 @@
         if (!!!nodeObj) {
             return;
         }
-        var $selector = $('div[data-settingid=' + nodeObj.settingId + ']');
         if (leadComponentSite.slickSourceImport) {
             await leadComponentSite.slickSourceImport.leadInit({})
         }
-        var length = $selector.find(".article-tile ").length;
+        var $selector = $('div[data-settingid=' + nodeObj.settingId + ']');
+
+        var length = $selector.find(".article-tile").length;
         var lis = length;
-        var pageSize = parseInt(nodeObj.pageSize || "20", 10) || 20;
-        var needCarousel = pageSize > 1;
-        if (!needCarousel || length == 2) {
-            $selector.find(".prev").css("visibility", "hidden");
-            $selector.find(".next").css("visibility", "hidden");
-        } else {
-            $selector.find(".prev").css("visibility", "visible");
-            $selector.find(".next").css("visibility", "visible");
-        }
         $selector.find(".slide-wra").leadSlick({
             infinite: true,
             slidesToShow: 2,
             slidesToScroll: 1,
-            arrows: needCarousel,
-            prevArrow: needCarousel ? $selector.find(".prev") : null,
-            nextArrow: needCarousel ? $selector.find(".next") : null,
+            prevArrow: $selector.find(".prev"),
+            nextArrow: $selector.find(".next"),
             responsive: [{
                 breakpoint: 1200,
                 settings: {
@@ -51,23 +42,6 @@
             }, ]
         })
 
-        var dotLength = $selector.find(".slick-dots").find("li").length;
-        if (!needCarousel || dotLength == 1) {
-            $selector.find(".slick-dots").hide();
-        } else {
-            $selector.find(".slick-dots").show();
-        }
-        $(window).resize(function() {
-
-            setTimeout(function() {
-                dotLength = $selector.find(".slick-dots").find("li").length;
-                if (!needCarousel || dotLength == 1) {
-                    $selector.find(".slick-dots").hide();
-                } else {
-                    $selector.find(".slick-dots").show();
-                }
-            }, 100)
-        });
 
         $selector.find(".tile .textWra").each(function(i) {
             var divH = $(this).height();
