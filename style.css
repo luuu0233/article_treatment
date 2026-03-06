@@ -116,12 +116,13 @@
         position: absolute;
         left: 0;
         width: 100%;
+        display: flex;
     }
   
     .blockCon3746 .outbox .leftText .centerTopical .lp {
         width: 246px !important;
         height: 150px !important;
-        float: left;
+        /* float: left; */
     }
   
     .blockCon3746 .conglobate {
@@ -142,8 +143,17 @@
         background: #0074c5;
     }
   
+    .blockCon3746 .outbox .leftText .centerTopical .ArticlePicList_ItemContent .ArticlePicList_ItemContentInner {
+        display: flex;
+        align-items: center;
+        width: 100%;
+    }
+    .blockCon3746 .outbox .leftText .centerTopical .ArticlePicList_ItemContent .ArticlePicList_ItemContentInnerBox {
+        width: 100%;
+    }
+  
     .blockCon3746 .outbox .leftText .centerTopical .ArticlePicList_ItemContent .ArticlePicList_ItemContentInnerH5 {
-        height: 24px;
+        /* height: 24px; */
         font-size: 18px;
         margin-left: 50px;
         margin-top: 10px;
@@ -159,7 +169,7 @@
     }
   
     .blockCon3746 .date {
-        height: 24px;
+        /* height: 24px; */
         font-size: 18px;
         margin-left: 50px;
         margin-top: 25px;
@@ -171,7 +181,7 @@
   
   .blockCon3746 .outbox .leftText .centerTopical .ArticlePicList_ItemContent {
     width: calc(100% - 246px);
-    float: left;
+    /* float: left; */
   }
   
   .blockCon3746 .articleList-summary .ArticlePicList_ItemContentInnerP {
@@ -357,12 +367,13 @@
         position: absolute;
         left: 0;
         width: 100%;
+        display: flex;
     }
   
     .blockCon3746 .outbox .leftText .centerTopical .lp {
         width: 246px !important;
         height: 150px !important;
-        float: left;
+        /* float: left; */
     }
   
     .blockCon3746 .conglobate {
@@ -384,7 +395,7 @@
     }
   
     .blockCon3746 .outbox .leftText .centerTopical .ArticlePicList_ItemContent .ArticlePicList_ItemContentInnerH5 {
-        height: 24px;
+        /* height: 24px; */
         font-size: 20px;
         margin-left: 50px;
         margin-top: 10px;
@@ -395,7 +406,7 @@
     }
   
     .blockCon3746 .date {
-        height: 24px;
+        /* height: 24px; */
         font-size: 20px;
         margin-left: 50px;
         margin-top: 25px;
@@ -404,12 +415,12 @@
   
     .blockCon3746 .outbox .leftText .centerTopical .ArticlePicList_ItemContent {
         width: calc(100% - 246px);
-        float: left;
+        /* float: left; */
     }
   
     .blockCon3746 .outbox .leftText .centerTopical .ArticlePicList_ItemContent .articleList-summary {
         font-size: 14px;
-        margin: 25px 50px 0 50px;
+        margin: 10px 50px 0 50px;
         padding-right: 70px;
         /* color: #666; */
     }
