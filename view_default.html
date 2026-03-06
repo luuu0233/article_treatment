@@ -92,7 +92,7 @@ background-color: #f7f8f9;
                         <div class="Article_Container">
                             <div class="prev"[@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]><i class="font-icon block-icon block-iconzuo"></i></div>
                             <div class="next"[@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"[/@web_backend]><i class="font-icon block-icon block-icongengduo"></i></div>
-                            <div class="backstage-blocksEditor-wrap article-wra" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=cdb02bb0-8171-4512-acef-8c4c20a50137><div class="slide-wra">
+                            <div class="backstage-blocksEditor-wrap article-wra" data-isPage="1" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=cdb02bb0-8171-4512-acef-8c4c20a50137><div class="slide-wra">
                                 [@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"][#if table_data??][#list table_data as article ]
                                 <div class="ArticlePicList_Item article-tile">
                                     <div class="article-img">
@@ -119,10 +119,12 @@ background-color: #f7f8f9;
                                                 </h3>
                                                 <p class="articleList-summary ArticlePicList_ItemContentInnerP pStyle">${article.articleSummary!''}</p>
                                                 </div>
+                                                [#if !publishTimeFlag?? || publishTimeFlag == '1']
                                                 <div class="timeBox">
                                                     <span><i class="font-icon block-icon block-iconshizhong"></i></span>
                                                     <span class="time">${article.publishTime?string('MMMM')} ${article.publishTime?string('dd')},${article.publishTime?string('yyyy')}</span>
                                                 </div>
+                                                [/#if]
                                             </div>
                                         </div>
                                     </div>
