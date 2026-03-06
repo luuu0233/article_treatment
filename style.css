@@ -24,7 +24,7 @@
 }
 
 .blockCon10584 .tile {
-    padding: 10px;
+    padding: 10px 10px 10px 0;
     width: calc(45% - 20px);
     position: relative;
     min-height: 450px;
@@ -47,10 +47,10 @@
 }
 .blockCon10584 .imgWra {
     position: absolute;
-    width: calc(100% - 20px);
+    width: calc(100% - 10px);
     height: calc(100% - 30px);
     top: 15px;
-    left: 10px;
+    left: 0;
 }
 
 .blockCon10584 .imgBox,
@@ -210,7 +210,7 @@
     border-radius: 50%;
     width: 30px;
     height: 30px;
-    display: flex !important;
+    display: flex ;
     justify-content: center;
     align-items: center;
     opacity: 0.4;
@@ -267,8 +267,8 @@
         width: 100%;
     }
     .blockCon10584 .tile {
-        padding: 0 20px;
-        width: calc(100% - 40px);
+        padding: 0;
+        width: 100%;
 
     }
 
@@ -277,8 +277,8 @@
     }
 
     .blockCon10584 .imgWra {
-        width: calc(100% - 40px);
-        left: 20px;
+        width: 100%;
+        left: 0;
         top: 20px;
         height: calc(100% - 40px);
     }
@@ -352,8 +352,4 @@
         margin: 0 10px;
         padding: 0;
     }
-}
-
-.block10584  .container>div[id^="location_"]{
-    margin: 0 !important;
 }
