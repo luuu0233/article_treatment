@@ -16,7 +16,9 @@
         }
         var length = $selector.find(".article-tile ").length;
         var lis = length;
-        if (length == 2) {
+        var pageSize = parseInt(nodeObj.pageSize || "20", 10) || 20;
+        var needCarousel = pageSize > 1;
+        if (!needCarousel || length == 2) {
             $selector.find(".prev").css("visibility", "hidden");
             $selector.find(".next").css("visibility", "hidden");
         } else {
@@ -27,9 +29,9 @@
             infinite: true,
             slidesToShow: 2,
             slidesToScroll: 1,
-            arrows: true,
-            prevArrow: $selector.find(".prev"),
-            nextArrow: $selector.find(".next"),
+            arrows: needCarousel,
+            prevArrow: needCarousel ? $selector.find(".prev") : null,
+            nextArrow: needCarousel ? $selector.find(".next") : null,
             responsive: [{
                 breakpoint: 1200,
                 settings: {
@@ -50,7 +52,7 @@
         })
 
         var dotLength = $selector.find(".slick-dots").find("li").length;
-        if (dotLength == 1) {
+        if (!needCarousel || dotLength == 1) {
             $selector.find(".slick-dots").hide();
         } else {
             $selector.find(".slick-dots").show();
@@ -59,7 +61,7 @@
 
             setTimeout(function() {
                 dotLength = $selector.find(".slick-dots").find("li").length;
-                if (dotLength == 1) {
+                if (!needCarousel || dotLength == 1) {
                     $selector.find(".slick-dots").hide();
                 } else {
                     $selector.find(".slick-dots").show();
