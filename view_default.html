@@ -93,7 +93,7 @@
                         </div>
                         <div class="ArticlePicList_ItemContentInnerBox">
                             [#if article.cateName??]
-                            <div class="artcl">${article.cateName!''} </div> [/#if] <h3 class="ArticlePicList_ItemContentInnerH5"> [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] <a href="${url}" title="${article.articleTitle!?html}" >${article.articleTitle!?html} </a>
+                            <div class="artcl">${article.cateName!''} </div> [/#if] <h3 class="ArticlePicList_ItemContentInnerH5"> [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] <a href="${url}" title="${article.articleTitle!?html}" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}" [/@web_backend]>${article.articleTitle!?html} </a>
                                 [/@phoenix_url]
                                 </h3>
                                 <p class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}</p>
@@ -102,9 +102,9 @@
                                     ${article.publishTime?string('dd')}/${article.publishTime?string('MM')}/${article.publishTime?string('yyyy')}
                                 </div>
                                 [/#if]
-                            </div>
                         </div>
-                    </div>
+                        </div>
+                </div>
                     <div class="butn">
                         [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
                         <a class="ArticlePicList_ItemContentInnerA" href="${url}"><span> <i class="font-icon fa fa-angle-right"></i></span></a>
@@ -165,11 +165,11 @@
                     window._block_namespaces_['blockCon25164'].init({'settingId':'${settingId!}','nodeId':'${nodeId!}'});
                     });
                 [/@web_javascript]
-                [/@table_select]</div>
+                [/@table_select]
+            </div>
         </div>
 
     </div>
-</div>
 </div>
 </div>
 [@web_backend]
