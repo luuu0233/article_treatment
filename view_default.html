@@ -1,128 +1,136 @@
 [#assign color0 = '#F5A623']
 [#assign color1 = '#326ca6']
 [#if componentBlock.blockStyleClass??]
-[#if componentBlock.blockStyleClass.colorVal0?? ]
-[#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [#if componentBlock.blockStyleClass.colorVal0??]
+        [#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [/#if]
+    [#if componentBlock.blockStyleClass.colorVal1??]
+        [#assign color1 = componentBlock.blockStyleClass.colorVal1 /]
+    [/#if]
 [/#if]
-[#if componentBlock.blockStyleClass.colorVal1?? ]
-[#assign color1 = componentBlock.blockStyleClass.colorVal1 /]
-[/#if]
-[/#if]
+
 [@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-#siteblocks-setting-wrap-${componentBlock.settingId!} .LA23934 .Afterlink{background-color:${color0!};}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .LA23934 .ArticlePicList_Item .Icon{background-color:${color0!};}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .LA23934 .paging .active>span{background-color:${color1!};}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .LA23934 .paging .active>span{border-color:${color1!};}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .LA23934 .paging>li>a{color:${color1!};}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon23934 .Afterlink{background-color:${(color0?replace("-1", ""))!};}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon23934 .ArticlePicList_Item .Icon{background-color:${(color0?replace("-1", ""))!};}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon23934 .paging .active>span{background-color:${(color1?replace("-1", ""))!};}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon23934 .paging .active>span{border-color:${(color1?replace("-1", ""))!};}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon23934 .paging>li>a{color:${(color1?replace("-1", ""))!};}
     @media screen and (min-width: 1200px) {
-        #siteblocks-setting-wrap-${componentBlock.settingId!} [data-container-openstate="true"]{
+        #siteblocks-setting-wrap-${componentBlock.settingId!} [data-container-openstate="true"] {
             max-width: 1600px;
             box-sizing: border-box;
         }
     }
 [/@web_style]
+
+[@web_language lanCodes='3|45|42|32|29']
+<style>
+    .blockCon23934 .ArticlePicList_ItemContent .TitleNmae,
+    .blockCon23934 .ArticlePicList_ItemContent .articleList-summary {
+        direction: rtl;
+        text-align: right;
+    }
+
+    .blockCon23934 .paging {
+        direction: rtl;
+    }
+</style>
+[/@web_language]
+
 [@web_backend]<i data-blocksetting-color="{'background-color':'colorVal-1-${color1!}'}"></i> [/@web_backend]
-<div class="container hasDefaultWidth" data-container-openstate="true" data-defaule-width="1600">
-        <div class="LA23934">
-     <div class="Box">
-           <div class="Article_Container">
-    <div class="backstage-blocksEditor-wrap articalWrap" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=9c04da99-908f-4952-83f9-6d34238a7a33>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" selectArticleIds="${article_ids!''}" showType="${showType!'0'}" pageNum="${pageNum!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" searchArticleStyle="${searchArticleStyle!''}" keyword="${keyword!''}"]
-    [#if table_data??]
-        [#list table_data as article ]
-            <div class="ArticlePicList_Item">
-            [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                     <a class="ArticlePicList_ItemContentInnerA" href="${url}"></a>
-            [/@phoenix_url]
-            <div class="Icon" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}" [/@web_backend]>
-                    <i class="font-icon fa fa-angle-right"></i>
-            </div>
-                <div class="Afterbackground"></div>
-                <div class="After"></div>
-                <div class="ArticlePicList_ItemContent">
-                    <div class="ArticlePicList_ItemContentInner">
-                        <div class="ArticlePicList_ItemContentInnerBox">
-                            <div class="ArticlePicList_ItemContentInnerH5">
-                                <!-- [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] -->
-                                    <h3 class="TitleNmae">${article.articleTitle!?html}</h3>
-                                <!-- [/@phoenix_url] -->
-                            </div>
-                        <div class="bagNone">
-                            <div class="Afterlink" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}" [/@web_backend]></div>
-                            <div class="flexBag">
-                            <p class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}</p>
-                            </div>
-                        </div>
-                            <!-- [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                <a class="ArticlePicList_ItemContentInnerA" href="${url}">
-                                <span>READ MORE</span></a>
-                            [/@phoenix_url] -->
-                            <div class="ArticlePicList_ItemContentInnerTrans"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="imgBox">
-                     <picture>
-                        <source media="(min-width: 450px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
-                        <source media="(max-width: 449px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
-                        <img alt="${article.photoAlt!?html}" class="headlines-content-img ArticlePicList_ItemImg lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
-                     </picture>
-                </div> 
-                <!-- <div class="afternone"></div> -->
-            </div>
-        [/#list]
-        [#if paginationFlag?? && paginationFlag == '1']
-        <div class="pagination" >
-            [@pagination pageClass="paging" noFollowFlag="${noFollowFlag!'0'}" currentPage="${(pageNum!1)?number}"  totalRecord="${totalRecord!'0'}" pageSize="${pageSize!'20'}" settingId="${settingId!''}" pageAjax="0" jumpFlag="0" ajaxFunctionName="temp${settingId!}" ajaxParam="?articleCate_ids=${articleCate_ids!''}&article_ids=${article_ids!''}&infoGroupId=${infoGroupId!''}"/] 
-        </div>
 
-        [/#if]
-        [@web_javascript collect="true" pm_script="${settingId!}"]
-             function temp${settingId!}(settingId,pageNum, ajaxParam){
-                    if (pageNum == undefined) {
-                            pageNum = '1';
-                        }
-                        var ajaxUrl = '/phoenix/admin/component/dynamic/node/${settingId!"1"}/${nodeId!"2"}/${appId!"3"}' + ajaxParam;
-                        var ajaxOption = {
-                            url: ajaxUrl,
-                            type: 'post',
-                            cache: false,
-                            data: {
-                                appIsDev: '${appIsDev!"0"}',
-                                pageNum: pageNum
-                            },
-                            dataType: 'html'
-                        }
-                        $.ajax(ajaxOption).done(function (response, textStatus, jqXHR) {
-                            $('#siteblocks-setting-wrap-${settingId!}  .articalWrap').html(response);
-                            setTimeout(function() {
-                            $('#siteblocks-setting-wrap-${settingId!}').find('.up').css('display', 'none');
-                            $('#siteblocks-setting-wrap-${settingId!}').find('.down').css('display', 'block');    
-                            },100)
-                        }).always(function (response, textStatus, jqXHR) {
+<div class="location_blockCon23934_pack hasDefaultWidth ${componentBlock.containerOpenState!'container'}" data-container-openstate="true" data-defaule-width="1600">
+    <div id="location_${settingId!}">
+        <div class="LA23934 blockCon23934" id="blockCon23934">
+            <div class="Box">
+                <div class="Article_Container">
+                    <div class="backstage-blocksEditor-wrap articalWrap" data-isTime="1" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=9c04da99-908f-4952-83f9-6d34238a7a33>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" selectArticleIds="${article_ids!''}" showType="${showType!'0'}" pageNum="${pageNum!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" searchArticleStyle="${searchArticleStyle!''}" keyword="${keyword!''}"]
+                    [#if table_data??]
+                        [#list table_data as article ]
+                            <div class="ArticlePicList_Item">
+                                [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                                <a class="ArticlePicList_ItemContentInnerA" href="${url}"></a>
+                                [/@phoenix_url]
+                                <div class="Icon" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}" [/@web_backend]>
+                                    <i class="font-icon fa fa-angle-right"></i>
+                                </div>
+                                <div class="Afterbackground"></div>
+                                <div class="After"></div>
+                                <div class="ArticlePicList_ItemContent">
+                                    <div class="ArticlePicList_ItemContentInner">
+                                        <div class="ArticlePicList_ItemContentInnerBox">
+                                            <div class="ArticlePicList_ItemContentInnerH5">
+                                                <h3 class="TitleNmae">${article.articleTitle!?html}</h3>
+                                            </div>
+                                            <div class="bagNone">
+                                                <div class="Afterlink" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}" [/@web_backend]></div>
+                                                <div class="flexBag">
+                                                    <p class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}</p>
+                                                </div>
+                                            </div>
+                                            <div class="ArticlePicList_ItemContentInnerTrans"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="imgBox">
+                                    <picture>
+                                        <source media="(min-width: 450px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
+                                        <source media="(max-width: 449px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
+                                        <img alt="${article.photoAlt!?html}" class="headlines-content-img ArticlePicList_ItemImg lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
+                                    </picture>
+                                </div>
+                            </div>
+                        [/#list]
+                        [#if paginationFlag?? && paginationFlag == '1']
+                            <div class="pagination" >
+                                [@pagination pageClass="paging" noFollowFlag="${noFollowFlag!'0'}" currentPage="${(pageNum!1)?number}"  totalRecord="${totalRecord!'0'}" pageSize="${pageSize!'20'}" settingId="${settingId!''}" pageAjax="0" jumpFlag="0" ajaxFunctionName="temp${settingId!}" ajaxParam="?articleCate_ids=${articleCate_ids!''}&article_ids=${article_ids!''}&infoGroupId=${infoGroupId!''}"/]
+                            </div>
+
+                        [/#if]
+                        [@web_javascript collect="true" pm_script="${settingId!}"]
+                            function temp${settingId!}(settingId,pageNum, ajaxParam){
+                                if (pageNum == undefined) {
+                                    pageNum = '1';
+                                }
+                                var ajaxUrl = '/phoenix/admin/component/dynamic/node/${settingId!"1"}/${nodeId!"2"}/${appId!"3"}' + ajaxParam;
+                                var ajaxOption = {
+                                    url: ajaxUrl,
+                                    type: 'post',
+                                    cache: false,
+                                    data: {
+                                        appIsDev: '${appIsDev!"0"}',
+                                        pageNum: pageNum
+                                    },
+                                    dataType: 'html'
+                                }
+                                $.ajax(ajaxOption).done(function (response, textStatus, jqXHR) {
+                                    $('#siteblocks-setting-wrap-${settingId!} .articalWrap').html(response);
+                                    setTimeout(function() {
+                                        $('#siteblocks-setting-wrap-${settingId!}').find('.up').css('display', 'none');
+                                        $('#siteblocks-setting-wrap-${settingId!}').find('.down').css('display', 'block');
+                                    },100)
+                                }).always(function (response, textStatus, jqXHR) {
+                                });
+                            }
+                        [/@web_javascript]
+                        [#else]
+                        [@web_backend]
+                            [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
+                        [/@web_backend]
+                    [/#if]
+                    [/@table_select]
+                    [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+                    $(function(){
+                        window._block_namespaces_['blockCon23934'].init({'settingId':'${settingId!}','nodeId':'${nodeId!}'});
                     });
-                }         
-        [/@web_javascript]
-        [#else]
-        [@web_backend]
-            [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
-        [/@web_backend]
-    [/#if]
- [/@table_select]
- [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-$(function(){
-window._block_namespaces_['LA23934'].init({'settingId':'${settingId!}','nodeId':'${nodeId!}'});
- });
-[/@web_javascript]</div>
-
-
+                    [/@web_javascript]
+                </div>
+            </div>
+            <div class="bagcenter">
+                <div class="down"><i class="font-icon fa fa-angle-double-down"></i></div>
+                <div class="up"><i class="font-icon fa fa-angle-double-up"></i></div>
+            </div>
+        </div>
+    </div>
 </div>
-
-     </div>
-     <div class="bagcenter">
-     <div class="down"><i class="font-icon fa fa-angle-double-down"></i></div>
-     <div class="up"><i class="font-icon fa fa-angle-double-up"></i></div>
-     </div>
-</div>
-
-
 </div>

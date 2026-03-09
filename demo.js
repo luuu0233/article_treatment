@@ -1,8 +1,8 @@
 (function(window, $, undefined) {
     var _block_namespaces_ = window._block_namespaces_ || (window._block_namespaces_ = {});
-    var name = "LA23934";
-    var LA23934 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
-    $.extend(LA23934, {
+    var name = "blockCon23934";
+    var blockCon23934 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
+    $.extend(blockCon23934, {
         "init": init
     })
 
@@ -14,7 +14,7 @@
 
 
         var $selector = $('div[data-settingid=' + nodeObj.settingId + ']');
-      
+
 
 
         var v = 0;
@@ -48,7 +48,7 @@
         })
 
         var width = $(window).width();
-        var width1 = $selector.find('.LA23934').width();
+        var width1 = $selector.find('.blockCon23934').width();
         // console.log(width1)
         if (width < 510) {
             $selector.find('.ArticlePicList_Item:gt(2)').css('display', 'none');
@@ -99,9 +99,9 @@
 
         if (width > 1200) {
             if (width1 == "1180") {
-                $selector.find('.LA23934').addClass('activeTop')
+                $selector.find('.blockCon23934').addClass('activeTop')
             } else if (width1 == "1340") {
-                $selector.find('.LA23934').addClass('activeTop')
+                $selector.find('.blockCon23934').addClass('activeTop')
             }
         }
 
@@ -111,7 +111,7 @@
                 clearTimeout(resizeTimer);
             resizeTimer = setTimeout(function() {
                 $selector.find('.ArticlePicList_Item:gt(2)').css('display', '');
-                $selector.find('.LA23934').removeClass('activeTop')
+                $selector.find('.blockCon23934').removeClass('activeTop')
                 $selector.find('.up').css('display', '');
                 $selector.find('.down').css('display', '');
                 $selector.find('.ArticlePicList_Item').removeClass('Top1');
@@ -121,7 +121,7 @@
                 $selector.find('.ArticlePicList_Item .ArticlePicList_ItemContent').removeClass('Top5')
                 $selector.find('.ArticlePicList_Item .ArticlePicList_ItemContent').removeClass('Top6')
                 var width = $(window).width();
-                var width1 = $selector.find('.LA23934').width();
+                var width1 = $selector.find('.blockCon23934').width();
                 if (width < 510) {
                     $selector.find('.ArticlePicList_Item:gt(2)').css('display', 'none');
                     $selector.find('.down').on('click', function() {
@@ -164,9 +164,9 @@
 
                 if (width > 1200) {
                     if (width1 == "1180") {
-                        $selector.find('.LA23934').addClass('activeTop')
+                        $selector.find('.blockCon23934').addClass('activeTop')
                     } else if (width1 == "1340") {
-                        $selector.find('.LA23934').addClass('activeTop')
+                        $selector.find('.blockCon23934').addClass('activeTop')
                     }
                 }
                 $selector.find('.ArticlePicList_Item').each(function(e) {
