@@ -1,0 +1,540 @@
+<style styleDefault-block="true">
+    .blockCon23934 {
+        /* max-width: 1600px; */
+        margin: 0 auto;
+        padding: 20px 0 0;
+        word-break: break-word;
+    }
+    
+    .blockCon23934 .backstage-blocksEditor-wrap a[href=""],
+    .blockCon23934 .backstage-blocksEditor-wrap a[href="javascript:void(0)"],
+    .blockCon23934 .backstage-blocksEditor-wrap a[href="javascript:void(0);"],
+    .blockCon23934 .backstage-blocksEditor-wrap a[href="javascript:;"] {
+        cursor: default;
+    }
+    
+    .blockCon23934 .Box .articalWrap {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    
+    .blockCon23934 .Box .articalWrap .ArticlePicList_Item {
+        width: calc(100% / 3 - 20px);
+        margin: 0 10px 20px;
+        position: relative;
+        overflow: hidden;
+    
+    }
+    
+    .blockCon23934 .Box .articalWrap .ArticlePicList_Item .After {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+        opacity: 0.73;
+        background-image: linear-gradient(-180deg, rgba(60, 59, 59, 0.00) 44%, rgba(55, 54, 54, 0.15) 71%, #1C1B1B 100%);
+        box-sizing: border-box;
+        z-index: 1;
+    
+    }
+    
+    
+    .blockCon23934 .Box .articalWrap .ArticlePicList_Item .imgBox {
+        width: 100%;
+        position: relative;
+        height: 0;
+        padding-bottom: 60%;
+    }
+    
+    .blockCon23934 .Box .articalWrap .ArticlePicList_Item .imgBox img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+        position: absolute;
+        left: 0;
+        top: 0;
+    }
+    
+    .blockCon23934 .ArticlePicList_Item .ArticlePicList_ItemContent {
+        position: absolute;
+        z-index: 1;
+        padding: 0 30px;
+        transition: all .3s;
+        width: 100%;
+        box-sizing: border-box;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    }
+    
+    .blockCon23934 .ArticlePicList_Item.Top1 .ArticlePicList_ItemContent {
+        top: 80%;
+    }
+    
+    .blockCon23934 .ArticlePicList_Item.Top1 .ArticlePicList_ItemContent.Top5 {
+        top: 80%;
+    }
+    
+    .blockCon23934 .ArticlePicList_Item.Top2 .ArticlePicList_ItemContent {
+        top: 90%;
+    }
+    
+    .blockCon23934 .ArticlePicList_Item.Top2 .ArticlePicList_ItemContent.Top5 {
+        top: 80%;
+    }
+    
+    .blockCon23934 .ArticlePicList_ItemContentInnerH5 {
+        position: absolute;
+        bottom: 0px;
+        left: 0;
+        right: 0;
+        padding: 0 30px;
+    }
+    
+    .blockCon23934 .Box .articalWrap .ArticlePicList_Item .ArticlePicList_ItemContent .TitleNmae {
+        font-size: 18px;
+        font-weight: 600;
+        /* color: #FFFFFF; */
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+        line-height: 1.5;
+    }
+    
+    .blockCon23934 .Box .articalWrap .ArticlePicList_Item .ArticlePicList_ItemContent .articleList-summary {
+        font-size: 14px;
+        /* color: #FFFFFF; */
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 3;
+        overflow: hidden;
+        line-height: 1.5;
+        width: 80%;
+    }
+    
+    .blockCon23934 .Afterlink {
+        width: 45px;
+        height: 2.5px;
+        background: #F5A623;
+        margin: 20px 0;
+    }
+    
+    .blockCon23934 .Box .articalWrap .ArticlePicList_Item .After {
+        display: none;
+    }
+    
+    .blockCon23934 .Afterbackground {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        transition: all .3s;
+        z-index: 1;
+    }
+    
+    .blockCon23934 .ArticlePicList_Item .Icon {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        width: 84px;
+        height: 56px;
+        background: #F5A623;
+        font-size: 26px;
+        color: white;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        opacity: 0;
+        transition: all .3s;
+        z-index: 2;
+    }
+    
+    .blockCon23934 .ArticlePicList_ItemContentInnerA {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        z-index: 3;
+    }
+    
+    .blockCon23934 .bagNone {
+        opacity: 0;
+        visibility: hidden;
+        transition: all .3s;
+        transform: scale3d(1, 0, 1);
+    }
+    
+    
+    .blockCon23934 .ArticlePicList_Item:hover .ArticlePicList_ItemContent {
+        top: 70px;
+    }
+    
+    .blockCon23934 .ArticlePicList_Item:hover .bagNone {
+        opacity: 1;
+        visibility: visible;
+        transform: scale3d(1, 1, 1);
+    }
+    
+    
+    .blockCon23934 .ArticlePicList_Item:hover .Afterbackground {
+        opacity: 0.74;
+        background: #0D0D0D;
+    }
+    
+    .blockCon23934 .ArticlePicList_Item:hover .Icon {
+        opacity: 1;
+    }
+    
+    .blockCon23934 .bagcenter {
+        display: none;
+    }
+    
+    .blockCon23934.activeTop .ArticlePicList_Item .ArticlePicList_ItemContent {
+        top: 75%;
+    }
+    
+    .blockCon23934.activeTop .ArticlePicList_Item:hover .ArticlePicList_ItemContent {
+        top: 30px;
+    }
+    
+    .blockCon23934 .ArticlePicList_Item:hover .ArticlePicList_ItemContent.Top5 {
+        top: 90px;
+    }
+    
+    .blockCon23934 .paging {
+        display: flex;
+        justify-content: center;
+    }
+    
+    .blockCon23934 .pagination{
+        width: 100%;
+    }
+    
+    .blockCon23934 .paging>li>span,
+    .blockCon23934 .paging>li>a {
+        position: relative;
+        /* float: left; */
+        padding: 5px 10px;
+        font-size: 14px !important;
+        line-height: 1.42857143 !important;
+        text-decoration: none;
+        color: #428bca;
+        background-color: #fff;
+        border: 1px solid #e5e5e5;
+        /* margin-left: -1px; */
+    }
+    
+    .blockCon23934 .paging>li #nextPage,
+    .blockCon23934 .paging>li #previousPage {
+        font-size: 14px !important;
+        border: 1px solid #e5e5e5;
+        padding: 5px 10px;
+        background: unset;
+    }
+    
+    .blockCon23934 .paging .active>span{
+        background-color: #326ca6;
+        border-color: #326ca6;
+        color:white;
+    }
+    
+    .blockCon23934 .paging>li{
+      margin: 0 3px;
+    }
+    
+    @media (max-width: 1200px) {
+        .location_blockCon23934_pack:not(.container) {
+            width: 100%;
+            margin: auto;
+        }
+    
+        .location_blockCon23934_pack.container .blockCon23934 {
+            width: calc(100% - 20px);
+            margin: 0 10px;
+            padding: 0;
+        }
+    }
+    
+    @media (max-width:1200px) {
+        .blockCon23934 .ArticlePicList_Item .Icon {
+            width: 80px;
+            height: 45px;
+        }
+    
+    
+        .blockCon23934 .ArticlePicList_Item.Top1 .ArticlePicList_ItemContent {
+            top: 70%;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item.Top1 .ArticlePicList_ItemContent.Top5 {
+            top: 70%;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item.Top2 .ArticlePicList_ItemContent {
+            top: 80%;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item.Top2 .ArticlePicList_ItemContent.Top5 {
+            top: 70%;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item .ArticlePicList_ItemContent {
+            bottom: 20px;
+            padding: 0 20px;
+        }
+    
+        .blockCon23934 .ArticlePicList_ItemContentInnerH5 {
+            padding: 0 20px;
+        }
+    
+        .blockCon23934 .Box .articalWrap .ArticlePicList_Item .ArticlePicList_ItemContent .articleList-summary {
+            -webkit-line-clamp: 3;
+            width: 70%;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item:hover .ArticlePicList_ItemContent {
+            top: 20px;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item:hover .ArticlePicList_ItemContent.Top5 {
+            top: 20px;
+        }
+    
+        .blockCon23934 {
+            padding: 20px 10px 0;
+        }
+    
+        .margin_unset {
+            margin: unset !important;
+        }
+    
+    }
+    
+    @media (max-width:900px) {
+        .blockCon23934 .Box .articalWrap .ArticlePicList_Item .ArticlePicList_ItemContent .TitleNmae {
+            font-size: 18px;
+        }
+        
+    
+        .blockCon23934 .Afterlink {
+            margin: 10px 0;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item .Icon {
+            width: 70px;
+            height: 35px;
+        }
+    }
+    
+    @media (min-width:768px) {
+        .blockCon23934 .Box .articalWrap .ArticlePicList_Item:hover {
+            box-shadow: 0 3px 12px 0 rgb(36 40 39 / 50%);
+        }
+    }
+    
+    @media (max-width:768px) {
+        .blockCon23934 .ArticlePicList_Item.Top1:hover .ArticlePicList_ItemContent {
+            top: 20px;
+        }
+    
+    
+    
+        .blockCon23934 .ArticlePicList_Item.Top1 .ArticlePicList_ItemContent {
+            top: 65%;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item.Top1 .ArticlePicList_ItemContent.Top5 {
+            top: 65%;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item.Top2 .ArticlePicList_ItemContent {
+            top: 80%;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item.Top2 .ArticlePicList_ItemContent.Top5 {
+            top: 65%;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item:hover .ArticlePicList_ItemContent.Top5 {
+            top: 20px;
+        }
+    
+        .blockCon23934 .Box .articalWrap .ArticlePicList_Item .ArticlePicList_ItemContent .articleList-summary {
+            /* line-height: 1.2;
+            -webkit-line-clamp: 32;
+            width: 70%; */
+            line-height: 1.5;
+            -webkit-line-clamp: 2;
+            width: 70%;
+        }
+    }
+    
+    @media (max-width:510px) {
+        .blockCon23934 .Box .articalWrap .ArticlePicList_Item {
+            width: 100%;
+        }
+    
+        .blockCon23934 .Box .articalWrap .ArticlePicList_Item .ArticlePicList_ItemContent .TitleNmae {
+            font-size: 16px;
+        }
+    
+        .blockCon23934 .ArticlePicList_ItemContentInnerH5 {
+            padding: 0 16px 0 20px;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item .Icon {
+            width: 54px;
+            height: 36px;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item .Icon .fa-angle-right {
+            font-size: 20px;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item .ArticlePicList_ItemContent {
+            padding: 0 16px 0 20px;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item.Top3:hover .ArticlePicList_ItemContent {
+            top: 75%;
+        }
+    
+    
+        .blockCon23934 .ArticlePicList_Item.Top3 .ArticlePicList_ItemContent {
+            top: 75%;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item.Top3 .ArticlePicList_ItemContent.Top6 {
+            top: 75%;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item.Top4:hover .ArticlePicList_ItemContent {
+            top: 85%;
+        }
+    
+    
+        .blockCon23934 .ArticlePicList_Item.Top4 .ArticlePicList_ItemContent {
+            top: 85%;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item.Top4 .ArticlePicList_ItemContent.Top6 {
+            top: 75%;
+        }
+    
+    
+    
+        .blockCon23934 .ArticlePicList_Item:hover .bagNone {
+            transform: scale3d(1, 0, 1);
+            visibility: hidden;
+            opacity: 0;
+    
+        }
+    
+        .blockCon23934 .ArticlePicList_Item.Top3 .ArticlePicList_ItemContent.active {
+            top: 40px;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item.Top4 .ArticlePicList_ItemContent.active {
+            top: 40px;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item .bagNone.active {
+            transform: scale3d(1, 1, 1);
+            visibility: visible;
+            opacity: 1;
+        }
+    
+        .blockCon23934 .Box .articalWrap .ArticlePicList_Item .ArticlePicList_ItemContent .articleList-summary {
+            -webkit-line-clamp: 5;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item:hover .Afterbackground {
+            opacity: 0;
+            background: unset;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item .Afterbackground.active {
+            opacity: 0.74;
+            background: #0D0D0D;
+        }
+    
+        .blockCon23934 .ArticlePicList_ItemContentInnerA {
+            display: none;
+        }
+    
+        .blockCon23934 .ArticlePicList_ItemContentInnerA.active {
+            display: block;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item:hover .Icon {
+            opacity: 0;
+        }
+    
+        .blockCon23934 .ArticlePicList_Item .Icon.active {
+            opacity: 1;
+        }
+    
+        .blockCon23934 .down,
+        .blockCon23934 .up {
+            text-align: center;
+            position: relative;
+            z-index: 5;
+            display: inline-block;
+        }
+    
+        .blockCon23934 .down .fa-angle-double-down,
+        .blockCon23934 .up .fa-angle-double-up {
+            font-size: 22px;
+            color: #DDDDDD;
+        }
+    
+        .blockCon23934 .bagcenter {
+            text-align: center;
+            position: relative;
+            z-index: 5;
+        }
+    
+        .blockCon23934 .up {
+            display: none;
+        }
+    
+        .blockCon23934 .bagcenter {
+            display: block;
+        }
+    
+        .blockCon23934 .Afterlink {
+            margin: 15px 0;
+        }
+    
+        /* .blockCon23934 .Box .articalWrap .ArticlePicList_Item:last-child{
+            margin-bottom: 0;
+        } */
+    
+        .blockCon23934 .Box .articalWrap .ArticlePicList_Item .ArticlePicList_ItemContent .articleList-summary {
+            line-height: 1.5;
+        }
+    
+        .blockCon23934 .Box .articalWrap .ArticlePicList_Item.active {
+            box-shadow: 0 3px 12px 0 rgb(36 40 39 / 50%);
+        }
+    
+        /* 
+        .blockCon23934 .ArticlePicList_Item.Top1 .ArticlePicList_ItemContent.Top5{
+            top: unset;
+        } */
+    
+    
+    
+    
+    
+    
+    
+    
+    }
+    </style>
