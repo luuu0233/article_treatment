@@ -20,7 +20,7 @@
             infinite: false,
             slidesToShow: 4,
             slidesToScroll: 1,
-            adaptiveHeight: true,
+            // adaptiveHeight: true,
             arrows: true,
             prevArrow: $selector.find('.leftClick'),
             nextArrow: $selector.find('.rightClick'),
