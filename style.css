@@ -47,7 +47,8 @@ div.blockCon2401 .secAtcs_btns .blocks-button:hover {
         float: right;
     }
 
-    .blockCon2401 .backstage-blocksEditor-wrap {
+    .blockCon2401 .secAtcs_btns .backstage-blocksEditor-wrap,
+    .article_list_fantiEight .secAtcs_btns .backstage-blocksEditor-wrap {
         display: inline-flex;
         flex-direction: column;
     }
