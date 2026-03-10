@@ -267,8 +267,8 @@
 }
 
 .blockCon24244 .Box .Flexnumber .ArticlePicList_ItemContentInnerH5 {
-    font-size: 22px;
-    color: #0A0A0A;
+    /* font-size: 22px;
+    color: #0A0A0A; */
     margin-left: 10px;
     display: -webkit-box;
     -webkit-box-orient: vertical;
@@ -278,8 +278,8 @@
 }
 
 .blockCon24244 .Box .ArticlePicList_ItemContentInnerBox .articleList-summary {
-    font-size: 16px;
-    color: #484848;
+    /* font-size: 16px;
+    color: #484848; */
     margin-top: 15px;
     display: -webkit-box;
     -webkit-box-orient: vertical;
@@ -290,8 +290,8 @@
 }
 
 .blockCon24244 .Box .ArticlePicList_ItemContentInnerBox .ArticlePicList_ItemContentInnerTrans {
-    font-size: 16px;
-    color: #484848;
+    /* font-size: 16px;
+    color: #484848; */
     margin-top: 15px;
 }
 
