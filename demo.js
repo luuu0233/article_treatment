@@ -1,55 +1,90 @@
-(function (window, $, undefined) {
+(function(window, $, undefined) {
     var _block_namespaces_ = window._block_namespaces_ || (window._block_namespaces_ = {});
-    var name = "blockCon17464";
-    var blockCon17464 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
-    $.extend(blockCon17464, {
-        "init": init
-    });
+    var name = "LA24244";
+    var LA24244 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
+    $.extend(LA24244, {
+        "init": innit
+    })
 
-    async function init(nodeObj) {
+    function innit(nodeObj) {
         if (!!!nodeObj) {
             return;
         }
         var $selector = $('div[data-settingid=' + nodeObj.settingId + ']');
-        $selector.find('style[styleDefault-block]').remove();
 
-        async function go() {
-            if ($('body').width() <= 450) {
-                if ($selector.find('.slick').children().length <= 0) {
-                    if (leadComponentSite.slickSourceImport) {
-                        await leadComponentSite.slickSourceImport.leadInit({});
-                    }
-                    var $cloneDiv = $selector.find('.text3').clone(false);
-                    $selector.find('.slick').append($cloneDiv);
-                    $selector.find('.text3:eq(0)').css('display', 'none');
-                    $selector.find('.app17464').css('padding-bottom', '30px');
-                    var lis = $selector.find('.slick .text3 .ArticlePicList_Item').length;
-                    $selector.find('.slick .text3').leadSlick({
-                        dots: lis > 1,
-                        infinite: true,
-                        arrows: false
-                    });
-                    $selector.find('.slick-slide').css('height', 'auto');
+        $selector.find(".ArticlePicList_Item").each(function(e) {
+            var index = e + 1;
+            $(this).find(".number").html("0" + index);
+        })
+
+        $selector.find('.ListS').slick({
+            dots: true,
+            infinite: false,
+            speed: 500,
+            slidesToShow: 3,
+            slidesToScroll: 1,
+            arrows: false,
+            variableWidth: false,
+            prevArrow: $selector.find('.Left'),
+            nextArrow: $selector.find('.Right'),
+            responsive: [{
+                breakpoint: 1024,
+                settings: {
+                    slidesToShow: 2,
                 }
+            }, {
+                breakpoint: 510,
+                settings: {
+                    dots: false,
+                    slidesToShow: 1,
+                    arrows: true,
+                }
+            }]
+        });
+
+
+        var lgth = $selector.find('.LA24244 .ArticlePicList_Item').length;
+        var width = $(window).width();
+        if (width >= 1200) {
+            if (lgth > 3) {
+                $selector.find('.slick-dots').css('display', 'flex');
             } else {
-                $selector.find('.text3').css('display', 'flex');
-                $selector.find('.slick').empty();
-                $selector.find('.app17464').css('padding-bottom', '0px');
+                $selector.find('.slick-dots').css('display', 'none');
             }
-            if ($selector.find('.pagination').length > 0) {
-                $selector.find('.text3').css('display', 'flex');
-                $selector.find('.slick').empty();
-                $selector.find('.app17464').css('padding-bottom', '0px');
-                if ($('body').width() <= 450) {
-                    $selector.find('.app17464 .ArticlePicList_Item').width('100%');
-                } else {
-                    $selector.find('.app17464 .ArticlePicList_Item').width('calc(100% / 3 - 20px)');
-                }
+        } else if (width < 900 && width >= 768) {
+            if (lgth > 2) {
+                $selector.find('.slick-dots').css('display', 'flex');
+            } else {
+                $selector.find('.slick-dots').css('display', 'none');
             }
         }
-        await go();
-        $(window).on('resize', function () {
-            go();
-        });
+
+        var resizeTimer = null;
+        $(window).resize(function() {
+            if (resizeTimer)
+                clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(function() {
+                var width1 = $(window).width();
+                $selector.find('.slick-dots').css('display', '');
+                if (width1 >= 1200) {
+                    if (lgth > 3) {
+                        $selector.find('.slick-dots').css('display', 'flex');
+                    } else {
+                        $selector.find('.slick-dots').css('display', 'none');
+                    }
+                } else if (width1 < 900 && width1 >= 768) {
+                    if (lgth > 2) {
+                        $selector.find('.slick-dots').css('display', 'flex');
+                    } else {
+                        $selector.find('.slick-dots').css('display', 'none');
+                    }
+                }
+            }, 0);
+
+        })
+
+  
+
+
     }
 })(window, jQuery);
