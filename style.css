@@ -153,7 +153,7 @@
     font-weight: bold;
     text-transform: capitalize;
     padding: 2px 0;
-    text-align: center;
+    text-align: center !important;
     color: #454545;
     vertical-align: middle;
     display: -webkit-box;
@@ -162,6 +162,7 @@
     text-overflow: ellipsis;
     overflow: hidden;
     margin: 14px 0;
+    min-height: 2lh;
 }
 
 .blockCon17464 .text5 {
