@@ -49,19 +49,22 @@
     color: #333;
 }
 
-.blockCon3481 #clos {
+.blockCon3481 .carousel-col,
+.blockCon3481 [id^="clos_"] {
     padding-right: 10px !important;
     box-sizing: border-box;
     padding-left: 10px !important;
     margin: 0 !important;
 }
 
-.blockCon3481 #sss {
+.blockCon3481 .carousel-texts,
+.blockCon3481 [id^="sss_"] {
     padding: 0 !important;
     margin: 0 !important;
 }
 
-.blockCon3481 #aaa {
+.blockCon3481 .article-item,
+.blockCon3481 [id^="aaa_"] {
     padding: 0 !important;
     margin: 0 !important;
 }
@@ -116,7 +119,8 @@
     display: none;
 }
 
-.blockCon3481 #sss .show {
+.blockCon3481 .carousel-texts .show,
+.blockCon3481 [id^="sss_"] .show {
     display: block;
     width: 80%;
     margin: auto;
@@ -261,13 +265,15 @@
         transition: 0.5s;
     }
 
-    .blockCon3481 #sss {
+    .blockCon3481 .carousel-texts,
+    .blockCon3481 [id^="sss_"] {
         position: absolute;
         right: 0;
         height: 100%;
     }
 
-    .blockCon3481 .row .lef_box #sss {
+    .blockCon3481 .row .lef_box .carousel-texts,
+    .blockCon3481 .row .lef_box [id^="sss_"] {
         transition: 0.8s;
     }
 }
@@ -331,7 +337,8 @@
 }
 
 @media screen and (max-width: 990px) {
-    .blockCon3481 #sss .show {
+    .blockCon3481 .carousel-texts .show,
+    .blockCon3481 [id^="sss_"] .show {
         display: block;
         width: 100%;
         box-sizing: border-box;

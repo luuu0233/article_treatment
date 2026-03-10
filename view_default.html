@@ -15,8 +15,8 @@
         display: block;
     }
     [/@web_backend]
-    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon3481 #sss .button_i:hover { background-color: ${(color0?replace("-1", ""))!}; }
-    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon3481 #sss .button_i:hover { border-color: ${(color0?replace("-1", ""))!}; }
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon3481 .carousel-texts .button_i:hover { background-color: ${(color0?replace("-1", ""))!}; }
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon3481 .carousel-texts .button_i:hover { border-color: ${(color0?replace("-1", ""))!}; }
     #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon3481 .colors_h:hover { color: ${(color0?replace("-1", ""))!}; }
 [/@web_style]
 
@@ -40,18 +40,18 @@
 
 <div class="location_blockCon3481_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
     <div id="location_${settingId!}">
-        <div class="articleBlock9146 blockCon3481" id="blockCon3481">
+        <div class="articleBlock9146 blockCon3481" id="blockCon3481_${settingId!}">
             <div class="backstage-blocksEditor-wrap one_banner" data-wrap-type="1" data-relate-appId="eZpKAUfVzctj" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=141a721c-4898-4ab1-a041-bef1874f26bb>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
                 <div class="sqPhoneUpTip2"><img class="lazyimg" data-original="//a0.leadongcdn.cn/cloud/okBqjKlqRinSilqpkljq/QQtupian20.png" alt="QQtupian20" title="">注: 建议上传图片大小640px*440px</div>
                 [#if table_data?size > 0]
                 <div class="row">
                     <div class="container lef_box" style="position: relative;background: white;padding-top:20px">
                         <div>
-                            <div class="col-sm-12 col-md-8 col-lg-8" id="clos">
-                                <div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
-                                    <ol class="carousel-indicators" id="ppp">
+                            <div class="col-sm-12 col-md-8 col-lg-8 carousel-col" id="clos_${settingId!}">
+                                <div id="carousel_${settingId!}" class="carousel slide" data-ride="carousel">
+                                    <ol class="carousel-indicators carousel-indicators-wrap" id="ppp_${settingId!}">
                                         [#if table_data??] [#list table_data as article ]
-                                        <li data-target="#carousel-example-generic" data-slide-to="${article_index!}" [#if article_index ==0]class="active"[/#if]></li>
+                                        <li data-target="#carousel_${settingId!}" data-slide-to="${article_index!}" [#if article_index ==0]class="active"[/#if]></li>
                                         [/#list] [/#if]
                                     </ol>
                                     <div class="carousel-inner" role="listbox">
@@ -64,17 +64,17 @@
                                         [/#list] [/#if]
                                     </div>
                                     <!-- Controls -->
-                                    <a class="left carousel-control leftBtns" href="#carousel-example-generic" role="button" data-slide="prev">
+                                    <a class="left carousel-control leftBtns" href="#carousel_${settingId!}" role="button" data-slide="prev">
                                         <span class="glyphicon glyphicon-chevron-left" aria-hidden="true">＜</span>
                                         <span class="sr-only">Previous</span>
                                     </a>
-                                    <a class="right carousel-control rightBtns" href="#carousel-example-generic" role="button" data-slide="next">
+                                    <a class="right carousel-control rightBtns" href="#carousel_${settingId!}" role="button" data-slide="next">
                                         <span class="glyphicon glyphicon-chevron-right" aria-hidden="true">＞</span>
                                         <span class="sr-only">Next</span>
                                     </a>
                                 </div>
                             </div>
-                            <div class="col-sm-12 col-md-4 col-lg-4 texts" id="sss">
+                            <div class="col-sm-12 col-md-4 col-lg-4 texts carousel-texts" id="sss_${settingId!}">
                                 [#assign global_init_page_size = pageSize]
                                 [#if table_data??]
                                 [#list table_data as article ]
@@ -84,7 +84,7 @@
                                     <h6>${article.publishTime?string('MMMM')} ${article.publishTime?string('dd')},
                                     ${article.publishTime?string('yyyy')} </h6>
                                     [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
-                                    <a href="${url!}"><i class="button_i" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}','border-color':'colorVal-0-${color0!}'}"[/@web_backend]> [@s.m "phoenix_read_more" /]</i></a>
+                                    <a href="${url!}"><i class="button_i" > [@s.m "phoenix_read_more" /]</i></a>
                                     [/@phoenix_url]
                                 </div>
                                 [/#list]
@@ -101,14 +101,15 @@
                 [/#if]
                 [@web_javascript collect="true" collect4App="true" jumpTo="${componentId!}" pm_script="${settingId!}"]
                 $(function () {
-                    if ($('#siteblocks-setting-wrap-${settingId!}').find("#ppp li").length > 1) {
-                        $('#siteblocks-setting-wrap-${settingId!}').find("#ppp").css("display", "block");
-                        $('#siteblocks-setting-wrap-${settingId!}').find(".leftBtns").css("display", "block");
-                        $('#siteblocks-setting-wrap-${settingId!}').find(".rightBtns").css("display", "block");
+                    var $wrap = $('#siteblocks-setting-wrap-${settingId!}').length ? $('#siteblocks-setting-wrap-${settingId!}') : $('#location_${settingId!}');
+                    var $indicators = $wrap.find("#ppp_${settingId!}");
+                    var $btns = $wrap.find(".leftBtns, .rightBtns");
+                    if ($indicators.find("li").length > 1) {
+                        $indicators.css("display", "block");
+                        $btns.css("display", "block");
                     } else {
-                        $('#siteblocks-setting-wrap-${settingId!}').find("#ppp").css("display", "none");
-                        $('#siteblocks-setting-wrap-${settingId!}').find(".leftBtns").css("display", "none");
-                        $('#siteblocks-setting-wrap-${settingId!}').find(".rightBtns").css("display", "none");
+                        $indicators.css("display", "none");
+                        $btns.css("display", "none");
                     }
                 });
                 [/@web_javascript]
@@ -127,7 +128,7 @@
                             [#if table_data??]
                             [#list table_data as article ]
                             [#if article_index >(first_pageSize?number-1)]
-                            <div class="col-xs-12 col-sm-6 col-md-4" id="aaa">
+                            <div class="col-xs-12 col-sm-6 col-md-4 article-item" id="aaa_${settingId!}_${article_index!}">
                                 [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
                                 <a href="${url}">
                                     <span class="borders" style="display:block;">

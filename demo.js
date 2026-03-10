@@ -10,13 +10,16 @@
         if (!!!nodeObj) {
             return;
         }
-        var $selector = $('div[data-settingid=' + nodeObj.settingId + ']');
+        var settingId = nodeObj.settingId;
+        var $block = $('#location_' + settingId).length ? $('#location_' + settingId) : $('div[data-settingid=' + settingId + ']');
+        var $indicators = $('#ppp_' + settingId + '>li');
+        var $texts = $block.find('.texts>div');
         var timeId = setInterval(function () {
-            for (var i = 0; i < $selector.find("#ppp>li").length; i++) {
-                if ($selector.find("#ppp>li").eq(i)[0].className == "active") {
-                    $selector.find(".texts>div").eq(i).addClass("show");
+            for (var i = 0; i < $indicators.length; i++) {
+                if ($indicators.eq(i)[0] && $indicators.eq(i)[0].className.indexOf('active') !== -1) {
+                    $texts.eq(i).addClass("show");
                 } else {
-                    $selector.find(".texts>div").eq(i).removeClass("show");
+                    $texts.eq(i).removeClass("show");
                 }
             }
         }, 500);
