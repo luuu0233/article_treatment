@@ -1,152 +1,165 @@
 [#assign color0 = '#e06666']
 [#assign color1 = '#01B8C5']
 [#if componentBlock.blockStyleClass??]
-    [#if componentBlock.blockStyleClass.colorVal0?? ]
+    [#if componentBlock.blockStyleClass.colorVal0??]
         [#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
     [/#if]
 [/#if]
-[@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
- [@web_backend]
- .articleBlock9146 .one_banner:hover .sqPhoneUpTip2{
-    	display: block;
-     }
-.articleBlock9146 .bottom_container:hover .sqPhoneUpTip3{
-    	display: block;
-     }
-[/@web_backend]
-#siteblocks-setting-wrap-${componentBlock.settingId!} #sss .button_i:hover{background-color:${color0!}}
-    #siteblocks-setting-wrap-${componentBlock.settingId!} #sss .button_i:hover{border-color:${color0!}}
-    #siteblocks-setting-wrap-${componentBlock.settingId!}  .colors_h:hover{color:${color0!}}
-[/@web_style]
-<div class="articleBlock9146">
-				<div  class="backstage-blocksEditor-wrap one_banner" data-wrap-type="1" data-relate-appId="eZpKAUfVzctj" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=141a721c-4898-4ab1-a041-bef1874f26bb>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
-                   <div class="sqPhoneUpTip2"><img class="lazyimg" data-original="//a0.leadongcdn.cn/cloud/okBqjKlqRinSilqpkljq/QQtupian20.png" alt="" title="">注: 建议上传图片大小640px*440px</div> 
-                    [#if table_data?size > 0]
-                    <div class="row" >
-					<div class="container lef_box" style="position: relative;background: white;padding-top:20px">
-						<div>
-							<div class="col-sm-12 col-md-8 col-lg-8" id="clos">
-								<div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
-									<ol class="carousel-indicators" id="ppp">
-                                        [#if table_data??] [#list table_data as article ]
-										<li data-target="#carousel-example-generic" data-slide-to="${article_index!}" [#if article_index ==0 ]class="active"[/#if]></li>
-										[/#list] [/#if]
-									</ol>
-									<div class="carousel-inner" role="listbox">
-                                        
-										[#if table_data??] [#list table_data as article ]
-                                        
-										<div class="item [#if article_index ==0 ]active[/#if]">
-                                             [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                             <a href="${url!}"><img class="lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="..."></a>
-											 [/@phoenix_url]
-										</div>
-										
-										[/#list] [/#if]
-									</div>
-                                     <!-- Controls -->
-  <a class="left carousel-control leftBtns" href="#carousel-example-generic" role="button" data-slide="prev">
-    <span class="glyphicon glyphicon-chevron-left" aria-hidden="true">＜</span>
-    <span class="sr-only">Previous</span>
-  </a>
-  <a class="right carousel-control rightBtns" href="#carousel-example-generic" role="button" data-slide="next">
-    <span class="glyphicon glyphicon-chevron-right" aria-hidden="true">＞</span>
-    <span class="sr-only">Next</span>
-  </a>
-								</div>
-							</div>
-							<div class="col-sm-12 col-md-4 col-lg-4 texts" id="sss">
-                                [#assign global_init_page_size = pageSize]
-								[#if table_data??]
-                                [#list table_data as article ]
-								<div class="[#if article_index ==0 ]show[/#if]">
-									<p>${article.articleTitle!?html}</p>
-									<h5  >${article.articleSummary!''}</h5>
-									<h6>${article.publishTime?string('MMMM')} ${article.publishTime?string('dd')}, 
-                            ${article.publishTime?string('yyyy')} </h6>
-                                   
-                                    [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                     <a href="${url!}"><i  class="button_i" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}','border-color':'colorVal-0-${color0!}'}"[/@web_backend] > [@s.m "phoenix_read_more" /]</i></a>
-                            [/@phoenix_url]
 
-								</div>
-								
-								[/#list] 
+[@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+    [@web_backend]
+    .blockCon3481 .one_banner:hover .sqPhoneUpTip2 {
+        display: block;
+    }
+    .blockCon3481 .bottom_container:hover .sqPhoneUpTip3 {
+        display: block;
+    }
+    [/@web_backend]
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon3481 #sss .button_i:hover { background-color: ${(color0?replace("-1", ""))!}; }
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon3481 #sss .button_i:hover { border-color: ${(color0?replace("-1", ""))!}; }
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon3481 .colors_h:hover { color: ${(color0?replace("-1", ""))!}; }
+[/@web_style]
+
+[@web_language lanCodes='3|45|42|32|29']
+<style>
+    .blockCon3481 .texts p,
+    .blockCon3481 .texts h5,
+    .blockCon3481 .texts h6,
+    .blockCon3481 .show p,
+    .blockCon3481 .borders .bottom_text p,
+    .blockCon3481 .borders .bottom_text h5 {
+        direction: rtl;
+        text-align: right;
+    }
+    .blockCon3481 .button_i {
+        direction: rtl;
+        text-align: right;
+    }
+</style>
+[/@web_language]
+
+<div class="location_blockCon3481_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
+    <div id="location_${settingId!}">
+        <div class="articleBlock9146 blockCon3481" id="blockCon3481">
+            <div class="backstage-blocksEditor-wrap one_banner" data-wrap-type="1" data-relate-appId="eZpKAUfVzctj" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=141a721c-4898-4ab1-a041-bef1874f26bb>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
+                <div class="sqPhoneUpTip2"><img class="lazyimg" data-original="//a0.leadongcdn.cn/cloud/okBqjKlqRinSilqpkljq/QQtupian20.png" alt="QQtupian20" title="">注: 建议上传图片大小640px*440px</div>
+                [#if table_data?size > 0]
+                <div class="row">
+                    <div class="container lef_box" style="position: relative;background: white;padding-top:20px">
+                        <div>
+                            <div class="col-sm-12 col-md-8 col-lg-8" id="clos">
+                                <div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
+                                    <ol class="carousel-indicators" id="ppp">
+                                        [#if table_data??] [#list table_data as article ]
+                                        <li data-target="#carousel-example-generic" data-slide-to="${article_index!}" [#if article_index ==0]class="active"[/#if]></li>
+                                        [/#list] [/#if]
+                                    </ol>
+                                    <div class="carousel-inner" role="listbox">
+                                        [#if table_data??] [#list table_data as article ]
+                                        <div class="item [#if article_index ==0]active[/#if]">
+                                            [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
+                                            <a href="${url!}"><img class="lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.articleTitle!?html}"></a>
+                                            [/@phoenix_url]
+                                        </div>
+                                        [/#list] [/#if]
+                                    </div>
+                                    <!-- Controls -->
+                                    <a class="left carousel-control leftBtns" href="#carousel-example-generic" role="button" data-slide="prev">
+                                        <span class="glyphicon glyphicon-chevron-left" aria-hidden="true">＜</span>
+                                        <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="right carousel-control rightBtns" href="#carousel-example-generic" role="button" data-slide="next">
+                                        <span class="glyphicon glyphicon-chevron-right" aria-hidden="true">＞</span>
+                                        <span class="sr-only">Next</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-sm-12 col-md-4 col-lg-4 texts" id="sss">
+                                [#assign global_init_page_size = pageSize]
+                                [#if table_data??]
+                                [#list table_data as article ]
+                                <div class="[#if article_index ==0]show[/#if]">
+                                    <p>${article.articleTitle!?html}</p>
+                                    <h5>${article.articleSummary!''}</h5>
+                                    <h6>${article.publishTime?string('MMMM')} ${article.publishTime?string('dd')},
+                                    ${article.publishTime?string('yyyy')} </h6>
+                                    [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
+                                    <a href="${url!}"><i class="button_i" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}','border-color':'colorVal-0-${color0!}'}"[/@web_backend]> [@s.m "phoenix_read_more" /]</i></a>
+                                    [/@phoenix_url]
+                                </div>
+                                [/#list]
                                 [/#if]
-							</div>
-						</div>
-					</div>
-			</div>
-             [#else]  
-                    [@web_backend]      
-                    <p style="text-align: center;">请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>
-                    <!--[@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]-->   
-                    [/@web_backend]  
-               [/#if]    
-                    [@web_javascript collect="true" collect4App="true" jumpTo="${componentId!}" pm_script="${settingId!}"]
-                $(function(){
-                    if($('div[data-settingid="${settingId!}"]').find("#ppp li").length>1){
-                    $('div[data-settingid="${settingId!}"]').find("#ppp").css("display","block")
-                     $('div[data-settingid="${settingId!}"]').find(".leftBtns").css("display","block")
-                     $('div[data-settingid="${settingId!}"]').find(".rightBtns").css("display","block")
-                    }else{
-                    $('div[data-settingid="${settingId!}"]').find("#ppp").css("display","none")
-                     $('div[data-settingid="${settingId!}"]').find(".leftBtns").css("display","none")
-                     $('div[data-settingid="${settingId!}"]').find(".rightBtns").css("display","none")
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                [#else]
+                [@web_backend]
+                <!-- <p style="text-align: center;">请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p> -->
+                [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
+                [/@web_backend]
+                [/#if]
+                [@web_javascript collect="true" collect4App="true" jumpTo="${componentId!}" pm_script="${settingId!}"]
+                $(function () {
+                    if ($('#siteblocks-setting-wrap-${settingId!}').find("#ppp li").length > 1) {
+                        $('#siteblocks-setting-wrap-${settingId!}').find("#ppp").css("display", "block");
+                        $('#siteblocks-setting-wrap-${settingId!}').find(".leftBtns").css("display", "block");
+                        $('#siteblocks-setting-wrap-${settingId!}').find(".rightBtns").css("display", "block");
+                    } else {
+                        $('#siteblocks-setting-wrap-${settingId!}').find("#ppp").css("display", "none");
+                        $('#siteblocks-setting-wrap-${settingId!}').find(".leftBtns").css("display", "none");
+                        $('#siteblocks-setting-wrap-${settingId!}').find(".rightBtns").css("display", "none");
                     }
-                   
-               });
-               [/@web_javascript]
-			[/@table_select]</div>
-    
-    
-			<div class="backstage-blocksEditor-wrap art" data-targetAttr="141a721c-4898-4ab1-a041-bef1874f26bb:_alias_node1,pageSize" data-wrap-type="1" data-relate-appId="eZpKAUfVzctj" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=8db6f2c2-6a09-4940-bed6-bbc572276d90>[#assign first_pageSize = (_targetNode_['node1']['pageSize'])!'0']
-                [@table_select selectArticleCateType="${selectArticleCateType!'1'}" __original_return__="up_pageSize" up_pageSize="${pageSize1!'20'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${(pageSize!'2')?number+(first_pageSize!'0')?number}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"] 
+                });
+                [/@web_javascript]
+            [/@table_select]</div>
+
+            <div class="backstage-blocksEditor-wrap art" data-targetAttr="141a721c-4898-4ab1-a041-bef1874f26bb:_alias_node1,pageSize" data-wrap-type="1" data-relate-appId="eZpKAUfVzctj" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=8db6f2c2-6a09-4940-bed6-bbc572276d90>[#assign first_pageSize = (_targetNode_['node1']['pageSize'])!'0']
+                [@table_select selectArticleCateType="${selectArticleCateType!'1'}" __original_return__="up_pageSize" up_pageSize="${pageSize1!'20'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${(pageSize!'2')?number+(first_pageSize!'0')?number}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
                 <!--【 第一个区块：${first_pageSize!'0'?number}】
                 【合： ${(pageSize!'2')?number+(first_pageSize!'0')?number}】
                 [#assign xxxx_pageSzie=(_targetNode_['node1']['pageSize'])!'2']
                  ${xxxx_pageSzie}-->
-                [#if  table_data?size >0 ]
+                [#if table_data?size >0]
                 <div>
-				<div class="row">
-					<div class="container bottom_container" style="background: white;padding: 10px 0;">
-						[#if table_data??]
-                        [#list table_data as article ]
-                        [#if article_index >(first_pageSize?number-1)]
-						<div class=" col-xs-12 col-sm-6 col-md-4 " id="aaa">
-							 [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                            <a href="${url}">
-                           <span class="borders" style="display:block;">
-								<p><img class="img-responsive pic lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="" /></p>
-								<div class="bottom_text">
-                                    
-									<p class="colors_h">${article.articleTitle!?html}</p>
-									<h6>${article.publishTime?string('MMMM')} ${article.publishTime?string('dd')}, 
-                            ${article.publishTime?string('yyyy')}</h6>
-									<h5>${article.articleSummary!''} ${pageSize!'20'}</h5>
-								</div>
-							</span>
-                            </a>
-                             [/@phoenix_url]
-						</div>
-                        [/#if]
-						[/#list]
-                        
-                        [/#if]
-					</div>
-
-				</div>
-			</div>
-                [#else]       
-          [@web_backend]      
-                    <p style="text-align: center;">请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>
-                    <!--[@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]-->   
-                    [/@web_backend]
-                 [/#if]    
-			[/@table_select]</div>
-			 [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-    $(function(){
-    window._block_namespaces_['artrcleBoxs'].init({'settingId':'${settingId!}','nodeId':'${nodeId!}'});
-    });
-    [/@web_javascript]
-		</div>
+                    <div class="row">
+                        <div class="container bottom_container" style="background: white;padding: 10px 0;">
+                            [#if table_data??]
+                            [#list table_data as article ]
+                            [#if article_index >(first_pageSize?number-1)]
+                            <div class="col-xs-12 col-sm-6 col-md-4" id="aaa">
+                                [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
+                                <a href="${url}">
+                                    <span class="borders" style="display:block;">
+                                        <p><img class="img-responsive pic lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.articleTitle!?html}" /></p>
+                                        <div class="bottom_text">
+                                            <p class="colors_h">${article.articleTitle!?html}</p>
+                                            <h6>${article.publishTime?string('MMMM')} ${article.publishTime?string('dd')},
+                                            ${article.publishTime?string('yyyy')}</h6>
+                                            <h5>${article.articleSummary!''} ${pageSize!'20'}</h5>
+                                        </div>
+                                    </span>
+                                </a>
+                                [/@phoenix_url]
+                            </div>
+                            [/#if]
+                            [/#list]
+                            [/#if]
+                        </div>
+                    </div>
+                </div>
+                [#else]
+                [@web_backend]
+                <!-- <p style="text-align: center;">请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p> -->
+                [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
+                [/@web_backend]
+                [/#if]
+                [/@table_select]</div>
+                [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+                $(function () {
+                    window._block_namespaces_['blockCon3481'].init({'settingId': '${settingId!}', 'nodeId': '${nodeId!}'});
+                });
+                [/@web_javascript]
+        </div>
+    </div>
+</div>
