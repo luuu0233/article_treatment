@@ -162,6 +162,7 @@ div.blockCon23024 .time {
     justify-content: center;
 }
 
+#blockCon23024 .paging li,
 .blockCon23024 .paging li {
     width: 25px;
     height: 25px;
@@ -174,13 +175,18 @@ div.blockCon23024 .time {
     transition: all .3s;
 }
 
+#blockCon23024 .paging li.active,
 .blockCon23024 .paging li.active {
     color: #fff;
     background: #376dce;
 }
 
+#blockCon23024 .paging li.active *,
+#blockCon23024 .paging li.active span,
 .blockCon23024 .paging li.active * {
-    color: #fff;
+    color: #fff !important;
+    font-size: 14px !important;
+    font-weight: 400;
 }
 
 .blockCon23024 .paging li:hover {
@@ -192,15 +198,16 @@ div.blockCon23024 .time {
     color: #fff;
 }
 
+#blockCon23024 .paging li a,
 .blockCon23024 .paging li a {
-    font-size:14px !important;
+    font-size: 14px !important;
     color: inherit !important;
     width: 27px !important;
     height: 27px !important;
-     line-height: 27px !important;
+    line-height: 27px !important;
     position: relative !important;
     display: block !important;
-     text-align: cneter !important;
+    text-align: center !important;
 }
 
 .blockCon23024 .pagination li>a#previousPage {
