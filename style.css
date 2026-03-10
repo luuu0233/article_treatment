@@ -151,7 +151,7 @@
     background: white;
     margin-bottom: 20px;
     color: #525252;
-    cursor: pointer;
+    cursor: default;
     -webkit-transition: background .3s, color .3s;
     -moz-transition: background .3s, color .3s;
     -ms-transition: background .3s, color .3s;
@@ -186,6 +186,7 @@
     font-size: 18px;
     width: 100%;
     color: #525252;
+    cursor: pointer;
 }
 
 .blockCon2761 .xlx13-item .ArticlePicList_ItemContentInnerBox {
