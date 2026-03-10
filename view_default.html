@@ -53,9 +53,9 @@
         <div class="block25094 blockCon25094" id="blockCon25094">
             <div class="backstage-blocksEditor-wrap titleBox" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=766c915a-4984-4920-a1f2-e78f7c33e2fb>Application case</div>
             <div class="Article_Container articleBox">
-                <div class="backstage-blocksEditor-wrap articleWra" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=d40414ad-9669-4c14-b88d-46152c0045cc>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
-[#if table_data??]
-[#list table_data as article ]
+                <div class="backstage-blocksEditor-wrap articleWra" data-isTime="1" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=d40414ad-9669-4c14-b88d-46152c0045cc>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
+                    [#if table_data??]
+                    [#list table_data as article ]
                     <div class="ArticlePicList_Item articleTile">
                         <div class="imgBox">
                             [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
