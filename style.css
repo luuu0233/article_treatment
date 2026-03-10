@@ -262,6 +262,8 @@
 .blockCon24244 .Box .Flexnumber .number {
     font-size: 60px;
     color: #F41802;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .blockCon24244 .Box .Flexnumber .ArticlePicList_ItemContentInnerH5 {
