@@ -1,90 +1,71 @@
 (function (window, $, undefined) {
     var _block_namespaces_ = window._block_namespaces_ || (window._block_namespaces_ = {});
-    var name = "blockCon24244";
-    var blockCon24244 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
-    $.extend(blockCon24244, {
-        "init": innit
+    var name = "xlx13";
+    var xlx13 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
+    $.extend(xlx13, {
+        "init": init
     })
 
-    async function innit(nodeObj) {
+    function init(nodeObj) {
         if (!!!nodeObj) {
             return;
         }
-        var $selector = $('div[data-settingid=' + nodeObj.settingId + ']');
+        var $selector = $('div[data-settingid=' + nodeObj.settingId + ']'),
+            log = console.log.bind(console),
+            $wrapper = $selector.find(".xlx13-article-wrapper"),
+            $imgWrapper = $selector.find(".xlx13-img-wrapper"),
+            $listWrapper = $selector.find(".xlx13-article-wrapper > .backstage-blocksEditor-wrap");
+            imgs = $selector.find(".xlx13-article-wrapper img"),
+            isDevlopmentMode = $("title").html() === "领动云营销平台",
+            ratio = 1,// width/height
+            $placeholder = $selector.find(".xlx13-img-wrapper img"),
+            checkId = -1;
 
-        if (leadComponentSite.slickSourceImport) {
-            await leadComponentSite.slickSourceImport.leadInit({});
+        
+
+        function getTheRatio() {
+            var length = imgs.length,
+                ans = -1;
+            for (var i = 0; i < length; i++) {
+                var result = $(imgs[i]).width() / $(imgs[i]).height();
+                if (result > ans) ans = result;
+            }
+
+            return ans;
         }
 
-        $selector.find(".ArticlePicList_Item").each(function (e) {
-            var index = e + 1;
-            $(this).find(".number").html("0" + index);
-        })
-
-        var lis = $selector.find('.blockCon24244 .ArticlePicList_Item').length;
-        $selector.find('.ListS').leadSlick({
-            dots: lis > 3,
-            infinite: false,
-            speed: 500,
-            slidesToShow: 3,
-            slidesToScroll: 1,
-            arrows: false,
-            variableWidth: false,
-            prevArrow: $selector.find('.Left'),
-            nextArrow: $selector.find('.Right'),
-            responsive: [{
-                breakpoint: 1024,
-                settings: {
-                    slidesToShow: 2,
-                    dots: lis > 2
-                }
-            }, {
-                breakpoint: 510,
-                settings: {
-                    dots: lis > 1,
-                    slidesToShow: 1,
-                    arrows: true
-                }
-            }]
-        });
-
-        var lgth = $selector.find('.blockCon24244 .ArticlePicList_Item').length;
-        var width = $(window).width();
-        if (width >= 1200) {
-            if (lgth > 3) {
-                $selector.find('.slick-dots').css('display', 'flex');
+        function resizeHandler () {
+            if ($(window).width() <= 968) {
+                $imgWrapper.css("height", "auto");
             } else {
-                $selector.find('.slick-dots').css('display', 'none');
-            }
-        } else if (width < 900 && width >= 768) {
-            if (lgth > 2) {
-                $selector.find('.slick-dots').css('display', 'flex');
-            } else {
-                $selector.find('.slick-dots').css('display', 'none');
+                $imgWrapper.css("height", $listWrapper.height());
             }
         }
 
-        var resizeTimer = null;
-        $(window).resize(function () {
-            if (resizeTimer)
-                clearTimeout(resizeTimer);
-            resizeTimer = setTimeout(function () {
-                var width1 = $(window).width();
-                $selector.find('.slick-dots').css('display', '');
-                if (width1 >= 1200) {
-                    if (lgth > 3) {
-                        $selector.find('.slick-dots').css('display', 'flex');
-                    } else {
-                        $selector.find('.slick-dots').css('display', 'none');
-                    }
-                } else if (width1 < 900 && width1 >= 768) {
-                    if (lgth > 2) {
-                        $selector.find('.slick-dots').css('display', 'flex');
-                    } else {
-                        $selector.find('.slick-dots').css('display', 'none');
-                    }
-                }
-            }, 0);
-        });
+        function mouseoverHandler (event) {
+            var $target = $(event.target),
+                className = $target.attr("class");
+            if (className === "ArticlePicList_ItemContentInnerBox") {
+                var $img = $target.parents(".xlx13-item").find(".headlines-content-img");
+                $placeholder.attr("src", $img.attr("src"));
+            }
+        }
+
+        function initModule() {
+            resizeHandler()
+            $placeholder.attr("src", $(imgs[0]).attr("src"));
+            $wrapper.mouseover(mouseoverHandler);
+            $(window).resize(resizeHandler);
+            if (isDevlopmentMode) {
+                checkId = setInterval(resizeHandler, 250);
+            }
+        }
+        
+        initModule();
+
+
+        // var html=$selector.find('.xlx13-item').eq(0).find('.ImgTt').html();
+        //          $selector.find('.imgbox').html(html)
+
     }
 })(window, jQuery);
