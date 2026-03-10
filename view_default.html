@@ -80,7 +80,7 @@
                         <div class="imgbox"></div>
                     </div>
                     <div class="xlx13-article-wrapper Article_Container">
-                        <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article"
+                        <div class="backstage-blocksEditor-wrap" data-isPage="1" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article"
                             data-auto_uuid=b6278b3b-a4cd-4b97-801e-7b3ca44a72c4>
                             [@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}"
                                 displayMode="${displayMode!'4'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}"
@@ -92,10 +92,12 @@
                                 <div class="ArticlePicList_ItemContent">
                                     <div class="ArticlePicList_ItemContentInner">
                                         <div class="ArticlePicList_ItemContentInnerBox">
-                                            <div class="artwaterfall-date-box">
-                                                <div class="xlx13-day">${article.publishTime?string('dd')}</div>
-                                                <div class="xlx13-yearmonth">${article.publishTime?string("yyyy")}-${article.publishTime?string('MM')}</div>
-                                            </div>
+                                            [#if !publishTimeFlag?? || publishTimeFlag == '1']
+                                                <div class="artwaterfall-date-box">
+                                                    <div class="xlx13-day">${article.publishTime?string('dd')}</div>
+                                                    <div class="xlx13-yearmonth">${article.publishTime?string("yyyy")}-${article.publishTime?string('MM')}</div>
+                                                </div>
+                                            [/#if]
                                             <h3 class="ArticlePicList_ItemContentInnerH5">
                                                 [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
                                                 <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html}</a>
