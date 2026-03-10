@@ -1,163 +1,184 @@
 [#assign color0 = '#FF7A01']
 [#assign color1 = '#F41802']
+
 [#if componentBlock.blockStyleClass??]
-[#if componentBlock.blockStyleClass.colorVal0?? ]
-[#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [#if componentBlock.blockStyleClass.colorVal0??]
+        [#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [/#if]
+    [#if componentBlock.blockStyleClass.colorVal1??]
+        [#assign color1 = componentBlock.blockStyleClass.colorVal1 /]
+    [/#if]
 [/#if]
-[#if componentBlock.blockStyleClass.colorVal1?? ]
-[#assign color1 = componentBlock.blockStyleClass.colorVal1 /]
-[/#if]
-[/#if]
+
 [@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-#siteblocks-setting-wrap-${componentBlock.settingId!} .LA24244 .Box .Opction .iconFlex{background:${color0!}}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .LA24244 .slick-dots li{background:${color0!}}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .LA24244 .slick-dots .slick-active{background:${color0!}}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .LA24244 .Box .Opction .iconFlex .icon svg path{color:${color0!}}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .LA24244 .Box .Flexnumber .number{color:${color1!}}
-[/@web_style]
-[@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon24244 .Box .Opction .iconFlex{background:${(color0?replace("-1", ""))!}}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon24244 .slick-dots li{background:${(color0?replace("-1", ""))!}}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon24244 .slick-dots .slick-active{background:${(color0?replace("-1", ""))!}}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon24244 .Box .Opction .iconFlex .icon svg path{color:${(color0?replace("-1", ""))!}}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon24244 .Box .Flexnumber .number{color:${(color1?replace("-1", ""))!}}
 #siteblocks-setting-wrap-${componentBlock.settingId!} .siteblocks-container{
-background-image: url("//a3.leadongcdn.com/cloud/lnBpnKpjllSRnjmkprrniq/1.jpg");
+    background-image: url("//a3.leadongcdn.com/cloud/lnBpnKpjllSRnjmkprrniq/1.jpg");
 }
-    @media screen and (min-width: 1200px) {
-        #siteblocks-setting-wrap-${componentBlock.settingId!} [data-container-openstate="true"]{
-            max-width: 1600px;
-            box-sizing: border-box;
-        }
+@media screen and (min-width: 1200px) {
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .container{
+        max-width: 1600px;
+        box-sizing: border-box;
+        width: 100%;
     }
-    
+}
 [/@web_style]
+
 [@web_language lanCodes='3|45|42|32|29']
     <style>
-    div.LA24244 .Box .Flexnumber {
+    .blockCon24244 .Box .Flexnumber {
         display: flex;
         align-items: center;
         justify-content: flex-start;
         flex-direction: row-reverse;
     }
-    div.LA24244 .Box .Flexnumber .ArticlePicList_ItemContentInnerH5 {
+    .blockCon24244 .Box .Flexnumber .ArticlePicList_ItemContentInnerH5 {
         margin-left: 0;
         margin-right: 10px;
-    }    
-    div.LA24244 .Box .ArticlePicList_ItemContentInnerBox .articleList-summary,
-    div.LA24244 .Box .ArticlePicList_ItemContentInnerBox .ArticlePicList_ItemContentInnerTrans {
+    }
+    .blockCon24244 .Box .ArticlePicList_ItemContentInnerBox .articleList-summary,
+    .blockCon24244 .Box .ArticlePicList_ItemContentInnerBox .ArticlePicList_ItemContentInnerTrans {
         text-align: right;
-        direction: rtl;        
+        direction: rtl;
     }
     </style>
 [/@web_language]
+
+<style>
+    .blockCon24244 .ListS {
+        display: flex;
+        opacity: 0;
+    }
+    .blockCon24244 .ListS.slick-initialized {
+        display: block;
+        opacity: 1;
+        transition: all 0.5s;
+    }
+</style>
+
 [@web_backend]<i data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"></i> [/@web_backend]
 [@web_backend]<i data-blocksetting-color="{'color':'colorVal-1-${color1!}'}"></i> [/@web_backend]
-<div class="container hasDefaultWidth" data-container-openstate="true" data-defaule-width="1600">
-<div class="LA24244">
-    <div class="Box">
-         <div class="Title">
-             <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=b335b3a0-e8af-4818-acbc-b3d535566dfe>PROFESSIONAL TEAM</div>
-         </div>
-         <div class="Bottom">
-         <div class="jiantou">
-             <div class="Left">
-                 <svg t="1661244167990" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="84500" width="16" height="16"><path d="M362.610347 512l396.401777-388.551111a56.547556 56.547556 0 1 0-79.189333-80.782222L245.305458 468.650667A60.757333 60.757333 0 0 0 227.556124 512c0 16.497778 6.485333 32.199111 17.749334 43.349333l434.631111 425.984a56.547556 56.547556 0 0 0 79.075555-80.782222L362.610347 512z" fill="#ffffff" p-id="84501"></path></svg>
-             </div>
-             <div class="Right">
-                 <svg t="1661244223193" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="84756" width="16" height="16"><path d="M661.389084 511.544889L264.987307 123.335111a56.547556 56.547556 0 0 1 79.075555-80.782222l434.631111 425.642667c11.377778 11.150222 17.749333 26.851556 17.749334 43.235555a60.643556 60.643556 0 0 1-17.749334 43.349333l-434.631111 425.642667a56.547556 56.547556 0 0 1-79.075555-80.782222l396.401777-388.096z" fill="#ffffff" p-id="84757"></path></svg>
-             </div>
-         </div>
-             <div class="Article_Container">
-    <div class="backstage-blocksEditor-wrap articalWrap" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=9c04da99-908f-4952-83f9-6d34238a7a33>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" selectArticleIds="${article_ids!''}" showType="${showType!'0'}" pageNum="${pageNum!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" searchArticleStyle="${searchArticleStyle!''}" keyword="${keyword!''}"]
-    <div class="ListS">
-    [#if table_data??]
-        [#list table_data as article ]
-            <div class="ArticlePicList_Item">
-                [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                <a class="ArticlePicList_ItemContentInnerAe" href="${url}"></a>
-                [/@phoenix_url]
-                <div class="imgBox">
-                     <picture>
-                        <source media="(min-width: 450px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
-                        <source media="(max-width: 449px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
-                        <img alt="${article.photoAlt!?html}" class="headlines-content-img ArticlePicList_ItemImg lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
-                     </picture>
-                </div> 
-                <div class="ArticlePicList_ItemContent">
-                    <div class="ArticlePicList_ItemContentInner">
-                        <div class="ArticlePicList_ItemContentInnerBox">
-                            <div class="Flexnumber">
-                            <div class="number" [@web_backend]data-blocksetting-color="{'color':'colorVal-1-${color1!}'}" [/@web_backend]></div>
-                            <h3 class="ArticlePicList_ItemContentInnerH5">
-                                ${article.articleTitle!?html}
-                            </h3>
-                            </div>
-                            <p class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}</p>
-                            [#if publishTimeFlag=='1']
-                            <div class="ArticlePicList_ItemContentInnerTrans twitem-docs">
-                            <time>${article.publishTime?string('yyyy')}-${article.publishTime?string('MM')}-${article.publishTime?string('dd')} </time>
-                            </div>
-                            [/#if]                            
-                            <!-- [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                <a class="ArticlePicList_ItemContentInnerA" href="${url}"><span>READ MORE</span></a>
-                            [/@phoenix_url] -->                           
+
+<div class="location_blockCon24244_pack hasDefaultWidth ${componentBlock.containerOpenState!'container'}" data-container-openstate="true" data-defaule-width="1600">
+    <div id="location_${settingId!}">
+        <div class="LA24244 blockCon24244" id="blockCon24244">
+            <div class="Box">
+                <div class="Title">
+                    <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=b335b3a0-e8af-4818-acbc-b3d535566dfe>PROFESSIONAL TEAM</div>
+                </div>
+                <div class="Bottom">
+                    <div class="jiantou">
+                        <div class="Left">
+                            <svg t="1661244167990" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="84500" width="16" height="16"><path d="M362.610347 512l396.401777-388.551111a56.547556 56.547556 0 1 0-79.189333-80.782222L245.305458 468.650667A60.757333 60.757333 0 0 0 227.556124 512c0 16.497778 6.485333 32.199111 17.749334 43.349333l434.631111 425.984a56.547556 56.547556 0 0 0 79.075555-80.782222L362.610347 512z" fill="#ffffff" p-id="84501"></path></svg>
+                        </div>
+                        <div class="Right">
+                            <svg t="1661244223193" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="84756" width="16" height="16"><path d="M661.389084 511.544889L264.987307 123.335111a56.547556 56.547556 0 0 1 79.075555-80.782222l434.631111 425.642667c11.377778 11.150222 17.749333 26.851556 17.749334 43.235555a60.643556 60.643556 0 0 1-17.749334 43.349333l-434.631111 425.642667a56.547556 56.547556 0 0 1-79.075555-80.782222l396.401777-388.096z" fill="#ffffff" p-id="84757"></path></svg>
                         </div>
                     </div>
-                </div>
-                <div class="Opction">
-                             <div class="ArticlePicList_ItemContentInnerH5">
-                                ${article.articleTitle!?html}
-                            </div>
-                            <div class="articleList-summary ArticlePicList_ItemContentInnerP">
-                                ${article.articleSummary!''}
-                            </div>
-                <div class="bag">
-                <div class="iconFlex" [@web_backend]data-blocksetting-color="{'background':'colorVal-0-${color0!}'}" [/@web_backend]>
-                            <div class="icon">
-                                <svg t="1661239064660" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}" [/@web_backend] class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="35706" width="20" height="20"><path d="M0 576h448v448h128V576h448V448H576V0.128L448 0v448H0z" p-id="35707" fill="#FF7A01"></path></svg>
-                            </div>
-                            <div class="buttons">
-                            [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]<a class="ArticlePicList_ItemContentInnerA" href="${url}">[@s.m "phoenix_read_more" /]</a>[/@phoenix_url]
-                            </div>
-                </div>
-                </div>
-                            
+                    <div class="Article_Container">
+                        <div class="backstage-blocksEditor-wrap articalWrap" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=9c04da99-908f-4952-83f9-6d34238a7a33>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" selectArticleIds="${article_ids!''}" showType="${showType!'0'}" pageNum="${pageNum!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" searchArticleStyle="${searchArticleStyle!''}" keyword="${keyword!''}"]
+                        <div class="ListS">
+                        [#if table_data??]
+                            [#list table_data as article ]
+                                <div class="ArticlePicList_Item">
+                                    [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                                    <a class="ArticlePicList_ItemContentInnerAe" href="${url}"></a>
+                                    [/@phoenix_url]
+                                    <div class="imgBox">
+                                        <picture>
+                                            <source media="(min-width: 450px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
+                                            <source media="(max-width: 449px)" srcset="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
+                                            <img alt="${article.photoAlt!?html}" class="headlines-content-img ArticlePicList_ItemImg lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" />
+                                        </picture>
+                                    </div>
+                                    <div class="ArticlePicList_ItemContent">
+                                        <div class="ArticlePicList_ItemContentInner">
+                                            <div class="ArticlePicList_ItemContentInnerBox">
+                                                <div class="Flexnumber">
+                                                    <div class="number" [@web_backend]data-blocksetting-color="{'color':'colorVal-1-${color1!}'}" [/@web_backend]></div>
+                                                    <h3 class="ArticlePicList_ItemContentInnerH5">
+                                                        ${article.articleTitle!?html}
+                                                    </h3>
+                                                </div>
+                                                <p class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}</p>
+                                                [#if publishTimeFlag=='1']
+                                                <div class="ArticlePicList_ItemContentInnerTrans twitem-docs">
+                                                    <time>${article.publishTime?string('yyyy')}-${article.publishTime?string('MM')}-${article.publishTime?string('dd')} </time>
+                                                </div>
+                                                [/#if]
+                                                <!-- [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                                                <a class="ArticlePicList_ItemContentInnerA" href="${url}"><span>READ MORE</span></a>
+                                                [/@phoenix_url] -->
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="Opction">
+                                        <div class="ArticlePicList_ItemContentInnerH5">
+                                            ${article.articleTitle!?html}
+                                        </div>
+                                        <div class="articleList-summary ArticlePicList_ItemContentInnerP">
+                                            ${article.articleSummary!''}
+                                        </div>
+                                        <div class="bag">
+                                            <div class="iconFlex" [@web_backend]data-blocksetting-color="{'background':'colorVal-0-${color0!}'}" [/@web_backend]>
+                                                <div class="icon">
+                                                    <svg t="1661239064660" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}" [/@web_backend] class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="35706" width="20" height="20"><path d="M0 576h448v448h128V576h448V448H576V0.128L448 0v448H0z" p-id="35707" fill="#FF7A01"></path></svg>
+                                                </div>
+                                                <div class="buttons">
+                                                    [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]<a class="ArticlePicList_ItemContentInnerA" href="${url}">[@s.m "phoenix_read_more" /]</a>[/@phoenix_url]
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            [/#list]
+                        </div>
+                        [#if paginationFlag?? && paginationFlag == '1']
+                        <div class="pagination">
+                            [@pagination pageClass="paging" noFollowFlag="${noFollowFlag!'0'}" currentPage="${(pageNum!1)?number}"  totalRecord="${totalRecord!'0'}" pageSize="${pageSize!'20'}" settingId="${settingId!''}" pageAjax="0" jumpFlag="0" ajaxFunctionName="temp${settingId!}" ajaxParam="?articleCate_ids=${articleCate_ids!''}&article_ids=${article_ids!''}&infoGroupId=${infoGroupId!''}"/]
+                        </div>
+                        [/#if]
+                        [@web_javascript collect="true" pm_script="${settingId!}"]
+                        function temp${settingId!}(settingId,pageNum, ajaxParam){
+                            if (pageNum == undefined) {
+                                pageNum = '1';
+                            }
+                            var ajaxUrl = '/phoenix/admin/component/dynamic/node/${settingId!"1"}/${nodeId!"2"}/${appId!"3"}'+ajaxParam;
+                            var ajaxOption = {
+                                url: ajaxUrl,
+                                type: 'post',
+                                cache: false,
+                                data: {
+                                    appIsDev: '${appIsDev!"0"}',
+                                    pageNum: pageNum
+                                },
+                                dataType: 'html'
+                            }
+                            $.ajax(ajaxOption).done(function (response, textStatus, jqXHR) {
+                                $('#siteblocks-setting-wrap-${settingId!}  .articalWrap').html(response);
+                            }).always(function (response, textStatus, jqXHR) {
+                            });
+                        }
+                        [/@web_javascript]
+                        [#else]
+                        [@web_backend]
+                            [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
+                        [/@web_backend]
+                        [/#if]
+                        [/@table_select]
+                        [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+                        $(function(){
+                            window._block_namespaces_['blockCon24244'].init({'settingId':'${settingId!}','nodeId':'${nodeId!}'});
+                        });
+                        [/@web_javascript]
+                    </div>
                 </div>
             </div>
-        [/#list]
-    </div>
-        [#if paginationFlag?? && paginationFlag == '1']
-        <div class="pagination" >
-            [@pagination pageClass="paging" noFollowFlag="${noFollowFlag!'0'}" currentPage="${(pageNum!1)?number}"  totalRecord="${totalRecord!'0'}" pageSize="${pageSize!'20'}" settingId="${settingId!''}" pageAjax="0" jumpFlag="0" ajaxFunctionName="temp${settingId!}" ajaxParam="?articleCate_ids=${articleCate_ids!''}&article_ids=${article_ids!''}&infoGroupId=${infoGroupId!''}"/] 
         </div>
-        [/#if]
-        [@web_javascript collect="true" pm_script="${settingId!}"]
-             function temp${settingId!}(settingId,pageNum, ajaxParam){
-                    if (pageNum == undefined) {
-                            pageNum = '1';
-                        }
-                        var ajaxUrl = '/phoenix/admin/component/dynamic/node/${settingId!"1"}/${nodeId!"2"}/${appId!"3"}'+ajaxParam;
-                        var ajaxOption = {
-                            url: ajaxUrl,
-                            type: 'post',
-                            cache: false,
-                            data: {
-                                appIsDev: '${appIsDev!"0"}',
-                                pageNum: pageNum
-                            },
-                            dataType: 'html'
-                        }
-                        $.ajax(ajaxOption).done(function (response, textStatus, jqXHR) {
-                            $('#siteblocks-setting-wrap-${settingId!}  .articalWrap').html(response);
-                        }).always(function (response, textStatus, jqXHR) {
-                    });
-                }                 
-        [/@web_javascript]
-        [#else]
-        [@web_backend]
-            [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
-        [/@web_backend]
-    [/#if]
- [/@table_select]
- [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}" ] $(function(){ window._block_namespaces_['LA24244'].init({'settingId':'${settingId!}','nodeId':'${nodeId!}'}); }); [/@web_javascript]</div>
-</div>
-         </div>
     </div>
 </div>
 </div>

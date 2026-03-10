@@ -1,24 +1,29 @@
-(function(window, $, undefined) {
+(function (window, $, undefined) {
     var _block_namespaces_ = window._block_namespaces_ || (window._block_namespaces_ = {});
-    var name = "LA24244";
-    var LA24244 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
-    $.extend(LA24244, {
+    var name = "blockCon24244";
+    var blockCon24244 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
+    $.extend(blockCon24244, {
         "init": innit
     })
 
-    function innit(nodeObj) {
+    async function innit(nodeObj) {
         if (!!!nodeObj) {
             return;
         }
         var $selector = $('div[data-settingid=' + nodeObj.settingId + ']');
 
-        $selector.find(".ArticlePicList_Item").each(function(e) {
+        if (leadComponentSite.slickSourceImport) {
+            await leadComponentSite.slickSourceImport.leadInit({});
+        }
+
+        $selector.find(".ArticlePicList_Item").each(function (e) {
             var index = e + 1;
             $(this).find(".number").html("0" + index);
         })
 
-        $selector.find('.ListS').slick({
-            dots: true,
+        var lis = $selector.find('.blockCon24244 .ArticlePicList_Item').length;
+        $selector.find('.ListS').leadSlick({
+            dots: lis > 3,
             infinite: false,
             speed: 500,
             slidesToShow: 3,
@@ -31,19 +36,19 @@
                 breakpoint: 1024,
                 settings: {
                     slidesToShow: 2,
+                    dots: lis > 2
                 }
             }, {
                 breakpoint: 510,
                 settings: {
-                    dots: false,
+                    dots: lis > 1,
                     slidesToShow: 1,
-                    arrows: true,
+                    arrows: true
                 }
             }]
         });
 
-
-        var lgth = $selector.find('.LA24244 .ArticlePicList_Item').length;
+        var lgth = $selector.find('.blockCon24244 .ArticlePicList_Item').length;
         var width = $(window).width();
         if (width >= 1200) {
             if (lgth > 3) {
@@ -60,10 +65,10 @@
         }
 
         var resizeTimer = null;
-        $(window).resize(function() {
+        $(window).resize(function () {
             if (resizeTimer)
                 clearTimeout(resizeTimer);
-            resizeTimer = setTimeout(function() {
+            resizeTimer = setTimeout(function () {
                 var width1 = $(window).width();
                 $selector.find('.slick-dots').css('display', '');
                 if (width1 >= 1200) {
@@ -80,11 +85,6 @@
                     }
                 }
             }, 0);
-
-        })
-
-  
-
-
+        });
     }
 })(window, jQuery);
