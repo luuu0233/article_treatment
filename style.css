@@ -70,8 +70,21 @@
     color: white;
 }
 
+/* 轮播图片区域固定高度，避免不同比例图片导致高度变化 */
+.blockCon3481 .row .lef_box .carousel-inner .item {
+    height: 440px;
+    overflow: hidden;
+}
+
+.blockCon3481 .row .lef_box .carousel-inner .item a {
+    display: block;
+    height: 100%;
+}
+
 .blockCon3481 .row .lef_box .item a img {
-    width: 900px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .blockCon3481 .texts p {
@@ -120,6 +133,19 @@
 .blockCon3481 .container img {
     width: 100%;
     transition: 1s;
+}
+
+/* bottom_container 文章图片固定高度 */
+.blockCon3481 .bottom_container .borders > p {
+    height: 200px;
+    overflow: hidden;
+    margin: 0;
+}
+
+.blockCon3481 .bottom_container .borders > p img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .blockCon3481 .borders .bottom_text {
@@ -178,6 +204,10 @@
 }
 
 @media screen and (max-width: 1199px) {
+    .blockCon3481 .bottom_container .borders > p {
+        height: 180px;
+    }
+
     .blockCon3481 .borders {
         position: relative;
         border: 1px solid #CCC;
@@ -266,6 +296,12 @@
     }
 }
 
+@media screen and (min-width: 769px) and (max-width: 990px) {
+    .blockCon3481 .row .lef_box .carousel-inner .item {
+        height: 350px;
+    }
+}
+
 @media screen and (max-width: 990px) {
     .blockCon3481 .show p {
         display: -webkit-box;
@@ -305,6 +341,14 @@
 }
 
 @media screen and (max-width: 768px) {
+    .blockCon3481 .bottom_container .borders > p {
+        height: 160px;
+    }
+
+    .blockCon3481 .row .lef_box .carousel-inner .item {
+        height: 280px;
+    }
+
     .blockCon3481 .texts p {
         padding-top: 23px;
     }
