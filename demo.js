@@ -1,8 +1,8 @@
 (function (window, $, undefined) {
     var _block_namespaces_ = window._block_namespaces_ || (window._block_namespaces_ = {});
-    var name = "xlx13";
-    var xlx13 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
-    $.extend(xlx13, {
+    var name = "blockCon2761";
+    var blockCon2761 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
+    $.extend(blockCon2761, {
         "init": init
     })
 
@@ -20,8 +20,6 @@
             ratio = 1,// width/height
             $placeholder = $selector.find(".xlx13-img-wrapper img"),
             checkId = -1;
-
-        
 
         function getTheRatio() {
             var length = imgs.length,
@@ -60,12 +58,7 @@
                 checkId = setInterval(resizeHandler, 250);
             }
         }
-        
+
         initModule();
-
-
-        // var html=$selector.find('.xlx13-item').eq(0).find('.ImgTt').html();
-        //          $selector.find('.imgbox').html(html)
-
     }
 })(window, jQuery);

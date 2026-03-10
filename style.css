@@ -1,16 +1,17 @@
-.xlx13-container {
+.blockCon2761 {
     width: 100%;
     margin: 1px 0;
     padding: 40px 0;
+    word-break: break-word;
 }
 
-.xlx13-inner-wrapper {
+.blockCon2761 .xlx13-inner-wrapper {
     width: 100%;
     margin: 0 auto;
     padding: 0;
 }
 
-.xlx13-top-wrapper {
+.blockCon2761 .xlx13-top-wrapper {
     color: #505050;
     margin-bottom: 30px;
     display: flex;
@@ -18,7 +19,7 @@
     align-items: center;
 }
 
-.xlx13-top-wrapper:after {
+.blockCon2761 .xlx13-top-wrapper:after {
     content: " ";
     display: block;
     width: 0;
@@ -27,24 +28,24 @@
     visibility: hidden;
 }
 
-.xlx13-top-wrapper>div {
+.blockCon2761 .xlx13-top-wrapper>div {
     float: left;
 }
 
-.xlx13-top-wrapper .xlx13-title-wrapper {
+.blockCon2761 .xlx13-top-wrapper .xlx13-title-wrapper {
     width: 80%;
 }
 
-.xlx13-top-wrapper .xlx13-more-btn-wrapper {
+.blockCon2761 .xlx13-top-wrapper .xlx13-more-btn-wrapper {
     width: 20%;
 }
 
-.xlx13-title-wrapper {
+.blockCon2761 .xlx13-title-wrapper {
     position: relative;
     font-size: 20px;
 }
 
-.xlx13-line {
+.blockCon2761 .xlx13-line {
     position: absolute;
     top: 50%;
     left: 0;
@@ -59,17 +60,17 @@
     transform: translateY(-50%);
 }
 
-.xlx13-text {
+.blockCon2761 .xlx13-text {
     margin-left: 70px;
 }
 
-.xlx13-text div {
+.blockCon2761 .xlx13-text div {
     overflow: hidden;
     white-space: nowrap;
     text-overflow: ellipsis;
 }
 
-.xlx13-more-btn-wrapper a {
+.blockCon2761 .xlx13-more-btn-wrapper a {
     display: block;
     width: 100%;
     color: #505050;
@@ -81,11 +82,11 @@
     transition: color .3s;
 }
 
-.xlx13-more-btn-wrapper {
+.blockCon2761 .xlx13-more-btn-wrapper {
     position: relative;
 }
 
-.xlx13-more-btn-wrapper i {
+.blockCon2761 .xlx13-more-btn-wrapper i {
     position: absolute;
     top: 50%;
     right: 0;
@@ -101,23 +102,22 @@
     transition: color .3s;
 }
 
-
-.xlx13-more-btn-inner-wrapper {
+.blockCon2761 .xlx13-more-btn-inner-wrapper {
     float: right;
 }
 
-.xlx13-more-btn-inner-wrapper .component-button-editor.backstage-component-editor {
+.blockCon2761 .xlx13-more-btn-inner-wrapper .component-button-editor.backstage-component-editor {
     top: 0%;
     right: -50px;
     left: auto;
     transform: translate(0);
 }
 
-.xlx13-more-btn-inner-wrapper>div {
+.blockCon2761 .xlx13-more-btn-inner-wrapper>div {
     margin-right: 25px;
 }
 
-.xlx13-bottom-wrapper:after {
+.blockCon2761 .xlx13-bottom-wrapper:after {
     content: " ";
     display: block;
     width: 0;
@@ -126,28 +126,28 @@
     visibility: hidden;
 }
 
-.xlx13-bottom-wrapper>div {
+.blockCon2761 .xlx13-bottom-wrapper>div {
     float: left;
 }
 
-.xlx13-img-wrapper {
+.blockCon2761 .xlx13-img-wrapper {
     width: 40%;
     margin-right: 2%;
     overflow: hidden;
 }
 
-.xlx13-img-wrapper img {
+.blockCon2761 .xlx13-img-wrapper img {
     display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-.xlx13-article-wrapper {
+.blockCon2761 .xlx13-article-wrapper {
     width: 58%;
 }
 
-.xlx13-item {
+.blockCon2761 .xlx13-item {
     background: white;
     margin-bottom: 20px;
     color: #525252;
@@ -159,36 +159,36 @@
     transition: background .3s, color .3s;
 }
 
-.xlx13-item:hover {
+.blockCon2761 .xlx13-item:hover {
     color: white;
     background: #525252;
 }
 
-.xlx13-item:hover h3 a {
+.blockCon2761 .xlx13-item:hover h3 a {
     color: white;
 }
 
-.xlx13-item:hover .artwaterfall-date-box {
+.blockCon2761 .xlx13-item:hover .artwaterfall-date-box {
     background: white;
 }
 
-.xlx13-item img,
-.xlx13-item .ArticlePicList_ItemContentInnerA {
+.blockCon2761 .xlx13-item img,
+.blockCon2761 .xlx13-item .ArticlePicList_ItemContentInnerA {
     display: none;
 }
 
-.xlx13-item h3 {
+.blockCon2761 .xlx13-item h3 {
     margin-bottom: 8px;
 }
 
-.xlx13-item h3 a {
+.blockCon2761 .xlx13-item h3 a {
     display: block;
     font-size: 18px;
     width: 100%;
     color: #525252;
 }
 
-.xlx13-item .ArticlePicList_ItemContentInnerBox {
+.blockCon2761 .xlx13-item .ArticlePicList_ItemContentInnerBox {
     position: relative;
     box-sizing: border-box;
     padding: 20px 30px 20px 120px;
@@ -198,7 +198,7 @@
 	覆盖原有样式
 */
 
-.xlx13-item .artwaterfall-date-box {
+.blockCon2761 .xlx13-item .artwaterfall-date-box {
     padding: 0;
     margin: 0;
     border-top: none;
@@ -214,9 +214,8 @@
     transition: background .3s, color .3s;
 }
 
-
 /*---------new-----------*/
-.xlx13-item .artwaterfall-date-box {
+.blockCon2761 .xlx13-item .artwaterfall-date-box {
     position: absolute;
     top: 50%;
     left: 20px;
@@ -228,7 +227,7 @@
     transform: translateY(-50%);
 }
 
-.xlx13-item .xlx13-day {
+.blockCon2761 .xlx13-item .xlx13-day {
     padding: 0 0 8px 0;
     margin-bottom: 8px;
     border-bottom: 0.1px solid;
@@ -236,7 +235,7 @@
     font-weight: 500;
 }
 
-.xlx13-item .ArticlePicList_ItemContentInnerP {
+.blockCon2761 .xlx13-item .ArticlePicList_ItemContentInnerP {
     display: -webkit-box;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -246,21 +245,31 @@
     line-height: 18px;
 }
 
-.xlx13-img-wrapper .imgbox {
+.blockCon2761 .xlx13-img-wrapper .imgbox {
     display: none;
 }
 
+.blockCon2761 .backstage-blocksEditor-wrap .backstage-blocksEditor-wrap-text .backstage-widgetsettings-tools-zindex {
+    top: 50%;
+}
+
+.blockCon2761 .backstage-blocksEditor-wrap a[href=""],
+.blockCon2761 .backstage-blocksEditor-wrap a[href="javascript:void(0)"],
+.blockCon2761 .backstage-blocksEditor-wrap a[href="javascript:void(0);"],
+.blockCon2761 .backstage-blocksEditor-wrap a[href="javascript:;"] {
+    cursor: default;
+}
+
 @media screen and (max-width: 968px) {
-    .xlx13-img-wrapper {
-        width: 100%;
-        /* margin-bottom: 20px; */
-    }
-
-    .xlx13-article-wrapper {
+    .blockCon2761 .xlx13-img-wrapper {
         width: 100%;
     }
 
-    .xlx13-item h3 a {
+    .blockCon2761 .xlx13-article-wrapper {
+        width: 100%;
+    }
+
+    .blockCon2761 .xlx13-item h3 a {
         font-size: 16px;
         overflow: hidden;
         text-overflow: ellipsis;
@@ -268,88 +277,85 @@
     }
 }
 
-
 @media screen and (max-width: 1200px) {
-    .container.container2761 {
+    .location_blockCon2761_pack:not(.container) {
         width: 100%;
+        margin: auto;
     }
 
-    .container2761 #location_lNUVuKHzprPO {
-        margin: 0px;
+    .location_blockCon2761_pack.container .blockCon2761 {
+        width: calc(100% - 20px);
+        margin: 0 10px;
+        padding: 0;
     }
 
-    .xlx13-inner-wrapper {
+    .blockCon2761 .xlx13-inner-wrapper {
         width: calc(100% - 40px);
     }
-
 }
 
-@media (max-width:900px) {
-    .xlx13-img-wrapper .imgS {
+@media (max-width: 900px) {
+    .blockCon2761 .xlx13-img-wrapper .imgS {
         display: none;
     }
 
-    .xlx13-img-wrapper .imgbox {
+    .blockCon2761 .xlx13-img-wrapper .imgbox {
         display: none;
     }
 
-    .xlx13-item img {
+    .blockCon2761 .xlx13-item img {
         display: block;
         width: 100%;
         height: 100%;
         object-fit: cover;
     }
 
-    .xlx13-container .ArticlePicList_Item {
+    .blockCon2761 .ArticlePicList_Item {
         display: flex;
         display: -ms-flexbox;
         display: -webkit-box;
         display: -webkit-flex;
         flex-direction: column-reverse;
         -ms-flex-direction: column-reverse;
-        -ms-flex-direction: column-reverse;
         -webkit-box-direction: reverse;
-
     }
 
-    .xlx13-container .ImgTt {
+    .blockCon2761 .ImgTt {
         display: none;
     }
 
-    .xlx13-container .ArticlePicList_Item:first-child .xlx13-img-item .ImgTt {
+    .blockCon2761 .ArticlePicList_Item:first-child .xlx13-img-item .ImgTt {
         display: block;
-        /* margin-bottom: 20px; */
     }
 
-    .xlx13-container .ArticlePicList_Item:first-child .ArticlePicList_ItemContent {
+    .blockCon2761 .ArticlePicList_Item:first-child .ArticlePicList_ItemContent {
         margin-top: 20px;
     }
 
-    .xlx13-item:hover {
+    .blockCon2761 .xlx13-item:hover {
         background: unset !important;
     }
 
-    .xlx13-item:hover .ArticlePicList_ItemContent {
+    .blockCon2761 .xlx13-item:hover .ArticlePicList_ItemContent {
         background: #525252;
     }
 }
 
 @media screen and (max-width: 568px) {
-    .xlx13-line {
+    .blockCon2761 .xlx13-line {
         width: 30px;
     }
 
-
-    .xlx13-text {
+    .blockCon2761 .xlx13-text {
         font-size: 16px;
         margin-left: 40px;
     }
 
-    .xlx13-top-wrapper .xlx13-title-wrapper {
+    .blockCon2761 .xlx13-top-wrapper .xlx13-title-wrapper {
         width: 70%;
     }
 
-    .xlx13-top-wrapper .xlx13-more-btn-wrapper {
+    .blockCon2761 .xlx13-top-wrapper .xlx13-more-btn-wrapper {
         width: 30%;
     }
 }
