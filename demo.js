@@ -48,14 +48,14 @@
                 var $img = $target.closest(".xlx13-item").find(".headlines-content-img");
                 var $blockPlaceholder = $block.find(".xlx13-img-wrapper img");
                 if ($img.length && $blockPlaceholder.length) {
-                    $blockPlaceholder.attr("src", $img.attr("src"));
+                    $blockPlaceholder.attr("src", $img.attr("src")).attr("alt", $img.attr("alt") || "");
                 }
             }
         }
 
         function initModule() {
             resizeHandler()
-            $placeholder.attr("src", $(imgs[0]).attr("src"));
+            $placeholder.attr("src", $(imgs[0]).attr("src")).attr("alt", $(imgs[0]).attr("alt") || "");
             $wrapper.mouseover(mouseoverHandler);
             $(window).resize(resizeHandler);
             if (isDevlopmentMode) {
