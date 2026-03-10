@@ -44,8 +44,12 @@
             var $target = $(event.target),
                 className = $target.attr("class");
             if (className === "ArticlePicList_ItemContentInnerBox") {
-                var $img = $target.parents(".xlx13-item").find(".headlines-content-img");
-                $placeholder.attr("src", $img.attr("src"));
+                var $block = $target.closest(".blockCon2761");
+                var $img = $target.closest(".xlx13-item").find(".headlines-content-img");
+                var $blockPlaceholder = $block.find(".xlx13-img-wrapper img");
+                if ($img.length && $blockPlaceholder.length) {
+                    $blockPlaceholder.attr("src", $img.attr("src"));
+                }
             }
         }
 
