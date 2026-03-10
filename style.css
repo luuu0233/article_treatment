@@ -169,8 +169,14 @@
     /* height: 50px; */
 }
 
-.blockCon3481 .borders .bottom_text h6 {
+/* 日期行容器：不显示日期时保留占位，避免描述挤到上面 */
+.blockCon3481 .borders .bottom_text .date-row {
+    min-height: 1.5em;
     margin: 10px 0 0 20px;
+}
+
+.blockCon3481 .borders .bottom_text .date-row h6 {
+    margin: 0;
     color: #A5A6A8;
 }
 

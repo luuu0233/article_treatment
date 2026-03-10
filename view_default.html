@@ -81,8 +81,10 @@
                                 <div class="[#if article_index ==0]show[/#if]">
                                     <p>${article.articleTitle!?html}</p>
                                     <h5>${article.articleSummary!''}</h5>
+                                    [#if !publishTimeFlag?? || publishTimeFlag == '1']
                                     <h6>${article.publishTime?string('MMMM')} ${article.publishTime?string('dd')},
                                     ${article.publishTime?string('yyyy')} </h6>
+                                    [/#if]
                                     [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
                                     <a href="${url!}"><i class="button_i" > [@s.m "phoenix_read_more" /]</i></a>
                                     [/@phoenix_url]
@@ -135,8 +137,12 @@
                                         <p><img class="img-responsive pic lazyimg" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.articleTitle!?html}" /></p>
                                         <div class="bottom_text">
                                             <p class="colors_h">${article.articleTitle!?html}</p>
-                                            <h6>${article.publishTime?string('MMMM')} ${article.publishTime?string('dd')},
-                                            ${article.publishTime?string('yyyy')}</h6>
+                                            <div class="date-row">
+                                                [#if !publishTimeFlag?? || publishTimeFlag == '1']
+                                                <h6>${article.publishTime?string('MMMM')} ${article.publishTime?string('dd')},
+                                                ${article.publishTime?string('yyyy')}</h6>
+                                                [/#if]
+                                            </div>
                                             <h5>${article.articleSummary!''} ${pageSize!'20'}</h5>
                                         </div>
                                     </span>
