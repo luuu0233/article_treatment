@@ -468,6 +468,24 @@
     fill: currentColor;
 }
 
+.blockCon24234 .Box .pagination {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.blockCon24234 .Box .pagination .paging {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
 .blockCon24234 .Title {
     font-size: 42px;
     color: #333333;
