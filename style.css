@@ -44,7 +44,7 @@
     height: 100%;
     left: 0;
     top: 0;
-    object-fit: contain;
+    object-fit: cover;
     transition: all .3s;
 }
 
