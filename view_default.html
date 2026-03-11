@@ -4,101 +4,118 @@
 [#assign color3 = '#fff']
 [#assign color4 = '#000']
 [#if componentBlock.blockStyleClass??]
-[#if componentBlock.blockStyleClass.colorVal0?? ]
-[#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [#if componentBlock.blockStyleClass.colorVal0??]
+        [#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [/#if]
+    [#if componentBlock.blockStyleClass.colorVal1??]
+        [#assign color1 = componentBlock.blockStyleClass.colorVal1 /]
+    [/#if]
+    [#if componentBlock.blockStyleClass.colorVal2??]
+        [#assign color2 = componentBlock.blockStyleClass.colorVal2 /]
+    [/#if]
+    [#if componentBlock.blockStyleClass.colorVal3??]
+        [#assign color3 = componentBlock.blockStyleClass.colorVal3 /]
+    [/#if]
+    [#if componentBlock.blockStyleClass.colorVal4??]
+        [#assign color4 = componentBlock.blockStyleClass.colorVal4 /]
+    [/#if]
 [/#if]
-[#if componentBlock.blockStyleClass.colorVal1?? ]
-[#assign color1 = componentBlock.blockStyleClass.colorVal1 /]
-[/#if]
-[#if componentBlock.blockStyleClass.colorVal2?? ]
-[#assign color2 = componentBlock.blockStyleClass.colorVal2 /]
-[/#if]
-[#if componentBlock.blockStyleClass.colorVal3?? ]
-[#assign color3 = componentBlock.blockStyleClass.colorVal3 /]
-[/#if]
-[#if componentBlock.blockStyleClass.colorVal4?? ]
-[#assign color4 = componentBlock.blockStyleClass.colorVal4 /]
-[/#if]
-[/#if]
+
 [@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-.ArticlePicListBlock-xyx-2019-04-22 .ArticlePicList_ItemContentInnerH5 a{color:${color0!}}
-.ArticlePicListBlock-xyx-2019-04-22 .ArticlePicList_ItemContentInnerH5 a:hover{ color:${color1!}; }
-.ArticlePicListBlock-xyx-2019-04-22 .paging>li>a:hover{color:${color2!};}
-.ArticlePicListBlock-xyx-2019-04-22 .paging>li>a:hover{border-color:${color2!};}
-.ArticlePicListBlock-xyx-2019-04-22 .paging>li>span{color:${color2!};}
-.ArticlePicListBlock-xyx-2019-04-22 .paging>li.active span{background-color:${color2!};}
-.ArticlePicListBlock-xyx-2019-04-22 .paging>li.active span{color:${color3!};}
-.ArticlePicListBlock-xyx-2019-04-22 .paging>li>a{color:${color4!}!important;}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .ArticlePicList_ItemContentInnerH5 a{color:${(color0?replace("-1", ""))!}}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .ArticlePicList_ItemContentInnerH5 a:hover{ color:${(color1?replace("-1", ""))!}; }
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .paging>li>a:hover{color:${(color2?replace("-1", ""))!};}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .paging>li>a:hover{border-color:${(color2?replace("-1", ""))!};}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .paging>li>span{color:${(color2?replace("-1", ""))!};}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .paging>li.active span{background-color:${(color2?replace("-1", ""))!};}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .paging>li.active span{color:${(color3?replace("-1", ""))!};}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .paging>li>a{color:${(color4?replace("-1", ""))!}!important;}
 [/@web_style]
+
+[@web_language lanCodes='3|45|42|32|29']
+<style>
+    .blockCon4164 .ArticlePicList_ItemContentInnerH5 a,
+    .blockCon4164 .ArticlePicList_ItemContentInnerH5 a>span:first-child {
+        direction: rtl;
+        text-align: right;
+    }
+</style>
+[/@web_language]
+
 [@web_backend]<i data-blocksetting-color="{'color':'colorVal-2-${color2!}'}"></i> [/@web_backend]
 [@web_backend]<i data-blocksetting-color="{'color':'colorVal-3-${color3!}'}"></i> [/@web_backend]
 [@web_backend]<i data-blocksetting-color="{'color':'colorVal-4-${color4!}'}"></i> [/@web_backend]
-<div class="ArticlePicListBlock-xyx-2019-04-22">
-    <i [@web_backend]data-blocksetting-color="{'color':'colorVal-1-${color1!}'}" [/@web_backend]></i>
-	<div class="Article_Container">
-<div class="backstage-blocksEditor-wrap articalWrap art-main" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=9c04da99-908f-4952-83f9-6d34238a7a33>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" selectArticleIds="${article_ids!''}" showType="${showType!'0'}" pageNum="${pageNum!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" searchArticleStyle="${searchArticleStyle!''}" keyword="${keyword!''}"]
-<div class="Main_flex">
-[#if table_data??]
-    [#list table_data as article ]
-        <div class="ArticlePicList_Item">
-            <div class="ArticlePicList_ItemContent">
-                <div class="ArticlePicList_ItemContentInner">
-                    <div class="ArticlePicList_ItemContentInnerBox">
-                        <div class="ArticlePicList_ItemContentInnerH5">
-                            [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                <a href="${url}" title="${article.articleTitle!?html}" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}" [/@web_backend]>
-                                <span>${article.articleTitle!?html}</span><span class="boder-span"></span><span><i class="fa fa-long-arrow-right"></i></span></a>
-                            [/@phoenix_url]
-                        </a></div>
-                 <!--          <p class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}</p>
-                        [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                            <a class="ArticlePicList_ItemContentInnerA" href="${url}"><span>READ MORE</span></a>
-                        [/@phoenix_url]  -->  
-                        <div class="ArticlePicList_ItemContentInnerTrans"></div>   
+
+<div class="location_blockCon4164_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
+    <div id="location_${settingId!}">
+        <div class="ArticlePicListBlock-xyx-2019-04-22 blockCon4164" id="blockCon4164">
+            <i [@web_backend]data-blocksetting-color="{'color':'colorVal-1-${color1!}'}" [/@web_backend]></i>
+            <div class="Article_Container">
+                <div class="backstage-blocksEditor-wrap articalWrap art-main" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=9c04da99-908f-4952-83f9-6d34238a7a33>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" selectArticleIds="${article_ids!''}" showType="${showType!'0'}" pageNum="${pageNum!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" searchArticleStyle="${searchArticleStyle!''}" keyword="${keyword!''}"]
+                <div class="Main_flex">
+                [#if table_data??]
+                    [#list table_data as article ]
+                        <div class="ArticlePicList_Item">
+                            <div class="ArticlePicList_ItemContent">
+                                <div class="ArticlePicList_ItemContentInner">
+                                    <div class="ArticlePicList_ItemContentInnerBox">
+                                        <div class="ArticlePicList_ItemContentInnerH5">
+                                            [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                                                <a href="${url}" title="${article.articleTitle!?html}" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}" [/@web_backend]>
+                                                    <span>${article.articleTitle!?html}</span><span class="boder-span"></span><span><i class="fa fa-long-arrow-right"></i></span>
+                                                </a>
+                                            [/@phoenix_url]
+                                        </div>
+                                        <!--          <p class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}</p>
+                                        [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                                            <a class="ArticlePicList_ItemContentInnerA" href="${url}"><span>READ MORE</span></a>
+                                        [/@phoenix_url]  -->
+                                        <div class="ArticlePicList_ItemContentInnerTrans"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ArticlePicList_img">
+                                <img class="headlines-content-img ArticlePicList_ItemImg" src="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.photoAlt!?html}">
+                            </div>
+                        </div>
+                    [/#list]
+                </div>
+                [#if paginationFlag?? && paginationFlag == '1']
+                    <div class="pagination">
+                        [@pagination pageClass="paging" noFollowFlag="${noFollowFlag!'0'}" currentPage="${(pageNum!1)?number}"  totalRecord="${totalRecord!'0'}" pageSize="${pageSize!'20'}" settingId="${settingId!''}" pageAjax="0" jumpFlag="0" ajaxFunctionName="temp${settingId!}" ajaxParam=""/]
                     </div>
+                [/#if]
+                [@web_javascript collect="true" pm_script="${settingId!}"]
+                function temp${settingId!}(settingId,pageNum, ajaxParam){
+                    if (pageNum == undefined) {
+                        pageNum = '1';
+                    }
+                    var ajaxUrl = '/phoenix/admin/component/dynamic/node/${settingId!"1"}/${nodeId!"2"}/${appId!"3"}';
+                    var ajaxOption = {
+                        url: ajaxUrl,
+                        type: 'post',
+                        cache: false,
+                        data: {
+                            appIsDev: '${appIsDev!"0"}',
+                            pageNum: pageNum
+                        },
+                        dataType: 'html'
+                    }
+                    $.ajax(ajaxOption).done(function (response, textStatus, jqXHR) {
+                        $('#siteblocks-setting-wrap-${settingId!} .articalWrap').html(response);
+                    }).always(function (response, textStatus, jqXHR) {
+                    });
+                }
+                [/@web_javascript]
+                [#else]
+                [@web_backend]
+                    [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
+                [/@web_backend]
+                [/#if]
+                [/@table_select]
                 </div>
             </div>
-            <div class="ArticlePicList_img">
-                
-                    <img class="headlines-content-img ArticlePicList_ItemImg" src="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.photoAlt!?html}">
-                 
-            </div> 
         </div>
-    [/#list]
-</div>
-    [#if paginationFlag?? && paginationFlag == '1']
-        <div class="pagination" >
-            [@pagination pageClass="paging" noFollowFlag="${noFollowFlag!'0'}" currentPage="${(pageNum!1)?number}"  totalRecord="${totalRecord!'0'}" pageSize="${pageSize!'20'}" settingId="${settingId!''}" pageAjax="0" jumpFlag="0" ajaxFunctionName="temp${settingId!}" ajaxParam=""/] 
-        </div>
-    [/#if]
-    [@web_javascript collect="true" pm_script="${settingId!}"]
-             function temp${settingId!}(settingId,pageNum, ajaxParam){
-                    if (pageNum == undefined) {
-                            pageNum = '1';
-                        }
-                        var ajaxUrl = '/phoenix/admin/component/dynamic/node/${settingId!"1"}/${nodeId!"2"}/${appId!"3"}';
-                        var ajaxOption = {
-                            url: ajaxUrl,
-                            type: 'post',
-                            cache: false,
-                            data: {
-                                appIsDev: '${appIsDev!"0"}',
-                                pageNum: pageNum
-                            },
-                            dataType: 'html'
-                        }
-                        $.ajax(ajaxOption).done(function (response, textStatus, jqXHR) {
-                            $('#siteblocks-setting-wrap-${settingId!}  .articalWrap').html(response);
-                        }).always(function (response, textStatus, jqXHR) {
-                    });
-                }                 
-    [/@web_javascript]
-[#else]
-    [@web_backend]
-        [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
-    [/@web_backend]
-    [/#if]
- [/@table_select]</div>
+    </div>
 </div>
 <!-- <div>[@phoenix_layout_node nodeId='-1' appId='SYUfpAKKjLQZ' ajaxFlag='0' ajaxOptions='' appIsDev='${componentBlock.appIsDev!}' settingId='${componentBlock.settingId!}' /]</div>  -->
-</div>
