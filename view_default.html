@@ -6,7 +6,7 @@
 [/#if]
 
 [@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon14814 .ArtItem:hover .ArtInnerH5 { color: ${(color0?replace("-1", ""))!}; }
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon14814 .ArtItem:hover .ArtInnerH5 a{ color: ${(color0?replace("-1", ""))!}; }
 #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon14814 .ArtItem:hover .ArtTime { color: ${(color0?replace("-1", ""))!}; }
 #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon14814 .paging li { border-color: ${(color0?replace("-1", ""))!}; }
 #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon14814 .paging li.active { background-color: ${(color0?replace("-1", ""))!}; }
@@ -106,7 +106,7 @@ function getUserCoupon_${settingId!}(pageNum, ajaxParam){
 
                 [#else]
                 [@web_backend]
-                    [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入"内容"》"文章管理"》"添加文章"，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
+                    [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
                 [/@web_backend]
                 [/#if]
                 [/@table_select]</div>
