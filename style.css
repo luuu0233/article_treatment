@@ -265,6 +265,7 @@
 .blockCon25244 .Box_img .Article_Container .Bag .ArticlePicList_ItemContentInnerBox {
     margin-bottom: 50px;
     position: relative;
+    min-height: 4lh;
 }
 
 .blockCon25244 .Box_img .Article_Container .Bag .ArticlePicList_ItemContentInnerBox>a {
