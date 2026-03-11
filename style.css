@@ -220,7 +220,7 @@
   
   
   .blockCon9594 .ArticlePicList_Item:nth-child(n+5) {
-    width: 580px;
+    width: calc(50% - 10px);
     height: 116px;
     margin-top: 35px;
     position: relative;
@@ -228,7 +228,7 @@
   }
   
   .blockCon9594 .ArticlePicList_Item:nth-child(2n+5) {
-    margin-right: 40px;
+    margin-right: 20px;
   }
   
   .blockCon9594 .backstage-blocksEditor-wrap .backstage-blocksEditor-wrap-text .backstage-widgetsettings-tools-zindex {
