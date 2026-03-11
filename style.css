@@ -260,7 +260,16 @@
     margin-bottom: 5px;
 }
 
-.blockCon25244 .Box_img .Article_Container .Bag .ArticlePicList_ItemContentInnerBox .articleList-summary {
+/* .blockCon25244 .Box_img .Article_Container .Bag .ArticlePicList_ItemContentInnerBox .articleList-summary {
+    font-size: 17px;
+    color: #333;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+} */
+.blockCon25244 .ArticlePicList_ItemContentInnerBox .articleList-summary {
     font-size: 17px;
     color: #333;
     text-overflow: ellipsis;
