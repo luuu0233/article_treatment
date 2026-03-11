@@ -16,6 +16,7 @@
 
 .blockCon10584 .Article_Container {
     width: 100%;
+    position: relative;
 }
 
 .blockCon10584 .wrapper {
@@ -25,13 +26,13 @@
 
 .blockCon10584 .tile {
     padding: 10px 10px 10px 0;
-    width: calc(45% - 20px);
+    width: calc(45% - 10px);
     position: relative;
     min-height: 450px;
     display: flex;
     justify-content: center;
     align-items: center;
-
+    flex-shrink: 0;
 }
 .blockCon10584 .icon a{
     display: -webkit-box;
@@ -84,6 +85,7 @@
 .blockCon10584 .tile:last-child {
     padding: 0;
     width: 55%;
+    flex: 0 0 55%;
 }
 
 .blockCon10584 .article-wra {
@@ -199,23 +201,39 @@
     transform: scale(1.1);
 }
 
+/* prev/next 脱离文档流，不参与 tile 宽度计算 */
 .blockCon10584 .prev,
-.blockCon10584 .next {
-    position: absolute;
+.blockCon10584 .next,
+.blockCon10584 .prev.slick-arrow,
+.blockCon10584 .next.slick-arrow {
+    position: absolute !important;
     top: 50%;
     transform: translateY(-50%);
-    left: -5px;
     z-index: 2;
     background: #aa6ecf;
     border-radius: 50%;
     width: 30px;
     height: 30px;
-    display: flex ;
+    display: flex !important;
     justify-content: center;
     align-items: center;
     opacity: 0.4;
     transition: 0.3s;
     cursor: pointer;
+}
+
+.blockCon10584 .prev,
+.blockCon10584 .prev.slick-arrow,
+.blockCon10584 .slick-prev {
+    left: -15px !important;
+    right: auto !important;
+}
+
+.blockCon10584 .next,
+.blockCon10584 .next.slick-arrow,
+.blockCon10584 .slick-next {
+    right: -15px !important;
+    left: auto !important;
 }
 
 .blockCon10584 .prev:hover,
@@ -240,11 +258,6 @@
     margin-right: 6px;
     margin-left: unset;
     margin-top: 2px;
-}
-
-.blockCon10584 .next {
-    right: -5px;
-    left: unset;
 }
 
 #blockCon10584 .slide-wra {
