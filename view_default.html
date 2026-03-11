@@ -70,13 +70,13 @@
                                 <div class="ArticlePicList_ItemContentInner">
                                     <div class="ArticlePicList_ItemContentInnerBox">
                                         <div class="FlexTie">
-                                            <div class="article-column-categorys-title" title="${article.cateName!?html}">${article.cateName!?html}</div>
-                                            <div class="date">
+                                            <div class="article-column-categorys-title uparticle-column-categorys-title" title="${article.cateName!?html}">${article.cateName!?html}</div>
+                                            <div class="date update">
                                                 [#if !(publishTimeFlag?? && publishTimeFlag=='0' )] ${article.publishTime?string('yyyy-MM-dd')} [/#if]
                                             </div>
                                         </div>
-                                        <h3 class="ArticlePicList_ItemContentInnerH5">${article.articleTitle!?html}</h3>
-                                        <p class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}</p>
+                                        <h3 class="ArticlePicList_ItemContentInnerH5 uptitle">${article.articleTitle!?html}</h3>
+                                        <p class="articleList-summary ArticlePicList_ItemContentInnerP upsummary">${article.articleSummary!''}</p>
                                         [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
                                         <a class="ArticlePicList_ItemContentInnerA" href="${url}"><span></span></a>
                                         [/@phoenix_url]

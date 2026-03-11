@@ -273,13 +273,28 @@
     justify-content: space-between;
 }
 
-.blockCon24234 .Box .Top .ArticlePicList_Item:nth-child(1) .FlexTie .article-column-categorys-title,
+/* .blockCon24234 .Box .Top .ArticlePicList_Item:nth-child(1) .FlexTie .article-column-categorys-title,
 .blockCon24234 .Box .Top .ArticlePicList_Item:nth-child(1) .FlexTie .date {
+    font-size: 16px;
+    color: #FFFFFF;
+} */
+.blockCon24234 .uparticle-column-categorys-title,
+.blockCon24234 .update {
     font-size: 16px;
     color: #FFFFFF;
 }
 
-.blockCon24234 .Box .Top .ArticlePicList_Item:nth-child(1) .ArticlePicList_ItemContentInnerH5 {
+/* #siteblocks-setting-wrap-${componentBlock.settingId!} #blockCon24234 .Box .Top .ArticlePicList_Item:nth-child(1) .ArticlePicList_ItemContentInnerH5 {
+    font-size: 22px;
+    color: #FFFFFF;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    margin: 115px 0 20px;
+    line-height: 28px;
+} */
+.blockCon24234 .Top .uptitle {
     font-size: 22px;
     color: #FFFFFF;
     display: -webkit-box;
@@ -290,7 +305,16 @@
     line-height: 28px;
 }
 
-.blockCon24234 .Box .Top .ArticlePicList_Item:nth-child(1) .ArticlePicList_ItemContentInnerP {
+/* .blockCon24234 .Box .Top .ArticlePicList_Item:nth-child(1) .ArticlePicList_ItemContentInnerP {
+    font-size: 16px;
+    color: #FFFFFF;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+    line-height: 28px;
+} */
+.blockCon24234 .Top .upsummary {
     font-size: 16px;
     color: #FFFFFF;
     display: -webkit-box;
@@ -345,7 +369,15 @@
     padding: 20px 20px 15px;
 }
 
-.blockCon24234 .Box .Bottom .ArticlePicList_Item .ArticlePicList_ItemContentInnerH5 {
+/* .blockCon24234 .Box .Bottom .ArticlePicList_Item .ArticlePicList_ItemContentInnerH5 {
+    font-size: 18px;
+    color: #333333;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 5px;
+} */
+.blockCon24234 .ArticlePicList_ItemContentInnerH5 {
     font-size: 18px;
     color: #333333;
     white-space: nowrap;
@@ -354,7 +386,15 @@
     margin-bottom: 5px;
 }
 
-.blockCon24234 .Box .Bottom .ArticlePicList_Item .articleList-summary {
+/* .blockCon24234 .Box .Bottom .ArticlePicList_Item .articleList-summary {
+    font-size: 16px;
+    color: #4A4A4A;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 20px;
+} */
+.blockCon24234 .articleList-summary {
     font-size: 16px;
     color: #4A4A4A;
     white-space: nowrap;
@@ -369,7 +409,11 @@
     justify-content: space-between;
 }
 
-.blockCon24234 .Box .Bottom .ArticlePicList_Item .date {
+/* .blockCon24234 .Box .Bottom .ArticlePicList_Item .date {
+    font-size: 16px;
+    color: #4A4A4A;
+} */
+.blockCon24234 .date {
     font-size: 16px;
     color: #4A4A4A;
 }
