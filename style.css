@@ -182,6 +182,14 @@
     cursor: default;
 }
 
+.blockCon25244 .backstage-blocksEditor-wrap[data-blocksEditor-type="phoenix_blocks_button"] .blocks-button[href=""],
+.blockCon25244 .backstage-blocksEditor-wrap[data-blocksEditor-type="phoenix_blocks_button"] .blocks-button[href="#"],
+.blockCon25244 .backstage-blocksEditor-wrap[data-blocksEditor-type="phoenix_blocks_button"] .blocks-button[href="javascript:void(0)"],
+.blockCon25244 .backstage-blocksEditor-wrap[data-blocksEditor-type="phoenix_blocks_button"] .blocks-button[href="javascript:void(0);"],
+.blockCon25244 .backstage-blocksEditor-wrap[data-blocksEditor-type="phoenix_blocks_button"] .blocks-button[href="javascript:;"] {
+    cursor: default;
+}
+
 .blockCon25244 .Box_text {
     display: flex;
     padding: 0 15px;
