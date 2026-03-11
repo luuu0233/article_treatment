@@ -22,8 +22,8 @@
 [/#if]
 
 [@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .ArticlePicList_ItemContentInnerH5 a{color:${(color0?replace("-1", ""))!}}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .ArticlePicList_ItemContentInnerH5 a:hover{ color:${(color1?replace("-1", ""))!}; }
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .ArticlePicList_ItemContentInnerH5 a *{color:${(color0?replace("-1", ""))!}}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .ArticlePicList_ItemContentInnerH5 a:hover *{ color:${(color1?replace("-1", ""))!}; }
 #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .paging>li>a:hover{color:${(color2?replace("-1", ""))!};}
 #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .paging>li>a:hover{border-color:${(color2?replace("-1", ""))!};}
 #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon4164 .paging>li>span{color:${(color2?replace("-1", ""))!};}
@@ -62,7 +62,7 @@
                                         <div class="ArticlePicList_ItemContentInnerH5">
                                             [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
                                                 <a href="${url}" title="${article.articleTitle!?html}" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}" [/@web_backend]>
-                                                    <span>${article.articleTitle!?html}</span><span class="boder-span"></span><span><i class="fa fa-long-arrow-right"></i></span>
+                                                    <span [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}" [/@web_backend]>${article.articleTitle!?html}</span><span class="boder-span"></span><span><i class="fa fa-long-arrow-right" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}" [/@web_backend]></i></span>
                                                 </a>
                                             [/@phoenix_url]
                                         </div>
