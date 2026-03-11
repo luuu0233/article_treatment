@@ -379,6 +379,10 @@
     width: 100%;
     justify-content: center;
     margin-top: 20px;
+}
+
+.blockCon24234 .Box .Down,
+.blockCon24234 .Box .Up {
     cursor: pointer;
 }
 
