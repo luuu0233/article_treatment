@@ -333,6 +333,9 @@
 .blockCon20044 .paging a {
     color: #000;
 }
+#blockCon20044 .paging li a {
+    font-size: 16px !important;
+}
 
 .blockCon20044 .ArticlePicList_Item:hover .box_bag_face {
     color: white;
