@@ -1,68 +1,65 @@
-.twoart_fanti {
-    width: 1200px;
+.blockCon2391 {
+    width: 100%;
     margin: 0 auto;
+    word-break: break-word;
 }
 
-.twoart_fanti .ArticlePicList_Item {
+.blockCon2391 .ArticlePicList_Item {
     position: relative;
-    width: 580px;
+    width: calc(100% / 2 - 20px);
     height: 453px;
     float: left;
     padding: 0 10px;
     margin-bottom: 30px;
 }
 
-.twoart_fanti .top_title {
+.blockCon2391 .top_title {
     text-align: center;
     margin-bottom: 30px;
     font-size: 30px;
     font-weight: 700;
 }
 
-.twoart_fanti .art_list .backstage-blocksEditor-wrap {
+.blockCon2391 .art_list .backstage-blocksEditor-wrap {
     min-height: 453px;
     display: inline-block;
     width: 100%;
-    /* display: flex;
-    flex-wrap: wrap'' */
 }
 
-.twoart_fanti .art_picbox {
-    width: 580px;
+.blockCon2391 .art_picbox {
+    width: 100%;
     height: 453px;
     border: 1px solid #ccc;
     box-sizing: border-box;
     position: relative;
 }
 
-.twoart_fanti .art_infomsg {
+.blockCon2391 .art_infomsg {
     bottom: -1px;
     position: absolute;
     background: #222526;
-    /* width: 519px; */
     height: 88px;
-    /* padding: 15px 0px; */
     display: flex;
     align-items: center;
     transition: all 1s;
     width: 100%;
 }
 
-.twoart_fanti .ArticlePicList_ItemContentInner {
+.blockCon2391 .ArticlePicList_ItemContentInner {
     padding: 15px 30px;
 }
 
-.twoart_fanti .article_title a {
+.blockCon2391 .article_title a {
     color: #fff;
 }
 
-.twoart_fanti .artwaterfall-date-box {
+.blockCon2391 .artwaterfall-date-box {
     color: #fff;
     margin-top: 20px;
     font-size: 12px;
 }
 
-.twoart_fanti .ArticlePicList_Item:hover .article_title {
+.blockCon2391 .ArticlePicList_Item:hover .article_title {
     width: 100%;
     padding: 20px 30px;
     border-top: 1px solid #fff;
@@ -70,19 +67,18 @@
     transition: all 1s;
 }
 
-.twoart_fanti .ArticlePicList_Item:hover .art_infomsg {
+.blockCon2391 .ArticlePicList_Item:hover .art_infomsg {
     height: calc(100% + 1px);
-    /* padding: 0 30px; */
     background: rgba(34, 37, 38, 0.7);
     transition: all 1s;
 }
 
-.twoart_fanti .pagination {
+.blockCon2391 .pagination {
     margin-left: 50%;
     transform: translate(-50%, 0);
 }
 
-.twoart_fanti .pagination li {
+.blockCon2391 .pagination li {
     width: 40px;
     height: 40px;
     border: 1px solid #c54538;
@@ -93,20 +89,20 @@
     margin: 0px 5px;
 }
 
-.twoart_fanti .pagination li span {
+.blockCon2391 .pagination li span {
     display: block;
     width: 100%;
     height: 100%;
 }
 
-.twoart_fanti .pagination li a {
+.blockCon2391 .pagination li a {
     color: #c54538;
     display: grid;
     width: 100%;
     height: 100%;
 }
 
-.twoart_fanti .pagination li.active {
+.blockCon2391 .pagination li.active {
     width: 40px;
     height: 40px;
     background: #c54538;
@@ -116,17 +112,17 @@
     display: inline-block;
 }
 
-.twoart_fanti .pagination li.active a {
+.blockCon2391 .pagination li.active a {
     color: #fff;
 }
 
-.twoart_fanti .pagination li>a#nextPage {
+.blockCon2391 .pagination li>a#nextPage {
     margin-left: 0;
     background-position: right center;
 }
 
-.twoart_fanti .art_list .pagination li>a#previousPage,
-.pagination li>a#nextPage {
+.blockCon2391 .art_list .pagination li>a#previousPage,
+.blockCon2391 .pagination li>a#nextPage {
     width: 100% !important;
     padding-left: 0;
     padding-right: 0;
@@ -135,67 +131,71 @@
     background: none !important;
 }
 
+@media (max-width: 1200px) {
+    .location_blockCon2391_pack:not(.container) {
+        width: 100%;
+        margin: auto;
+    }
+
+    .location_blockCon2391_pack.container {
+        max-width: 100%;
+    }
+
+    .location_blockCon2391_pack.container .blockCon2391 {
+        width: calc(100% - 20px);
+        margin: 0 10px;
+        padding: 0;
+    }
+}
+
 @media(max-width:1179px) and (min-width:990px) {
-    .twoart_fanti .ArticlePicList_Item {
-        /* width: 460px; */
+    .blockCon2391 .ArticlePicList_Item {
         height: 360px;
         width: calc(100% / 2 - 20px);
     }
 
-    .twoart_fanti .art_picbox {
-        /* width: 460px; */
+    .blockCon2391 .art_picbox {
         height: 360px;
         width: 100%;
     }
 
-    /* .twoart_fanti .art_infomsg{
-		width: 414px;
-	} */
-    .twoart_fanti {
+    .blockCon2391 {
         width: 100%;
     }
 
-    .twoart_fanti .top_title {
+    .blockCon2391 .top_title {
         margin-bottom: 40px;
     }
 
-    .twoart_fanti .art_list .backstage-blocksEditor-wrap {
+    .blockCon2391 .art_list .backstage-blocksEditor-wrap {
         display: flex;
         flex-wrap: wrap;
     }
 }
 
-/* @media(max-width:989px) and (min-width:767px){ */
 @media screen and (max-width:768px) {
-    .twoart_fanti .ArticlePicList_Item {
-        /* width: 345px; */
+    .blockCon2391 .ArticlePicList_Item {
         height: 280px;
         width: calc(100% / 2 - 20px);
     }
 
-    .twoart_fanti .art_picbox {
-        /* width: 345px; */
+    .blockCon2391 .art_picbox {
         height: 280px;
         width: 100%;
     }
 
-
-    /* .twoart_fanti .art_infomsg{
-		width: 293px !important;
-	} */
-    .twoart_fanti {
+    .blockCon2391 {
         width: 100%;
     }
 
-    .twoart_fanti .top_title {
+    .blockCon2391 .top_title {
         font-size: 18px;
         margin-bottom: 40px;
     }
 }
 
-/* @media(max-width:766px){ */
 @media screen and (max-width:510px) {
-    .twoart_fanti .ArticlePicList_Item {
+    .blockCon2391 .ArticlePicList_Item {
         width: 95% !important;
         height: auto !important;
         position: relative;
@@ -203,59 +203,53 @@
         margin-top: 30px;
     }
 
-    .twoart_fanti .art_picbox {
+    .blockCon2391 .art_picbox {
         width: 95%;
         height: auto;
         position: relative;
         margin: 0 auto;
     }
 
-    .twoart_fanti .art_infomsg {
+    .blockCon2391 .art_infomsg {
         right: 0;
         left: 0;
         width: auto !important;
     }
 
-    .twoart_fanti {
+    .blockCon2391 {
         width: 100%;
     }
 
-    .twoart_fanti .top_title {
+    .blockCon2391 .top_title {
         font-size: 18px;
         margin-bottom: 10px;
     }
-
 }
 
 @media screen and (max-width:900px) {
-
-    /* .twoart_fanti .art_infomsg{
-        width: 350px;
-    } */
-    .twoart_fanti .ArticlePicList_Item {
+    .blockCon2391 .ArticlePicList_Item {
         height: 280px;
         width: calc(100% / 2 - 20px);
     }
 
-    .twoart_fanti .art_picbox {
-        /* width: 345px; */
+    .blockCon2391 .art_picbox {
         height: 280px;
         width: 100%;
     }
 
-    .twoart_fanti {
+    .blockCon2391 {
         width: calc(100% - 20px);
         padding: 0 10px;
     }
 
-    .twoart_fanti .top_title {
+    .blockCon2391 .top_title {
         font-size: 18px;
         margin-bottom: 40px;
     }
 }
 
 @media screen and (max-width:510px) {
-    .twoart_fanti .top_title {
+    .blockCon2391 .top_title {
         font-size: 18px;
         margin-bottom: 10px;
     }
