@@ -1,67 +1,83 @@
 [#assign color0 = '#16709B']
 [#assign color1 = '#16709B']
 [#if componentBlock.blockStyleClass??]
-    [#if componentBlock.blockStyleClass.colorVal0?? ]
+    [#if componentBlock.blockStyleClass.colorVal0??]
         [#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
     [/#if]
-  [#if componentBlock.blockStyleClass.colorVal1?? ]
+    [#if componentBlock.blockStyleClass.colorVal1??]
         [#assign color1 = componentBlock.blockStyleClass.colorVal1 /]
     [/#if]
 [/#if]
 
-
 [@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-#siteblocks-setting-wrap-${componentBlock.settingId!} .righticon a{ color:${color0!};}
-#siteblocks-setting-wrap-${componentBlock.settingId!} .twitem:hover .banner-description{ background: linear-gradient(to right,${color0!},${color1!});}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon5264 .righticon a { color: ${(color0?replace("-1", ""))!}; }
+#siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon5264 .twitem:hover .banner-description { background: linear-gradient(to right, ${(color0?replace("-1", ""))!}, ${(color1?replace("-1", ""))!}); }
 [/@web_style]
+
 [@web_language lanCodes='3|45|42|32|29']
     <style>
-        div.zyw_article_container .banner-description {
+        .blockCon5264 .banner-description {
             text-align: right;
             direction: rtl;
-        }    
+        }
     </style>
 [/@web_language]
+
 [@web_backend]<i data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"></i> [/@web_backend]
 [@web_backend]<i data-blocksetting-color="{'background-color':'colorVal-1-${color1!}'}"></i> [/@web_backend]
-<div class="Article_Container zyw_article_container">
-    <div class="backstage-blocksEditor-wrap tw" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=b2a899bd-4847-40be-b4e9-6efd253df810>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]    [#if table_data??]        [#list table_data as article ]            
-        <div class="ArticlePicList_Item twitem">
-               <div class="righticon">
-                   [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                      <a href="${url}"  [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]  title="${article.articleTitle!?html}">→</a></div>
-                    [/@phoenix_url]     
-            <div class="ArticlePicList_ItemContent">
-                <div class="ArticlePicList_ItemContentInner">
-                           <div>
-                  <div class="imgcontainer">
-                    <img class="headlines-content-img ArticlePicList_ItemImg" src="[@pic_url src='${article.photoUrlNormal!}' width='460' height='460'][/@pic_url]" alt="${article.photoAlt!?html}">
-                    </div>
-            </div>
-                    <div class="ArticlePicList_ItemContentInnerBox banner-description">
-                        <h3 class="ArticlePicList_ItemContentInnerH5 title_container">
-                            [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]                                    
-                            <a href="${url}"  title="${article.articleTitle!?html}" class="twitem-name">
-                                ${article.articleTitle!?html}
-                            </a>
-                            [/@phoenix_url]                            
-                        </h3>
-                        <p class="articleList-summary ArticlePicList_ItemContentInnerP twitem-docs">
-                            ${article.articleSummary!''}
-                        </p>
-                        [#if publishTimeFlag=='1']
-                        <div class="ArticlePicList_ItemContentInnerTrans twitem-docs">
-                          <time> ${article.publishTime?string('yyyy')}-${article.publishTime?string('MM')}-${article.publishTime?string('dd')} </time>
+
+<div class="location_blockCon5264_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
+    <div id="location_${settingId!}">
+        <div class="Article_Container zyw_article_container blockCon5264" id="blockCon5264">
+            <div class="backstage-blocksEditor-wrap tw" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=b2a899bd-4847-40be-b4e9-6efd253df810>
+                [@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
+                [#if table_data??]
+                    [#list table_data as article]
+                    <div class="ArticlePicList_Item twitem">
+                        <div class="righticon">
+                            [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
+                            <a href="${url}" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend] title="${article.articleTitle!?html}">→</a>
+                            [/@phoenix_url]
                         </div>
-                        [/#if]
+                        <div class="ArticlePicList_ItemContent">
+                            <div class="ArticlePicList_ItemContentInner">
+                                <div>
+                                    <div class="imgcontainer">
+                                        <img class="headlines-content-img ArticlePicList_ItemImg" src="[@pic_url src='${article.photoUrlNormal!}' width='460' height='460'][/@pic_url]" alt="${article.photoAlt!?html}">
+                                    </div>
+                                </div>
+                                <div class="ArticlePicList_ItemContentInnerBox banner-description">
+                                    <h3 class="ArticlePicList_ItemContentInnerH5 title_container">
+                                        [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
+                                        <a href="${url}" title="${article.articleTitle!?html}" class="twitem-name">
+                                            ${article.articleTitle!?html}
+                                        </a>
+                                        [/@phoenix_url]
+                                    </h3>
+                                    <p class="articleList-summary ArticlePicList_ItemContentInnerP twitem-docs">
+                                        ${article.articleSummary!''}
+                                    </p>
+                                    [#if publishTimeFlag=='1']
+                                    <div class="ArticlePicList_ItemContentInnerTrans twitem-docs">
+                                        <time> ${article.publishTime?string('yyyy')}-${article.publishTime?string('MM')}-${article.publishTime?string('dd')} </time>
+                                    </div>
+                                    [/#if]
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                </div>
-            </div>
-     
-        </div>
-        [/#list]    [#else]        [@web_backend]            [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="
+                    [/#list]
+                [#else]
+                    [@web_backend]
+                    [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="
         <p>
             请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。
         </p>
-        "/]        [/@web_backend]    [/#if] [/@table_select]</div>
+        "/]
+                    [/@web_backend]
+                [/#if]
+                [/@table_select]
+            </div>
+        </div>
+    </div>
 </div>
