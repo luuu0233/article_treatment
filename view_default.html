@@ -39,6 +39,13 @@
         direction: rtl;
         text-align: right;
     }
+    /* RTL 站点：分类标签从左侧改为右侧 */
+    .blockCon25164 .newsLabel {
+        left: auto;
+        margin-left: 0;
+        right: 20px;
+        margin-right: 20px;
+    }
     .blockCon25164 .butn {
         direction: rtl;
         text-align: right;
@@ -47,21 +54,25 @@
 [/@web_language]
 
 <style>
+    /* 仅在需要轮播（>4篇）时，等待 slick 初始化后再显示，避免闪动 */
     #blockCon25164 .ALL {
         display: flex;
+        opacity: 1;
+    }
+    #blockCon25164 .ALL.alls {
         opacity: 0;
     }
-    #blockCon25164 .ALL.slick-initialized {
+    #blockCon25164 .ALL.alls.slick-initialized {
         display: block;
         opacity: 1;
         transition: all 0.5s;
     }
-    #blockCon25164 .ALL ~ .arrowsjantou .leftClick,
-    #blockCon25164 .ALL ~ .arrowsjantou .rightClick {
+    #blockCon25164 .ALL.alls ~ .arrowsjantou .leftClick,
+    #blockCon25164 .ALL.alls ~ .arrowsjantou .rightClick {
         opacity: 0;
     }
-    #blockCon25164 .ALL.slick-initialized ~ .arrowsjantou .leftClick,
-    #blockCon25164 .ALL.slick-initialized ~ .arrowsjantou .rightClick {
+    #blockCon25164 .ALL.alls.slick-initialized ~ .arrowsjantou .leftClick,
+    #blockCon25164 .ALL.alls.slick-initialized ~ .arrowsjantou .rightClick {
         opacity: 1;
         transition: all 0.5s;
     }
@@ -93,7 +104,7 @@
                         </div>
                         <div class="ArticlePicList_ItemContentInnerBox">
                             [#if article.cateName??]
-                            <div class="artcl">${article.cateName!''} </div> [/#if] <h3 class="ArticlePicList_ItemContentInnerH5"> [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] <a href="${url}" title="${article.articleTitle!?html}" [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}" [/@web_backend]>${article.articleTitle!?html} </a>
+                            <div class="artcl">${article.cateName!''} </div> [/#if] <h3 class="ArticlePicList_ItemContentInnerH5"> [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ] <a href="${url}" title="${article.articleTitle!?html}" >${article.articleTitle!?html} </a>
                                 [/@phoenix_url]
                                 </h3>
                                 <p class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}</p>
@@ -120,10 +131,10 @@
                 [/#list]
                 </div>
                 <div class="arrowsjantou">
-                    <div class="leftClick" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}" [/@web_backend]>
+                    <div class="leftClick">
                         <svg t="1673234051029" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="1339" width="48" height="48"><path d="M384 512l192 192 29.866667-29.866667-162.133334-162.133333 162.133334-162.133333-29.866667-29.866667L384 512z" fill="#2c2c2c" p-id="1340"></path></svg>
                     </div>
-                    <div class="rightClick" [@web_backend]data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}" [/@web_backend]>
+                    <div class="rightClick">
                         <svg t="1673234075391" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="1734" width="48" height="48"><path d="M644.266667 494.933333l-192 192-29.866667-29.866666 162.133333-162.133334-162.133333-162.133333 29.866667-29.866667 192 192z" fill="#2c2c2c" p-id="1735"></path></svg>
                     </div>
                 </div>
