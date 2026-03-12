@@ -30,6 +30,8 @@
 </style>
 [/@web_language]
 
+[@web_backend]<i data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"></i> [/@web_backend]
+
 <div class="location_blockCon14654_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
     <div id="location_${settingId!}" class="margin_unset" data-settingid="${settingId!}">
         <div class="qin13784 blockCon14654" id="blockCon14654">
@@ -77,11 +79,7 @@
                             </div>
                         </div>
                         [/#list]
-                        [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
-                        $(function(){
-                        window._block_namespaces_['blockCon14654'].init({'settingId':'${settingId!}','nodeId':'${nodeId!}'});
-                        });
-                        [/@web_javascript]
+                        
 
 
                         [#else]
@@ -90,7 +88,14 @@
                         [/@web_backend]
                         [/#if]
                         [/@table_select]
-                    </div></div>
+                    </div>
+                    [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+                        $(function(){
+                        window._block_namespaces_['blockCon14654'].init({'settingId':'${settingId!}','nodeId':'${nodeId!}'});
+                        });
+                        [/@web_javascript]
+                    
+                    </div>
                 </div>
                 <div class="owl-nav">
                     <div class="owl-prev"> <i class="font-icon block-icon block-iconzuo"></i>
