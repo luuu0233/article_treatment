@@ -129,9 +129,11 @@
                                         [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
                                         <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html}</a>
                                         [/@phoenix_url]
+                                        [#if !publishTimeFlag?? || publishTimeFlag == '1']
                                         <div class="artwaterfall-date-box">
                                             ${article.publishTime?string('MM')}-${article.publishTime?string('dd')}
                                         </div>
+                                        [/#if]
                                     </h5>
                                     <div class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!?html}</div>
                                 </div>

@@ -109,7 +109,7 @@ div.blockCon2401 .ArticlePicList_ItemContentInnerH5 {
 div.blockCon2401 .ArticlePicList_ItemContentInnerH5 a {
     color: #666;
     white-space: nowrap;
-    width: 90%;
+    width: 80%;
     overflow: hidden;
     text-overflow: ellipsis;
     display: block;
@@ -190,7 +190,15 @@ div.blockCon2401 .item_other:hover .fa-long-arrow-right {
 }
 
 .blockCon2401 .pagination {
-    margin: 20px auto 0;
+    margin: 20px 0 0;
+    clear: both;
+}
+
+@media (min-width: 1180px) {
+    .blockCon2401 .pagination {
+        width: 43%;
+        float: left;
+    }
 }
 
 div.blockCon2401 .pagination ul {
