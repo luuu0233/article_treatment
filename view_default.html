@@ -1,45 +1,45 @@
 [#assign color0 = '#04a07b']
 [#if componentBlock.blockStyleClass??]
-[#if componentBlock.blockStyleClass.colorVal0?? ]
-[#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [#if componentBlock.blockStyleClass.colorVal0??]
+        [#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [/#if]
 [/#if]
-[/#if]
-[@web_frontend]
-<style>
+
+[@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
     @media screen and (min-width:100px) {
-        #siteblocks-setting-wrap-${componentBlock.settingId!} .qin13784 .owl-prev:hover{ background:${color0!}}
-        #siteblocks-setting-wrap-${componentBlock.settingId!} .qin13784 .owl-next:hover{ background:${color0!}}
-        #siteblocks-setting-wrap-${componentBlock.settingId!} .qin13784 .ArticlePicList_Item:hover .Article_Time{ color:${color0!}}
+        #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon14654 .owl-prev:hover { background: ${(color0?replace("-1", ""))!}; }
+        #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon14654 .owl-next:hover { background: ${(color0?replace("-1", ""))!}; }
+        #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon14654 .ArticlePicList_Item:hover .Article_Time { color: ${(color0?replace("-1", ""))!}; }
     }
-     @media screen and (max-width:100px) {
-        #siteblocks-setting-wrap-${componentBlock.settingId!} .qin13784 .Article_Item_title{ color:${color0!}}
-        #siteblocks-setting-wrap-${componentBlock.settingId!} .qin13784 .title{ color:${color0!}}
-     }
-</style>
-[/@web_frontend]
+    @media screen and (max-width:100px) {
+        #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon14654 .Article_Item_title { color: ${(color0?replace("-1", ""))!}; }
+        #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon14654 .title { color: ${(color0?replace("-1", ""))!}; }
+    }
+[/@web_style]
 
 [@web_language lanCodes='3|45|42|32|29']
 <style>
-    .qin13784 .ArticlePicList_ItemContentInnerBox{
+    .blockCon14654 .ArticlePicList_ItemContentInnerBox {
         direction: rtl;
         text-align: right;
     }
-    div .qin13784 .Article_Time{
+    div .blockCon14654 .Article_Time {
         left: unset;
         right: 28px;
     }
 </style>
 [/@web_language]
-<div class="${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
-	<div id="location_${settingId!}" class="margin_unset">
-		<div class="qin13784"> 
-        <div class="container_header">
-            <div class="backstage-blocksEditor-wrap title" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=60b5d15d-35f2-4f47-ae5f-e0ead8b643e8><p>新闻</p>
-                <p class="subtitle">NEWS</p></div>
-        </div>
-        <div class="Article_Container">
-            <div class="Article_Container_inner">
-                <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=40858401-2793-42ed-a8e5-e457bd2259b6><div class="art" id="art">
+
+<div class="location_blockCon14654_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
+    <div id="location_${settingId!}" class="margin_unset" data-settingid="${settingId!}">
+        <div class="qin13784 blockCon14654" id="blockCon14654">
+            <div class="container_header">
+                <div class="backstage-blocksEditor-wrap title" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=60b5d15d-35f2-4f47-ae5f-e0ead8b643e8><p>新闻</p>
+                    <p class="subtitle">NEWS</p></div>
+            </div>
+            <div class="Article_Container">
+                <div class="Article_Container_inner">
+                    <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-isPage="1" data-auto_uuid=40858401-2793-42ed-a8e5-e457bd2259b6><div class="art" id="art">
                         [@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" selectArticleIds="${article_ids!''}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]
                         [#if table_data??]
                         [#list table_data as article ]
@@ -61,17 +61,17 @@
                                             <span class="Article_Time_Day">${article.publishTime?string('dd')}</span>
                                         </div>
                                         [/#if]
-                                       
-                                            <div class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''} 
+
+                                            <div class="articleList-summary ArticlePicList_ItemContentInnerP">${article.articleSummary!''}
                                                 [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
                                                     <a href="${url}" title="${article.articleTitle!?html}"  class="articleA">${article.articleTitle!?html}</a>
                                                 [/@phoenix_url]
-                                            </div> 
-                                        
+                                            </div>
+
                                         [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
                                         [/@phoenix_url]
                                         <div class="ArticlePicList_ItemContentInnerTrans"></div>
-                                        
+
                                     </div>
                                 </div>
                             </div>
@@ -79,7 +79,7 @@
                         [/#list]
                         [@web_javascript collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
                         $(function(){
-                        window._block_namespaces_['qin13784'].init({'settingId':'${settingId!}','nodeId':'${nodeId!}'});
+                        window._block_namespaces_['blockCon14654'].init({'settingId':'${settingId!}','nodeId':'${nodeId!}'});
                         });
                         [/@web_javascript]
 
@@ -91,14 +91,14 @@
                         [/#if]
                         [/@table_select]
                     </div></div>
-            </div>
-            <div class="owl-nav">
-                <div class="owl-prev" [@web_backend]data-blocksetting-color="{'background':'colorVal-0-${color0!}'}" [/@web_backend]> <i class="font-icon block-icon block-iconzuo"></i>
                 </div>
-                <div class="owl-next" [@web_backend]data-blocksetting-color="{'background':'colorVal-0-${color0!}'}" [/@web_backend]> <i class="font-icon block-icon block-icongengduo"></i>
+                <div class="owl-nav">
+                    <div class="owl-prev" [@web_backend]data-blocksetting-color="{'background':'colorVal-0-${color0!}'}" [/@web_backend]> <i class="font-icon block-icon block-iconzuo"></i>
+                    </div>
+                    <div class="owl-next" [@web_backend]data-blocksetting-color="{'background':'colorVal-0-${color0!}'}" [/@web_backend]> <i class="font-icon block-icon block-icongengduo"></i>
+                    </div>
                 </div>
             </div>
         </div>
-</div>
-	</div>
+    </div>
 </div>

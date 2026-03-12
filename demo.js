@@ -1,12 +1,12 @@
-(function(window, $, undefined) {
+(function (window, $, undefined) {
     var _block_namespaces_ = window._block_namespaces_ || (window._block_namespaces_ = {});
-    var name = "qin13784";
-    var qin13784 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
-    $.extend(qin13784, {
-        "init": innit
+    var name = "blockCon14654";
+    var blockCon14654 = _block_namespaces_[name] || (_block_namespaces_[name] = {});
+    $.extend(blockCon14654, {
+        "init": init
     })
 
-    function innit(nodeObj) {
+    function init(nodeObj) {
         if (!!!nodeObj) {
             return;
         }
@@ -24,30 +24,30 @@
                     nextArrow: $selector.find(".owl-next"),
                     arrows: true,
                     infinite: false,
-                    responsive:[
-                         {
+                    responsive: [
+                        {
                             breakpoint: 1200,
                             settings: {
-                               slidesToShow: 4,
+                                slidesToShow: 4,
                                 slidesToScroll: 4,
                             }
-                        },{
+                        }, {
                             breakpoint: 990,
                             settings: {
-                               slidesToShow: 3,
+                                slidesToShow: 3,
                                 slidesToScroll: 3,
                             }
                         },
                         {
                             breakpoint: 768,
                             settings: {
-                               slidesToShow: 2,
+                                slidesToShow: 2,
                                 slidesToScroll: 2,
                             }
-                        },{
+                        }, {
                             breakpoint: 510,
                             settings: {
-                               slidesToShow: 1,
+                                slidesToShow: 1,
                                 slidesToScroll: 1,
                             }
                         },
@@ -63,25 +63,5 @@
             $slider = null;
         }
         createSlick();
-        // setTimeout(function() {
-        //     if (winWidth > 767) {
-        //         createSlick();
-        //     } else {
-                
-        //         removeSlick();
-        //     }
-        // }, 10);
-
-        // $(window).resize(function() {
-            
-        //     var winWidth1 = window.innerWidth;
-        //     console.log(winWidth1)
-        //     if (winWidth1 > 767) {
-        //         createSlick();
-        //     } else {
-        //         removeSlick();
-        //     }
-        // })
-
     }
 })(window, jQuery);
