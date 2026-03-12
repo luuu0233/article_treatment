@@ -1,81 +1,67 @@
+[#assign color0 = '#16709B']
+[#assign color1 = '#16709B']
+[#if componentBlock.blockStyleClass??]
+    [#if componentBlock.blockStyleClass.colorVal0?? ]
+        [#assign color0 = componentBlock.blockStyleClass.colorVal0 /]
+    [/#if]
+  [#if componentBlock.blockStyleClass.colorVal1?? ]
+        [#assign color1 = componentBlock.blockStyleClass.colorVal1 /]
+    [/#if]
+[/#if]
+
+
+[@web_style collect="true" pm_script="${settingId!}" jumpTo="${settingId!}"]
+#siteblocks-setting-wrap-${componentBlock.settingId!} .righticon a{ color:${color0!};}
+#siteblocks-setting-wrap-${componentBlock.settingId!} .twitem:hover .banner-description{ background: linear-gradient(to right,${color0!},${color1!});}
+[/@web_style]
 [@web_language lanCodes='3|45|42|32|29']
-<style>
-    .blockCon2391 .top_title {
-        direction: rtl;
-    }
-    .blockCon2391 .article_title a,
-    .blockCon2391 .artwaterfall-date-box {
-        direction: rtl;
-        text-align: right !important;
-    }
-</style>
+    <style>
+        div.zyw_article_container .banner-description {
+            text-align: right;
+            direction: rtl;
+        }    
+    </style>
 [/@web_language]
-
-<div class="location_blockCon2391_pack ${componentBlock.containerOpenState!'container'}" data-container-openstate="true">
-    <div id="location_${settingId!}">
-        <div class="twoart_fanti blockCon2391" id="blockCon2391">
-            <div class="top_title">
-                <div class="backstage-blocksEditor-wrap" data-wrap-type="1" data-storage="0" data-blocksEditor-type="phoenix_blocks_text" data-auto_uuid=d3b0e808-4504-4ea1-b672-e6c4ac673f50>LATEST FROM THE BLOG</div>
+[@web_backend]<i data-blocksetting-color="{'background-color':'colorVal-0-${color0!}'}"></i> [/@web_backend]
+[@web_backend]<i data-blocksetting-color="{'background-color':'colorVal-1-${color1!}'}"></i> [/@web_backend]
+<div class="Article_Container zyw_article_container">
+    <div class="backstage-blocksEditor-wrap tw" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=b2a899bd-4847-40be-b4e9-6efd253df810>[@table_select selectArticleCateType="${selectArticleCateType!'1'}" showType="${showType!'0'}" pageNum="${pageNum_articleList!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" selectArticleIds="${article_ids!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" keyword="${keyword!''}"]    [#if table_data??]        [#list table_data as article ]            
+        <div class="ArticlePicList_Item twitem">
+               <div class="righticon">
+                   [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
+                      <a href="${url}"  [@web_backend]data-blocksetting-color="{'color':'colorVal-0-${color0!}'}"[/@web_backend]  title="${article.articleTitle!?html}">→</a></div>
+                    [/@phoenix_url]     
+            <div class="ArticlePicList_ItemContent">
+                <div class="ArticlePicList_ItemContentInner">
+                           <div>
+                  <div class="imgcontainer">
+                    <img class="headlines-content-img ArticlePicList_ItemImg" src="[@pic_url src='${article.photoUrlNormal!}' width='460' height='460'][/@pic_url]" alt="${article.photoAlt!?html}">
+                    </div>
             </div>
-            <div class="Article_Container art_list">
-                <div class="backstage-blocksEditor-wrap articalWrap" data-wrap-type="1" data-relate-appId="PDpUKAfUKZcV" data-storage="1" data-blocksEditor-type="phoenix_blocks_article" data-auto_uuid=9c04da99-908f-4952-83f9-6d34238a7a33>
-                    [@table_select selectArticleCateType="${selectArticleCateType!'1'}" selectArticleIds="${article_ids!''}" showType="${showType!'0'}" pageNum="${pageNum!'1'}" displayMode="${displayMode!'0'}" listScroll="0" selectCateIds="${articleCate_ids!''}" cateId="${infoGroupId!''}" paginationFlag="${paginationFlag!'0'}" pageSize="${pageSize!'20'}" serviceName="phoenixArticleService" showUnCate="${showUnCate!''}" searchArticleValue="${searchArticleValue!''}" searchArticleStyle="${searchArticleStyle!''}" keyword="${keyword!''}"]
-                    [#if table_data??]
-                        [#list table_data as article ]
-                            <div class="ArticlePicList_Item">
-                                <div class="ArticlePicList_ItemContent art_picbox">
-                                    <img class="headlines-content-img ArticlePicList_ItemImg lazyimg" width="100%" height="100%" data-original="[@pic_url src='${article.photoUrlNormal!}'][/@pic_url]" alt="${article.photoAlt!?html}">
-
-                                    <div class="art_infomsg">
-                                        <div class="ArticlePicList_ItemContentInner article_title">
-                                            [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]
-                                                <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html}</a>
-                                            [/@phoenix_url]
-                                            [#if !(publishTimeFlag??) || publishTimeFlag == '1']
-                                                <div class="artwaterfall-date-box">
-                                                    ${article.publishTime?string('MMMM')}, ${article.publishTime?string('dd')}, ${article.publishTime?string('yyyy')}
-                                                </div>
-                                            [/#if]
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        [/#list]
-                        [#if paginationFlag?? && paginationFlag != '0']
-                            <div class="pagination">
-                                [@pagination pageClass="paging" noFollowFlag="${noFollowFlag!'0'}" currentPage="${(pageNum!1)?number}" totalRecord="${totalRecord!'0'}" pageSize="${pageSize!'20'}" settingId="${settingId!''}" pageAjax="0" jumpFlag="0" ajaxFunctionName="temp${settingId!}" ajaxParam=""/]
-                            </div>
+                    <div class="ArticlePicList_ItemContentInnerBox banner-description">
+                        <h3 class="ArticlePicList_ItemContentInnerH5 title_container">
+                            [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}" ]                                    
+                            <a href="${url}"  title="${article.articleTitle!?html}" class="twitem-name">
+                                ${article.articleTitle!?html}
+                            </a>
+                            [/@phoenix_url]                            
+                        </h3>
+                        <p class="articleList-summary ArticlePicList_ItemContentInnerP twitem-docs">
+                            ${article.articleSummary!''}
+                        </p>
+                        [#if publishTimeFlag=='1']
+                        <div class="ArticlePicList_ItemContentInnerTrans twitem-docs">
+                          <time> ${article.publishTime?string('yyyy')}-${article.publishTime?string('MM')}-${article.publishTime?string('dd')} </time>
+                        </div>
                         [/#if]
-                        [@web_javascript collect="true" pm_script="${settingId!}"]
-                            function temp${settingId!}(settingId,pageNum, ajaxParam){
-                                if (pageNum == undefined) {
-                                    pageNum = '1';
-                                }
-                                var ajaxUrl = '/phoenix/admin/component/dynamic/node/${settingId!"1"}/${nodeId!"2"}/${appId!"3"}';
-                                var ajaxOption = {
-                                    url: ajaxUrl,
-                                    type: 'post',
-                                    cache: false,
-                                    data: {
-                                        appIsDev: '${appIsDev!"0"}',
-                                        pageNum: pageNum
-                                    },
-                                    dataType: 'html'
-                                }
-                                $.ajax(ajaxOption).done(function (response, textStatus, jqXHR) {
-                                    $('#siteblocks-setting-wrap-${settingId!} .articalWrap').html(response);
-                                }).always(function (response, textStatus, jqXHR) {
-                                });
-                            }
-                        [/@web_javascript]
-                        [#else]
-                        [@web_backend]
-                            [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="<p>请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。</p>"/]
-                        [/@web_backend]
-                    [/#if]
-                    [/@table_select]
+                    </div>
                 </div>
             </div>
+     
         </div>
-    </div>
+        [/#list]    [#else]        [@web_backend]            [@phoenix_directive_i18n code="component_cont_txt_article_list_new" es="false" txt="
+        <p>
+            请进入“内容”》“文章管理”》“添加文章”，进行文章数据的添加，添加好的文章会自动展示出来。
+        </p>
+        "/]        [/@web_backend]    [/#if] [/@table_select]</div>
 </div>
