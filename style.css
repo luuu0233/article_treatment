@@ -208,7 +208,8 @@
     }
 
     .blockCon14654 .slick-arrow.slick-hidden {
-        display: block !important;
+        /* display: block !important; */
+        display: none !important;
     }
 
     .blockCon14654 .owl-nav .owl-prev i,
