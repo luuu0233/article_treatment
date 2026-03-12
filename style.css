@@ -24,7 +24,9 @@
     color: #04a07b;
     font-size: 24px;
     white-space: nowrap;
-    margin-left: inherit!important;
+    max-width: 300px; 
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .blockCon9324 .top .blockTitle .backstage-blocksEditor-wrap-text .backstage-widgetsettings-tools-zindex {
@@ -39,6 +41,11 @@
     margin: 0 5px;
     border-radius: 30px;
     transition: .36s ease;
+    max-width: 100px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
 }
 
 .blockCon9324 .buttonTile a {
@@ -222,6 +229,7 @@
     background: transparent;
     font-size: 0;
     line-height: 0;
+    color: transparent !important;
 }
 
 .blockCon9324 .slick-dots li button:before{
@@ -330,8 +338,8 @@
     }
 
     .blockCon9324 .imgBox {
-        /* display: none; */
-        display: block;
+        display: none;
+        /* display: block; */
         height: 180px;
     }
 

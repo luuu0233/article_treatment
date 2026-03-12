@@ -13,7 +13,7 @@
     #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .buttonActive { background-color: ${(color0?replace("-1", ""))!}; }
     #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .buttonTile:hover { background-color: ${(color0?replace("-1", ""))!}; }
     #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .buttonTile:hover a { border-color: ${(color0?replace("-1", ""))!}; }
-    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .tile:hover .h5Style { color: ${(color0?replace("-1", ""))!}; }
+    #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .tile:hover .h5Style a { color: ${(color0?replace("-1", ""))!}; }
     #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .tile:hover .time { color: ${(color0?replace("-1", ""))!}; }
     #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .arrow { color: ${(color0?replace("-1", ""))!}; }
     #siteblocks-setting-wrap-${componentBlock.settingId!} .blockCon9324 .after { background-color: ${(color0?replace("-1", ""))!}; }
@@ -27,6 +27,9 @@
     .blockCon9324 .pStyle,
     .blockCon9324 .btnGroup-link {
         direction: rtl;
+        text-align: right;
+    }
+    .blockCon9324 .timeTwo {
         text-align: right;
     }
 </style>
@@ -91,7 +94,9 @@
                                                             <a href="${url}" title="${article.articleTitle!?html}">${article.articleTitle!?html}</a>
                                                         [/@phoenix_url]
                                                     </h3>
+                                                    [#if !publishTimeFlag?? || publishTimeFlag == '1']
                                                     <div class="timeTwo">${article.publishTime?string('yyyy')}-${article.publishTime?string('MM')}-${article.publishTime?string('dd')}</div>
+                                                    [/#if]
                                                     <p class="articleList-summary ArticlePicList_ItemContentInnerP pStyle">${article.articleSummary!''}</p>
                                                     [@phoenix_url urlType="info" commonId="${article.articleId}" prefixUrl="${article.articleTitle}"]
                                                         <a class="ArticlePicList_ItemContentInnerA button" href="${url}"><span>READ MORE</span></a>
