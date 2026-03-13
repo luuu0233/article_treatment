@@ -101,7 +101,7 @@
     margin-top: 40px;
     display: -webkit-box;
     -webkit-box-orient: vertical;
-    -webkit-line-clamp: 4;
+    -webkit-line-clamp: 3;
     overflow: hidden;
 }
 
@@ -175,7 +175,11 @@
     margin: 10px 0 0 20px;
 }
 
-.blockCon3481 .borders .bottom_text .date-row h6 {
+/* .blockCon3481 .borders .bottom_text .date-row h6 {
+    margin: 0;
+    color: #A5A6A8;
+} */
+.blockCon3481 .date-row h6 {
     margin: 0;
     color: #A5A6A8;
 }
