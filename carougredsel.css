@@ -1,0 +1,167 @@
+.abs_dev_block .clearfix:before,
+  .abs_dev_block .clearfix:after {
+      display: table;
+      content: "";
+      line-height: 0;
+  }
+  
+  .abs_dev_block .clearfix:after {
+      clear: both;
+  }
+      .abs_dev_block{
+      
+          }
+  .abs_dev_block .hide-text {
+      font-size: 0;
+      line-height: 0;
+      color: transparent;
+      text-shadow: none;
+      background-color: transparent;
+      border: 0;
+  }
+  
+  .abs_dev_block .input-block-level {
+      display: block;
+      width: 100%;
+      min-height: 45px;
+      -webkit-box-sizing: border-box;
+      -moz-box-sizing: border-box;
+      box-sizing: border-box;
+  }
+  
+  .abs_dev_block .caroufredsel_wrapper {
+      cursor: auto !important;
+  }
+  
+  .abs_dev_block .list_carousel {
+      padding: 0;
+      width: auto;
+      position: relative;
+      margin: 0 0 0 -20px;
+  }
+  
+  .abs_dev_block .list_carousel ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+  }
+  
+  .abs_dev_block .list_carousel ul li {
+      display: block;
+      float: left;
+  }
+  
+  .abs_dev_block .list_carousel ul li .item_content {
+      padding: 0 0 0 20px;
+      margin: 0;
+  }
+  
+  .abs_dev_block .list_carousel ul li .item_content .item_img.img-intro__left {
+      margin-right: 30px;
+      margin-bottom: 0;
+  }
+  
+  .abs_dev_block .list_carousel ul li .item_content .item_title {
+      margin-bottom: 0px !important;
+      padding: 27px 0 0;
+  }
+  
+  .abs_dev_block .list_carousel ul li .item_content .item_introtext {
+      padding:34px 10px 10px 10px;
+  }
+  
+  .abs_dev_block .mod_caroufredsel {
+      overflow: hidden;
+  }
+  
+  .abs_dev_block .mod_caroufredsel.rooms a:hover .item_inner {
+      color: #1bbc9b !important;
+  }
+  
+  .abs_dev_block .mod_caroufredsel.rooms .item_inner {
+      -webkit-transition: all 0.2s linear;
+      -moz-transition: all 0.2s linear;
+      -o-transition: all 0.2s linear;
+      transition: all 0.2s linear;
+      padding: 0 20px 0 0 !important;
+  }
+  
+  .abs_dev_block .mod_caroufredsel.rooms .item_inner .item_img {
+      position: relative;
+  }
+  
+  .abs_dev_block .mod_caroufredsel.rooms .item_inner .item_img .caption {
+      background: #1bbc9b;
+      color: white;
+      font-size: 14px;
+      line-height: 26px;
+      padding: 10px 18px 8px 16px;
+      position: absolute;
+      right: 0;
+      top: 13px;
+  }
+  
+  .abs_dev_block .mod_caroufredsel.rooms .item_inner .item_img .caption figcaption {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 4px;
+  }
+  
+  .abs_dev_block .clearfix {
+      float: none;
+      clear: both;
+  }
+  
+  
+  /*Navigation*/
+  
+  .abs_dev_block .caroufredsel_prev,
+  .abs_dev_block .caroufredsel_next {
+      cursor: pointer;
+      position: absolute;
+      top: 0;
+      right: 0;
+      display: block;
+      margin: 0;
+      font-size: 14px;
+      line-height: 26px;
+      color: #222222;
+      -webkit-transition: all 0.5s ease;
+      -moz-transition: all 0.5s ease;
+      -o-transition: all 0.5s ease;
+      transition: all 0.5s ease;
+  }
+  
+  .abs_dev_block .caroufredsel_prev:hover,
+  .abs_dev_block .caroufredsel_next:hover {
+      color: #1bbc9b;
+  }
+  
+  .abs_dev_block .caroufredsel_prev {
+      margin-right: 30px;
+  }
+  
+  .abs_dev_block .caroufredsel_next {
+      margin-right: 0px;
+  }
+  
+  
+  /*Pagination*/
+  
+  .abs_dev_block .caroufredsel_pagination {
+      text-align: center;
+  }
+  
+  .abs_dev_block .caroufredsel_pagination a {
+      display: inline-block;
+      padding: 0 0.5em;
+  }
+      .abs_dev_block .caroufredsel_147{
+          width:1180px;
+              }
+      @media only screen and (min-width:1180px ) {
+        .abs_dev_block{
+          width:1180px!important;
+                  margin: 0 auto;
+      }
+  }
